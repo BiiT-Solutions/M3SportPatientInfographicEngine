@@ -7,7 +7,7 @@
 			</run>
 		</groups>
 		<classes>
-			<class name="com.biit.infographic.engine.patient.centrumvoorbewegen.ReportEngineTest" />
+			<class name="com.biit.infographic.engine.patient.m3sport.ReportEngineTest" />
 		</classes>
 	</test>
 </suite>
