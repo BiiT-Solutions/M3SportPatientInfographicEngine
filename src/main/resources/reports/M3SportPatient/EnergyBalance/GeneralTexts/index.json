@@ -4,8 +4,8 @@
 		"jsonVersion": 1,
 		"examinationFormName": "EnergyBalance",
 		"examinationFormVersion": 1,
-		"selectable": false,
-		"selected": true,
+		"selectable": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
