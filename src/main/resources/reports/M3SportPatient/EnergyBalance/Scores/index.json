@@ -1,0 +1,47 @@
+[
+	{
+		"jsonFile": "EnergyBalance",
+		"jsonVersion": 1,
+		"examinationFormName": "EnergyBalance",
+		"examinationFormVersion": 1,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Body",
+		"jsonVersion": 1,
+		"examinationFormName": "EnergyBalance",
+		"examinationFormVersion": 1,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Emotions",
+		"jsonVersion": 1,
+		"examinationFormName": "EnergyBalance",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Mind",
+		"jsonVersion": 1,
+		"examinationFormName": "EnergyBalance",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Spirit",
+		"jsonVersion": 1,
+		"examinationFormName": "EnergyBalance",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	}
+]

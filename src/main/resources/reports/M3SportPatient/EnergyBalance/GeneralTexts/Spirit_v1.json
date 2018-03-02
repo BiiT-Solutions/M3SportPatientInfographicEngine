@@ -1,0 +1,27 @@
+{
+    "type": "freeLayout",
+    "background": {
+        "backgroundColor": "#e4f5e6"
+    },
+    "elements": [
+        {
+            "content": {
+                "type": "text-field-w-title",
+                "id": "rect",
+                "ry": 18.0,
+                "title": "Energy of meaning and purpose",
+                "text": "People tap into the energy of the human sirit when their everyday work and activities are consistent with what they value most and with the what gives them a sense of meaning and purpose. If the work they are doing really matters to them, they typically feel more positive energy, focus better and demonstrate greater perseverance.",
+                "maxLineSize": 90,
+                "backgroundColor": "#008080",
+                "textColor": "#ffffff"
+            },
+            "origin": {
+                "x": 0,
+                "y": 0
+            },
+            "size": {
+                "width": 960.0
+            }
+        }
+    ]
+}

@@ -1,23 +1,51 @@
 {
-  "width": 960.0,
-  "height": 200.0,
   "type": "freeLayout",
-  "background":{
-    "backgroundColor":"#e4f5e6"
+  "width": 960,
+  "background": {
+    "backgroundColor": "#e4f5e6"
   },
   "elements": [
-      {"content": {
+    {
+      "content": {
         "type": "text",
         "contentText": "Energy Balance",
         "maxLineSize": 100,
         "style": "text-align:center;font-family:Helvetica;font-size:60px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#006060;fill-opacity:1.0;stroke:none",
         "verticalAlign": "middle",
-        "text-anchor":"middle"
+        "text-anchor": "middle"
       },
       "origin": {
-        "x":  480,
-        "y": 80
+        "x": 550,
+        "y": 150
+      }
+    },
+    {
+      "content": {
+        "type": "svg",
+        "id": "circle"
+      },
+      "origin": {
+        "x": 0,
+        "y": -20
+      },
+      "size": {
+        "width": 300.0,
+        "height": 300.0
+      }
+    },
+    {
+      "content": {
+        "type": "svg",
+        "id": "energyBalance"
+      },
+      "origin": {
+        "x": 60,
+        "y": 40
+      },
+      "size": {
+        "width": 180.0,
+        "height": 180.0
       }
     }
- ]
+  ]
 }

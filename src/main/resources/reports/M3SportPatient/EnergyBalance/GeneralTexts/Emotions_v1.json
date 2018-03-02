@@ -1,0 +1,27 @@
+{
+    "type": "freeLayout",
+    "background": {
+        "backgroundColor": "#e4f5e6"
+    },
+    "elements": [
+        {
+            "content": {
+                "type": "text-field-w-title",
+                "id": "rect",
+                "ry": 18.0,
+                "title": "Quality of Energy",
+                "text": "When people are able to take more control of their emotions, they can improve the quality of their energy, regardless of the external pressures they are facing. To do this, they first must become more aware of how they feel at various points during the workday anf of the impact these emotions have on their effectiveness.",
+                "maxLineSize": 90,
+                "backgroundColor": "#008080",
+                "textColor": "#ffffff"
+            },
+            "origin": {
+                "x": 0,
+                "y": 0
+            },
+            "size": {
+                "width": 960.0
+            }
+        }
+    ]
+}
