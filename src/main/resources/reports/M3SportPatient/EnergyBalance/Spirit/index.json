@@ -3,7 +3,7 @@
 	"jsonFile":"Title",
 	"jsonVersion":1,
 	"examinationFormName":"EnergyBalance",
-	"examinationFormVersion":1,
+	"examinationFormVersion":2,
 	"selectable":false,
 	"selected":true,
 	"isGroup":false
@@ -11,7 +11,7 @@
 	"jsonFile":"Spirit Score",
 	"jsonVersion":1,
 	"examinationFormName":"EnergyBalance",
-	"examinationFormVersion":1,
+	"examinationFormVersion":2,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false
@@ -19,7 +19,7 @@
 	"jsonFile":"Spirit Goal",
 	"jsonVersion":1,
 	"examinationFormName":"EnergyBalance",
-	"examinationFormVersion":1,
+	"examinationFormVersion":2,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false
