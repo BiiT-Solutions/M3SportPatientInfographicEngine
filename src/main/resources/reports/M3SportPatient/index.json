@@ -56,7 +56,18 @@
 	"selected":false,
 	"isGroup":true
 	},
-	
+	{
+	"jsonFile":"Kracht test",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+    {
+	"jsonFile":"3 Lichamelijk onderzoek - bewegingsapparaat",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
 	
 	{
 	"jsonFile":"TestForm",
