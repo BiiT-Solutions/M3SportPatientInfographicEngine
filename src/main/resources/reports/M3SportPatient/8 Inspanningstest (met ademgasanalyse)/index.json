@@ -20,7 +20,13 @@
 		"selectable": true,
 		"selected": false,
 		"isGroup": true
-	},	
+	},
+	{
+		"jsonFile": "MET-waarde",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},		
 	{
 		"jsonFile": "Conclusion",
 		"jsonVersion": 1,

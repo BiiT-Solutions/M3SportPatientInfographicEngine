@@ -3,6 +3,7 @@ package com.biit.infographic.engine.patient.m3sport;
 import java.io.IOException;
 import java.util.HashMap;
 import java.util.HashSet;
+import java.util.LinkedHashSet;
 import java.util.Map;
 import java.util.Set;
 
@@ -27,6 +28,7 @@ import com.biit.form.entity.TreeObject;
 import com.biit.infographic.engine.datasource.IEngineDataSource;
 import com.biit.infographic.engine.exceptions.ElementDoesNotExistsException;
 import com.biit.infographic.engine.exceptions.InvalidParameterException;
+import com.biit.infographic.engine.logger.InfographicEngineLogger;
 import com.biit.infographic.engine.patient.m3sport.definitions.AttributeType;
 import com.biit.infographic.engine.patient.m3sport.definitions.ParameterType;
 import com.biit.infographic.engine.patient.m3sport.exceptions.InvalidAppointmentException;
@@ -200,8 +202,9 @@ public class PatientEngineDataSource implements IEngineDataSource {
 
 		examinationResult.getFormResult();
 		String droolsAnswer = droolsReader.getResultsFromDrools(examinationResult.getFormResult(), appointment.getPatient().getPatientId());
+		InfographicEngineLogger.debug(getClass().getName(),"Set drools variables for examination '"+examinationResult.getFormResult().getLabel()+"'. Response from drools: '"+droolsAnswer+"'");
 		if (droolsAnswer == null || droolsAnswer.length() == 0) {
-			UsmoLogger.warning(getClass().getName(), "No response for: " + examinationResult.getFormResult().toJson());
+			InfographicEngineLogger.warning(getClass().getName(), "No response for: " + examinationResult.getFormResult().toJson());
 		} else {
 			try {
 				DocumentBuilderFactory domFactory = DocumentBuilderFactory.newInstance();
@@ -209,25 +212,29 @@ public class PatientEngineDataSource implements IEngineDataSource {
 				DocumentBuilder builder = domFactory.newDocumentBuilder();
 				Document document = builder.parse(new StringStreamSource(droolsAnswer).getInputStream());
 				XPath xpath = XPathFactory.newInstance().newXPath();
-				for (TreeObject formElement : examinationResult.getFormResult().getAllChildrenInHierarchy()) {
+				
+				LinkedHashSet<TreeObject> formElements = examinationResult.getFormResult().getAllChildrenInHierarchy();
+				// Allow to search on the form root too
+				formElements.add(examinationResult.getFormResult());				
+				for (TreeObject formElement : formElements) {
 					for (IParameter parameter : parameters) {
 						// Search for any variable defined in the parameters
 						for (String attribute : parameter.getAttributes().keySet()) {
 							if (parameter.getName() != null && parameter.getName().equalsIgnoreCase(formElement.getName())) {
 								String path = formElement.getXPath() + "/variables/" + attribute + "/text()";
-								UsmoLogger.debug(this.getClass().getName(), "Searching variable in '" + path + "'.");
+								InfographicEngineLogger.debug(this.getClass().getName(), "Searching variable in '" + path + "'.");
 								XPathExpression formulaExpression = xpath.compile(path);
 								String value = (String) formulaExpression.evaluate(document, XPathConstants.STRING);
 
 								if (value != null && value.length() > 0) {
-									UsmoLogger.debug(getClass().toString(), "Expression '" + path + "' has a value of '" + value.trim() + "'.");
+									InfographicEngineLogger.debug(getClass().toString(), "Expression '" + path + "' has a value of '" + value.trim() + "'.");
 									// If the value is a number, format it to 1
 									// decimal position
 									try {
 										Double parsedValue = Double.parseDouble(value);
 										value = String.format("%.1f", parsedValue);
 									} catch (NumberFormatException e) {
-										UsmoLogger.debug(getClass().getName(), "Cannot parse '" + value + "' to Double, keep going");
+										InfographicEngineLogger.debug(getClass().getName(), "Cannot parse '" + value + "' to Double, keep going");
 									}
 									String attributeValue = new GsonBuilder().create().toJson(value.trim());
 									parameter.getAttributes().put(attribute, attributeValue);
@@ -237,7 +244,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					}
 				}
 			} catch (ParserConfigurationException | XPathExpressionException | IOException | SAXException e) {
-				UsmoLogger.errorMessage(this.getClass(), e);
+				InfographicEngineLogger.errorMessage(this.getClass(), e);
 			}
 		}
 	}

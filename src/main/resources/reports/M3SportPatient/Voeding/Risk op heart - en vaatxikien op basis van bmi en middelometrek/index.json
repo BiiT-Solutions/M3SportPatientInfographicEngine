@@ -1,0 +1,30 @@
+
+[
+{
+	"jsonFile":"Score",
+	"jsonVersion":1,
+	"examinationFormName":"GeneralText",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	},
+	{
+	"jsonFile":"Score",
+	"jsonVersion":1,
+	"examinationFormName":"Voeding",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	},
+	{	
+	"jsonFile":"ScoreTable",
+	"jsonVersion":1,
+	"examinationFormName":"Voeding",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	}
+]

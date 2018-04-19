@@ -8,7 +8,7 @@ import java.util.Set;
 
 import com.biit.form.entity.BaseCategory;
 import com.biit.form.result.FormResult;
-import com.biit.usmo.persistence.entity.Appointment;
+import com.biit.usmo.persistence.entity.ExaminationResult;
 import com.biit.usmo.persistence.entity.Patient;
 import com.biit.utils.file.FileReader;
 
@@ -20,19 +20,12 @@ public class DroolsReader implements com.biit.usmo.core.drools.IDroolsReader {
 		return null;
 	}
 
-	@Override
-	public Set<String> getRecommendedExercisesFromDrools(Appointment appointment) {
-		return null;
-	}
 
 	@Override
 	public void clearCache(FormResult formResult, String patientId) {
 	}
 
-	@Override
-	public Set<String> getAllAvailableCorrectiveExercises(FormResult formContent, String examinationFileName) {
-		return null;
-	}
+
 
 	@Override
 	public String getResultsFromDrools(FormResult formResult, String patientId) {
@@ -40,6 +33,16 @@ public class DroolsReader implements com.biit.usmo.core.drools.IDroolsReader {
 			return FileReader.getResource(RESOURCE, Charset.defaultCharset());
 		} catch (FileNotFoundException e) {
 		}
+		return null;
+	}
+
+	@Override
+	public Set<String> getAllAvailableCorrectiveExercises(FormResult formContent, String examinationFileName, Long version) {
+		return null;
+	}
+
+	@Override
+	public Set<String> getRecommendedExercisesFromDrools(ExaminationResult result) {
 		return null;
 	}
 

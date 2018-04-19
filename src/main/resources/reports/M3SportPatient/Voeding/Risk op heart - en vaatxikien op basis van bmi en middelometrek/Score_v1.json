@@ -1,7 +1,10 @@
 {
-  "width": 960.0,
+  "width": 1000.0,
   "height": 300.0,
   "type": "freeLayout",
+  "background":{
+    "backgroundColor":"#e4f5e6"
+  },
   "elements": [
     {
       "content": {
@@ -22,25 +25,25 @@
     {
       "content": {
         "type": "text",
-        "contentText": "Test Item",
+        "contentText": "Your risk is",
         "maxLineSize": 35,
         "style": "font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
       },
       "origin": {
         "x": 280,
-        "y": 105
+        "y": 155
       }
     },
     {
       "content": {
         "type": "text",
-        "contentText": "Test description",
+        "contentText": "#DROOLS%Voeding%risk#",
         "maxLineSize": 73,
-        "style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+        "style": "font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
       },
       "origin": {
-        "x": 280,
-        "y": 135
+        "x": 450,
+        "y": 155
       }
     },
     {
@@ -60,8 +63,7 @@
     {
       "content": {
         "type": "svg",
-        "id": "gauge.svg",
-        "color":""
+        "id": "#DROOLS%Voeding%Image#"
       },
       "origin": {
         "x": 70,
@@ -70,19 +72,6 @@
       "size": {
         "width": 160.0,
         "height": 160.0
-      }
-    },
-    {
-      "content": {
-        "type": "text",
-        "contentText": "10",
-        "text-anchor":"middle",
-        "maxLineSize": 20,
-        "style": "font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-      },
-      "origin": {
-        "x": 150,
-        "y": 215
       }
     }
   ]

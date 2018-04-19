@@ -3,24 +3,22 @@
 	{
 	"jsonFile":"Title",
 	"jsonVersion":1,
-	"examinationFormName":"TestForm2",
-	"examinationFormVersion":2,
+	"examinationFormName":"Voeding",
+	"examinationFormVersion":1,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false
 	},{
-	"jsonFile":"Item",
+	"jsonFile":"Risk op heart - en vaatxikien op basis van bmi en middelometrek",
 	"jsonVersion":1,
-	"examinationFormName":"TestForm2",
-	"examinationFormVersion":2,
 	"selectable":true,
 	"selected":false,
-	"isGroup":false
+	"isGroup":true
 	},{
 	"jsonFile":"Conclusion",
 	"jsonVersion":1,
-	"examinationFormName":"TestForm2",
-	"examinationFormVersion":2,
+	"examinationFormName":"Voeding",
+	"examinationFormVersion":1,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false
