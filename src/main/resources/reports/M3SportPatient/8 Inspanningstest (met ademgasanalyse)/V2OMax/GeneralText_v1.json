@@ -10,7 +10,7 @@
                 "type": "text-field-w-title",
                 "id": "rect",
                 "ry": 18.0,
-                "text": "Tijdens fyfieke inspanning stijgt het volume van de gebruikte zuurstof. Bij de inspanningstest wordt steeds de intensiteit vergroot totdat de grenswaarde is bereikt. Dit gemeten waarde heet VO2max. Dit het maximale zuurstof volume dat het lichaam per minuut kan verbruiken.",
+                "text": "#DROOLS%MaximumVO2%GeneralText#",
                 "title": "Inspanningsvermogen",
                 "maxLineSize": 57,
                 "backgroundColor": "#008080",

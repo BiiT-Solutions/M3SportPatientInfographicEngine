@@ -1,9 +1,9 @@
 
 [
 {
-	"jsonFile":"Score",
+	"jsonFile":"GeneralText",
 	"jsonVersion":1,
-	"examinationFormName":"GeneralText",
+	"examinationFormName":"Voeding",
 	"examinationFormVersion":1,
 	"selectable":true,
 	"selected":false,
