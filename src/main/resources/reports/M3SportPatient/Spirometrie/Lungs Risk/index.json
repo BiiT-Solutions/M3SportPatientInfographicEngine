@@ -1,0 +1,13 @@
+
+[
+	{
+	"jsonFile":"Score",
+	"jsonVersion":1,
+	"examinationFormName":"Spirometrie",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	},
+	
+]

@@ -1,0 +1,26 @@
+
+[
+	{
+	"jsonFile":"Title",
+	"jsonVersion":1,
+	"examinationFormName":"Spirometrie",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	},{
+	"jsonFile":"Lungs Risk",
+	"jsonVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},{
+	"jsonFile":"Conclusion",
+	"jsonVersion":1,
+	"examinationFormName":"Spirometrie",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	}
+]
