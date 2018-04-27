@@ -16,17 +16,17 @@
 		"isGroup": false
 	},
 	{
-		"jsonFile": "V2OMax",
-		"selectable": true,
-		"selected": false,
-		"isGroup": true
-	},
-	{
 		"jsonFile": "MET Waarde",
 		"selectable": true,
 		"selected": false,
 		"isGroup": true
 	},		
+	{
+		"jsonFile": "V2OMax",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
 	{
 		"jsonFile": "Conclusion",
 		"jsonVersion": 1,

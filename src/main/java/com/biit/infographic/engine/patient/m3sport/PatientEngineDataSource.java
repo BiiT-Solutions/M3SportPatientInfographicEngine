@@ -36,7 +36,6 @@ import com.biit.infographic.engine.types.IInfographicEngineContext;
 import com.biit.infographic.engine.types.IParameter;
 import com.biit.infographic.engine.types.InfographicDefinition;
 import com.biit.usmo.core.drools.IDroolsReader;
-import com.biit.usmo.logger.UsmoLogger;
 import com.biit.usmo.persistence.dao.IExaminationFormDao;
 import com.biit.usmo.persistence.dao.IExaminationResultDao;
 import com.biit.usmo.persistence.entity.Appointment;
@@ -96,11 +95,11 @@ public class PatientEngineDataSource implements IEngineDataSource {
 						setUsmoTextsVariablesValues(examinationResult, appointment, parametersByType.get(ParameterType.TEXT));
 
 					} else {
-						UsmoLogger.debug(getClass().toString(),
+						InfographicEngineLogger.debug(getClass().toString(),
 								String.format("Examination result '%s' not found for '%s' ", examinationForm.getDisplayName(), infographicDefinition.getJsonFile()));
 					}
 				} else {
-					UsmoLogger.debug(getClass().toString(), "ExaminationForm '" + infographicDefinition.getExaminationFormName() + "' with version '"
+					InfographicEngineLogger.debug(getClass().toString(), "ExaminationForm '" + infographicDefinition.getExaminationFormName() + "' with version '"
 							+ infographicDefinition.getExaminationFormVersion() + "' does not exists.");
 
 				}
@@ -109,7 +108,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 			}
 
 		}
-		UsmoLogger.debug(getClass().toString(),"Filled params: '"+filledParams+"'.");
+		InfographicEngineLogger.debug(getClass().toString(),"Filled params: '"+filledParams+"'.");
 		return filledParams;
 	}
 
@@ -123,12 +122,12 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					if (attribute.equalsIgnoreCase(AttributeType.CONCLUSION.name())) {
 						String attributeValue = new GsonBuilder().create().toJson(examinationResult.getReportContent().getConclusion());
 						parameter.getAttributes().put(attribute, attributeValue);
-						UsmoLogger.debug(getClass().toString(),
+						InfographicEngineLogger.debug(getClass().toString(),
 								String.format("Conclusion found for '" + parameter.getName() + "' is '" + examinationResult.getReportContent().getConclusion() + "'."));
 					} else if (attribute.equalsIgnoreCase(AttributeType.FORMRESULT.name())) {
 						String attributeValue = ExaminationResultToInfographicsQuestionnaire.getQuestionsAnswers(examinationResult);
 						parameter.getAttributes().put(attribute, attributeValue);
-						UsmoLogger.debug(getClass().toString(),
+						InfographicEngineLogger.debug(getClass().toString(),
 								String.format("Question answers found for '" + parameter.getName() + "'."));
 					}
 				}
@@ -169,7 +168,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 							String value = String.format("%.1f", Double.parseDouble(examinationGoal.getDesiredValue()));
 							String attributeValue = new GsonBuilder().create().toJson(value);
 							parameter.getAttributes().put(attribute, attributeValue);
-							UsmoLogger.debug(getClass().toString(),
+							InfographicEngineLogger.debug(getClass().toString(),
 									String.format("Desired value of goal '" + parameter.getName() + "' is '" + examinationGoal.getDesiredValue() + "'."));
 						}
 					}
