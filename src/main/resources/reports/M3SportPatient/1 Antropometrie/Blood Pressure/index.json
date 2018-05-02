@@ -34,14 +34,5 @@
 		"selectable": true,
 		"selected": false,
 		"isGroup": false
-	},
-	{
-		"jsonFile": "GoalText",
-		"jsonVersion": 1,
-		"examinationFormName": "1 Antropometrie",
-		"examinationFormVersion": 4,
-		"selectable": true,
-		"selected": false,
-		"isGroup": false
 	}
 ]

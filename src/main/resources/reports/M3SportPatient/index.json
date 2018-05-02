@@ -75,12 +75,7 @@
 	"isGroup":true
 	},
 	{
-	"jsonFile":"TestForm",
-	"selectable":true,
-	"selected":false,
-	"isGroup":true
-	},{
-	"jsonFile":"TestForm2",
+	"jsonFile":"Centrum Inspanningstest (met ademgasanalyse)",
 	"selectable":true,
 	"selected":false,
 	"isGroup":true

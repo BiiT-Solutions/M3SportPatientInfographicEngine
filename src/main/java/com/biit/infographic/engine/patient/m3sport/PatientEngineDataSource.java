@@ -95,11 +95,11 @@ public class PatientEngineDataSource implements IEngineDataSource {
 						setUsmoTextsVariablesValues(examinationResult, appointment, parametersByType.get(ParameterType.TEXT));
 
 					} else {
-						InfographicEngineLogger.debug(getClass().toString(),
+						InfographicEngineLogger.warning(getClass().toString(),
 								String.format("Examination result '%s' not found for '%s' ", examinationForm.getDisplayName(), infographicDefinition.getJsonFile()));
 					}
 				} else {
-					InfographicEngineLogger.debug(getClass().toString(), "ExaminationForm '" + infographicDefinition.getExaminationFormName() + "' with version '"
+					InfographicEngineLogger.warning(getClass().toString(), "ExaminationForm '" + infographicDefinition.getExaminationFormName() + "' with version '"
 							+ infographicDefinition.getExaminationFormVersion() + "' does not exists.");
 
 				}
