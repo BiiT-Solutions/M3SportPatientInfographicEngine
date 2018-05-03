@@ -28,12 +28,6 @@
 		"isGroup": true
 	},
 	{
-		"jsonFile": "FatPercentage",
-		"selectable": true,
-		"selected": false,
-		"isGroup": true
-	},
-	{
 		"jsonFile": "Blood Pressure",
 		"selectable": true,
 		"selected": false,

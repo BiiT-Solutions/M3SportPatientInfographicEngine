@@ -75,6 +75,12 @@
 	"isGroup":true
 	},
 	{
+	"jsonFile":"Biometrie",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
 	"jsonFile":"Centrum Inspanningstest (met ademgasanalyse)",
 	"selectable":true,
 	"selected":false,
