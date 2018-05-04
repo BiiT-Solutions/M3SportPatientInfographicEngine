@@ -11,7 +11,7 @@
                 "ry": 18.0,
                 "title": "Physical Energy",
                 "text": "#DROOLS%Body%GeneralText#",
-                "maxLineSize": 90,
+                "maxLineSize": 85,
                 "backgroundColor": "#008080",
                 "textColor": "#ffffff"
             },

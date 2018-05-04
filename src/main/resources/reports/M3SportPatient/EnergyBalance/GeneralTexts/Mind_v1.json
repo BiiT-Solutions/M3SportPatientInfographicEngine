@@ -11,7 +11,7 @@
                 "ry": 18.0,
                 "title": "Focus of Energy",
                 "text": "#DROOLS%Mind%GeneralText#",
-                "maxLineSize": 90,
+                "maxLineSize": 85,
                 "backgroundColor": "#008080",
                 "textColor": "#ffffff"
             },

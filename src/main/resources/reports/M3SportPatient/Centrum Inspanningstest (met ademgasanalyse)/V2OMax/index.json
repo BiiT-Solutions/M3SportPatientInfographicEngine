@@ -9,7 +9,17 @@
 		"isGroup": false
 	},
 	{
-		"jsonFile": "InspanningsScore",
+		"jsonFile": "Score",
+		"jsonVersion": 1,
+		"examinationFormName": "Centrum Inspanningstest (met ademgasanalyse)",
+		"examinationFormVersion": 5,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	}
+	,
+	{
+		"jsonFile": "ScoreTable",
 		"jsonVersion": 1,
 		"examinationFormName": "Centrum Inspanningstest (met ademgasanalyse)",
 		"examinationFormVersion": 5,
