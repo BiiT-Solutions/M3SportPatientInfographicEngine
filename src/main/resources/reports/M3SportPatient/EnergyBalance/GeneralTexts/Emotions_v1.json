@@ -11,7 +11,7 @@
                 "ry": 18.0,
                 "title": "Quality of Energy",
                 "text": "#DROOLS%Emotions%GeneralText#",
-                "maxLineSize": 85,
+                "maxLineSize": 84,
                 "backgroundColor": "#008080",
                 "textColor": "#ffffff"
             },

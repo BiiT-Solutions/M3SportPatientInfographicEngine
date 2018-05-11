@@ -257,7 +257,7 @@
      {
     "content": {
       "type": "text",
-      "contentText": "#DROOLS%MaximumVO2%ScoreText#",
+      "contentText": "Uw maximale zuurstofopname capaciteit is ",
       "text-anchor":"start",
       "maxLineSize": 70,
       "style": "font-family:Helvetica;font-size:25px;font-style:normal;font-variant:normal; font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
