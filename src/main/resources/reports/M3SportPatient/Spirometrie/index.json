@@ -9,6 +9,18 @@
 	"selected":false,
 	"isGroup":false
 	},{
+	"jsonFile":"FEV1 Score",
+	"jsonVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	},{
+	"jsonFile":"FVC Score",
+	"jsonVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	},{
 	"jsonFile":"Lungs Risk",
 	"jsonVersion":1,
 	"selectable":true,

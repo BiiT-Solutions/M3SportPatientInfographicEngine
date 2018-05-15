@@ -85,6 +85,12 @@
 	"selectable":true,
 	"selected":false,
 	"isGroup":true
+	},
+	{
+	"jsonFile":"Spirometrie",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
 	}
 	
 ]
