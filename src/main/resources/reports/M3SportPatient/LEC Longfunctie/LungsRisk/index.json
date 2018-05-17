@@ -3,11 +3,11 @@
 	{
 	"jsonFile":"Score",
 	"jsonVersion":1,
-	"examinationFormName":"Spirometrie",
+	"examinationFormName":"LEC Longfunctie",
 	"examinationFormVersion":1,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false
-	},
+	}
 	
 ]

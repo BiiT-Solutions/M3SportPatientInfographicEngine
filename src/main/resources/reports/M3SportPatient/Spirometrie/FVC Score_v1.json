@@ -25,9 +25,21 @@
     {
       "content": {
         "type": "text",
-        "contentText": "Longinhoud in liters",
-        "maxLineSize": 73,
+        "contentText": "FVC",
+        "maxLineSize": 35,
         "style": "font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+      },
+      "origin": {
+        "x": 280,
+        "y": 105
+      }
+    },
+    {
+      "content": {
+        "type": "text",
+        "contentText": "#DROOLS%FVC%ScoreText#",
+        "maxLineSize": 60,
+        "style": "font-family:Helvetica;font-size:25px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
       },
       "origin": {
         "x": 300,

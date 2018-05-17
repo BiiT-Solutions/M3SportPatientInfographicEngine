@@ -11,17 +11,21 @@
 	},{
 	"jsonFile":"FEV1 Score",
 	"jsonVersion":1,
+	"examinationFormName":"Spirometrie",
+	"examinationFormVersion":1,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false
 	},{
 	"jsonFile":"FVC Score",
 	"jsonVersion":1,
+	"examinationFormName":"Spirometrie",
+	"examinationFormVersion":1,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false
 	},{
-	"jsonFile":"Lungs Risk",
+	"jsonFile":"LungsRisk",
 	"jsonVersion":1,
 	"selectable":true,
 	"selected":false,

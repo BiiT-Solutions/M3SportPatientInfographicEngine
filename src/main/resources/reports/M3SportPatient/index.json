@@ -17,7 +17,7 @@
 	"examinationFormName":"100 FMS Scoring Form",
 	"examinationFormVersion":1,
 	"selectable":false,
-	"selected":true	,
+	"selected":false,
 	"isGroup":false
 	},{
 	"jsonFile":"EnergyBalance",
