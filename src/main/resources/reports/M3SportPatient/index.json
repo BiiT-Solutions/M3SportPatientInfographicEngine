@@ -91,6 +91,12 @@
 	"selectable":true,
 	"selected":false,
 	"isGroup":true
+	},
+	{
+	"jsonFile":"LEC Longfunctie",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
 	}
 	
 ]
