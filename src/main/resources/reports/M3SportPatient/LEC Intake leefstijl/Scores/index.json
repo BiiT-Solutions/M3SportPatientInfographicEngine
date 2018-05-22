@@ -1,0 +1,91 @@
+[
+	{
+		"jsonFile": "EnergyBalance",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Intake leefstijl",
+		"examinationFormVersion": 3,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},{
+		"jsonFile": "Energy Balance Goal",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Intake leefstijl",
+		"examinationFormVersion": 3,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Body",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Intake leefstijl",
+		"examinationFormVersion": 3,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Body Goal",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Intake leefstijl",
+		"examinationFormVersion": 3,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Emotions",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Intake leefstijl",
+		"examinationFormVersion": 3,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Emotions Goal",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Intake leefstijl",
+		"examinationFormVersion": 3,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Mind",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Intake leefstijl",
+		"examinationFormVersion": 3,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Mind Goal",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Intake leefstijl",
+		"examinationFormVersion": 3,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Spirit",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Intake leefstijl",
+		"examinationFormVersion": 3,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Spirit Goal",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Intake leefstijl",
+		"examinationFormVersion": 3,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	}
+]

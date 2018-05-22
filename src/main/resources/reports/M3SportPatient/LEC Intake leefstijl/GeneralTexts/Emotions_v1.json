@@ -1,0 +1,27 @@
+{
+    "type": "freeLayout",
+    "background": {
+        "backgroundColor": "#e4f5e6"
+    },
+    "elements": [
+        {
+            "content": {
+                "type": "text-field-w-title",
+                "id": "rect",
+                "ry": 18.0,
+                "title": "Quality of Energy",
+                "text": "#DROOLS%Emotions%GeneralText#",
+                "maxLineSize": 84,
+                "backgroundColor": "#008080",
+                "textColor": "#ffffff"
+            },
+            "origin": {
+                "x": 0,
+                "y": 0
+            },
+            "size": {
+                "width": 960.0
+            }
+        }
+    ]
+}

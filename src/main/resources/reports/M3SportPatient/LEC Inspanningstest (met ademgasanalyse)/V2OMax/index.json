@@ -1,0 +1,30 @@
+[
+	{
+		"jsonFile": "GeneralText",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Centrum Inspanningstest (met ademgasanalyse)",
+		"examinationFormVersion": 5,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Score",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Centrum Inspanningstest (met ademgasanalyse)",
+		"examinationFormVersion": 5,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	}
+	,
+	{
+		"jsonFile": "ScoreTable",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Centrum Inspanningstest (met ademgasanalyse)",
+		"examinationFormVersion": 5,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	}
+]

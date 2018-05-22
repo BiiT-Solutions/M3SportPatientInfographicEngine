@@ -97,6 +97,48 @@
 	"selectable":true,
 	"selected":false,
 	"isGroup":true
+	},
+	{
+	"jsonFile":"LEC Intake fysiek",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
+	"jsonFile":"LEC Intake leefstijl",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
+	"jsonFile":"LEC Biometrie",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
+	"jsonFile":"LEC Kracht",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
+	"jsonFile":"LEC Inspanningstest (met ademgasanalyse)",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
+	"jsonFile":"LEC ESS",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
+	"jsonFile":"LEC Voeding",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
 	}
 	
 ]

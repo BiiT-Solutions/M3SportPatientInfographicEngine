@@ -1,0 +1,34 @@
+
+[{
+	"jsonFile":"CompanyImage",
+	"jsonVersion":1,
+	"selectable":false,
+	"selected":true,
+	"isGroup":false
+	},
+	{
+	"jsonFile":"Title",
+	"jsonVersion":1,
+	"examinationFormName":"LEC Intake fysiek",
+	"examinationFormVersion":2,
+	"selectable":false,
+	"selected":true,
+	"isGroup":false
+	},{
+	"jsonFile":"FormResult",
+	"jsonVersion":1,
+	"examinationFormName":"LEC Intake fysiek",
+	"examinationFormVersion":2,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	},{
+	"jsonFile":"Conclusion",
+	"jsonVersion":1,
+	"examinationFormName":"LEC Intake fysiek",
+	"examinationFormVersion":2,
+	"selectable":false,
+	"selected":true,
+	"isGroup":false
+	}
+]
