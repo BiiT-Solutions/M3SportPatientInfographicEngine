@@ -1,6 +1,8 @@
 package com.biit.infographic.engine.patient.m3sport;
 
 import java.io.IOException;
+import java.text.SimpleDateFormat;
+import java.util.Date;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedHashSet;
@@ -36,6 +38,7 @@ import com.biit.infographic.engine.types.IInfographicEngineContext;
 import com.biit.infographic.engine.types.IParameter;
 import com.biit.infographic.engine.types.InfographicDefinition;
 import com.biit.usmo.core.drools.IDroolsReader;
+import com.biit.usmo.core.security.ISecurityService;
 import com.biit.usmo.persistence.dao.IExaminationFormDao;
 import com.biit.usmo.persistence.dao.IExaminationResultDao;
 import com.biit.usmo.persistence.entity.Appointment;
@@ -49,9 +52,12 @@ import com.google.gson.GsonBuilder;
 @HotBean(priority = 2)
 @Qualifier("m3sport")
 public class PatientEngineDataSource implements IEngineDataSource {
-
+	private static final String DATE_FORMAT = "dd-M-yyyy";
 	@Autowired
 	private IDroolsReader droolsReader;
+
+	@Autowired
+	private ISecurityService securityService;
 
 	@Autowired
 	private IExaminationResultDao examinationResultDao;
@@ -108,7 +114,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 			}
 
 		}
-		InfographicEngineLogger.debug(getClass().toString(),"Filled params: '"+filledParams+"'.");
+		InfographicEngineLogger.debug(getClass().toString(), "Filled params: '" + filledParams + "'.");
 		return filledParams;
 	}
 
@@ -119,17 +125,48 @@ public class PatientEngineDataSource implements IEngineDataSource {
 		if (examinationResult.getReportContent() != null) {
 			for (IParameter parameter : parameters) {
 				for (String attribute : parameter.getAttributes().keySet()) {
-					if (attribute.equalsIgnoreCase(AttributeType.CONCLUSION.name())) {
-						String attributeValue = new GsonBuilder().create().toJson(examinationResult.getReportContent().getConclusion());
+					// This makes attributes case sensitive so be aware in the
+					// report
+					String attributeValue = "";
+					switch (AttributeType.valueOf(attribute)) {
+					case CONCLUSION:
+						attributeValue = new GsonBuilder().create().toJson(examinationResult.getReportContent().getConclusion());
 						parameter.getAttributes().put(attribute, attributeValue);
 						InfographicEngineLogger.debug(getClass().toString(),
 								String.format("Conclusion found for '" + parameter.getName() + "' is '" + examinationResult.getReportContent().getConclusion() + "'."));
-					} else if (attribute.equalsIgnoreCase(AttributeType.FORMRESULT.name())) {
-						String attributeValue = ExaminationResultToInfographicsQuestionnaire.getQuestionsAnswers(examinationResult);
-						parameter.getAttributes().put(attribute, attributeValue);
-						InfographicEngineLogger.debug(getClass().toString(),
-								String.format("Question answers found for '" + parameter.getName() + "'."));
+						break;
+
+					case FORMRESULT:
+						attributeValue = ExaminationResultToInfographicsQuestionnaire.getQuestionsAnswers(examinationResult);
+						InfographicEngineLogger.debug(getClass().toString(), String.format("Question answers found for '" + parameter.getName() + "'."));
+						break;
+
+					case APPOINTMENT_START:
+						SimpleDateFormat format = new SimpleDateFormat(DATE_FORMAT);
+						attributeValue = format.format(new Date(appointment.getStartTime().getTime()));
+						InfographicEngineLogger.debug(getClass().toString(), String.format("Appointment date found for ' %s '.", parameter.getName()));
+						break;
+
+					case DOCTOR_FIRST_NAME:
+						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getFirstName();
+						break;
+
+					case DOCTOR_LAST_NAME:
+						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getLastName();
+						break;
+
+					case PATIENT_FIRST_NAME:
+						attributeValue = appointment.getPatient().getFirstname();
+						break;
+					case PATIENT_LAST_NAME:
+						attributeValue = appointment.getPatient().getLastname();
+						break;
+					default:
+						InfographicEngineLogger.warning(getClass().getName(), "Attribute '" + attribute + "' doesn't match any of the defined attributes.");
+						return;
 					}
+					parameter.getAttributes().put(attribute, attributeValue);
+
 				}
 			}
 		}
@@ -146,7 +183,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 		// Set user UI selections for desired values from database.
 		setGoalsDesiredValue(examinationResult, infographicDefinition, parameters);
 	}
-	
+
 	/**
 	 * Desired value of a goal is defined by a doctor using the UI. Obtain them
 	 * from database.
@@ -201,7 +238,8 @@ public class PatientEngineDataSource implements IEngineDataSource {
 
 		examinationResult.getFormResult();
 		String droolsAnswer = droolsReader.getResultsFromDrools(examinationResult.getFormResult(), appointment.getPatient().getPatientId());
-		InfographicEngineLogger.debug(getClass().getName(),"Set drools variables for examination '"+examinationResult.getFormResult().getLabel()+"'. Response from drools: '"+droolsAnswer+"'");
+		InfographicEngineLogger.debug(getClass().getName(), "Set drools variables for examination '" + examinationResult.getFormResult().getLabel()
+				+ "'. Response from drools: '" + droolsAnswer + "'");
 		if (droolsAnswer == null || droolsAnswer.length() == 0) {
 			InfographicEngineLogger.warning(getClass().getName(), "No response for: " + examinationResult.getFormResult().toJson());
 		} else {
@@ -211,10 +249,10 @@ public class PatientEngineDataSource implements IEngineDataSource {
 				DocumentBuilder builder = domFactory.newDocumentBuilder();
 				Document document = builder.parse(new StringStreamSource(droolsAnswer).getInputStream());
 				XPath xpath = XPathFactory.newInstance().newXPath();
-				
+
 				LinkedHashSet<TreeObject> formElements = examinationResult.getFormResult().getAllChildrenInHierarchy();
 				// Allow to search on the form root too
-				formElements.add(examinationResult.getFormResult());				
+				formElements.add(examinationResult.getFormResult());
 				for (TreeObject formElement : formElements) {
 					for (IParameter parameter : parameters) {
 						// Search for any variable defined in the parameters
