@@ -52,7 +52,7 @@ import com.google.gson.GsonBuilder;
 @HotBean(priority = 2)
 @Qualifier("m3sport")
 public class PatientEngineDataSource implements IEngineDataSource {
-	private static final String DATE_FORMAT = "dd-M-yyyy";
+	private static final String DATE_FORMAT = "dd-MM-yyyy";
 	@Autowired
 	private IDroolsReader droolsReader;
 
@@ -125,48 +125,32 @@ public class PatientEngineDataSource implements IEngineDataSource {
 		if (examinationResult.getReportContent() != null) {
 			for (IParameter parameter : parameters) {
 				for (String attribute : parameter.getAttributes().keySet()) {
-					// This makes attributes case sensitive so be aware in the
-					// report
 					String attributeValue = "";
-					switch (AttributeType.valueOf(attribute)) {
-					case CONCLUSION:
+					if (attribute.equalsIgnoreCase(AttributeType.CONCLUSION.name())) {
 						attributeValue = new GsonBuilder().create().toJson(examinationResult.getReportContent().getConclusion());
 						parameter.getAttributes().put(attribute, attributeValue);
 						InfographicEngineLogger.debug(getClass().toString(),
 								String.format("Conclusion found for '" + parameter.getName() + "' is '" + examinationResult.getReportContent().getConclusion() + "'."));
-						break;
-
-					case FORMRESULT:
+					} else if (attribute.equalsIgnoreCase(AttributeType.FORMRESULT.name())) {
 						attributeValue = ExaminationResultToInfographicsQuestionnaire.getQuestionsAnswers(examinationResult);
 						InfographicEngineLogger.debug(getClass().toString(), String.format("Question answers found for '" + parameter.getName() + "'."));
-						break;
-
-					case APPOINTMENT_START:
+					} else if (attribute.equalsIgnoreCase(AttributeType.APPOINTMENT_START.name())) {
 						SimpleDateFormat format = new SimpleDateFormat(DATE_FORMAT);
 						attributeValue = format.format(new Date(appointment.getStartTime().getTime()));
 						InfographicEngineLogger.debug(getClass().toString(), String.format("Appointment date found for ' %s '.", parameter.getName()));
-						break;
-
-					case DOCTOR_FIRST_NAME:
+					} else if (attribute.equalsIgnoreCase(AttributeType.DOCTOR_FIRST_NAME.name())) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getFirstName();
-						break;
-
-					case DOCTOR_LAST_NAME:
+					} else if (attribute.equalsIgnoreCase(AttributeType.DOCTOR_LAST_NAME.name())) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getLastName();
-						break;
-
-					case PATIENT_FIRST_NAME:
+					} else if (attribute.equalsIgnoreCase(AttributeType.PATIENT_FIRST_NAME.name())) {
 						attributeValue = appointment.getPatient().getFirstname();
-						break;
-					case PATIENT_LAST_NAME:
+					} else if (attribute.equalsIgnoreCase(AttributeType.PATIENT_LAST_NAME.name())) {
 						attributeValue = appointment.getPatient().getLastname();
-						break;
-					default:
+					} else {
 						InfographicEngineLogger.warning(getClass().getName(), "Attribute '" + attribute + "' doesn't match any of the defined attributes.");
 						return;
 					}
 					parameter.getAttributes().put(attribute, attributeValue);
-
 				}
 			}
 		}
