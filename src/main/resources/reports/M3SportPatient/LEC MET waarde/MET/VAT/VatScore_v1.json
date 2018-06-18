@@ -10,7 +10,7 @@
 			"content": {
 				"type": "score-selector",
 				"id": "score-selector",
-				"value": "#DROOLS%VAT%Value",
+				"value": "#DROOLS%VAT%Value#",
 				"min": 1,
 				"max": 15,
 				"numericLabels": [

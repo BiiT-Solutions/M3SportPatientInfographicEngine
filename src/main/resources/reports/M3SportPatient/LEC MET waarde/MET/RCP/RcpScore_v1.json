@@ -10,7 +10,7 @@
 			"content": {
 				"type": "score-selector",
 				"id": "score-selector",
-				"value": "#DROOLS%RCP%Value",
+				"value": "#DROOLS%RCP%Value#",
 				"min": 1,
 				"max": 15,
 				"numericLabels": [
