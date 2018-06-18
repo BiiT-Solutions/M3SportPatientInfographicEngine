@@ -1,0 +1,28 @@
+{
+	"type": "freeLayout",
+	"width": 960,
+	"background": {
+		"backgroundColor": "#e4f5e6"
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "text-field-w-title",
+				"id": "rect",
+				"ry": 18.0,
+				"text": "it's a test'",
+				"title": "Langdurige activiteiten en MET-Waarde",
+				"maxLineSize": 57,
+				"backgroundColor": "#008080",
+				"textColor": "#ffffff"
+			},
+			"origin": {
+				"x": 150,
+				"y": 20
+			},
+			"size": {
+				"width": 740
+			}
+		}
+	]
+}

@@ -1,0 +1,29 @@
+[
+	{
+		"jsonFile": "GeneralText",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC MET waarde",
+		"examinationFormVersion": 1,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "MAX",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "RCP",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "VAT",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	}
+]

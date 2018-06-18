@@ -99,6 +99,12 @@
 	"isGroup":true
 	},
 	{
+	"jsonFile":"LEC MET waarde",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
 	"jsonFile":"LEC Intake fysiek",
 	"selectable":true,
 	"selected":false,

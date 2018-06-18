@@ -1,0 +1,20 @@
+[
+	{
+		"jsonFile": "GeneralText",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC MET waarde",
+		"examinationFormVersion": 1,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "RcpScore",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC MET waarde",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	}
+]
