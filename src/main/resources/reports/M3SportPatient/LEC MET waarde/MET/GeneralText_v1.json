@@ -10,7 +10,7 @@
 				"type": "text-field-w-title",
 				"id": "rect",
 				"ry": 18.0,
-				"text": "it's a test'",
+				"text": "#DROOLS%VAT%GeneralText#",
 				"title": "Langdurige activiteiten en MET-Waarde",
 				"maxLineSize": 57,
 				"backgroundColor": "#008080",
