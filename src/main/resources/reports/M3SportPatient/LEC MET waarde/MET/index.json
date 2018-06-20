@@ -9,21 +9,9 @@
 		"isGroup": false
 	},
 	{
-		"jsonFile": "MAX",
-		"selectable": true,
-		"selected": false,
-		"isGroup": true
-	},
-	{
-		"jsonFile": "RCP",
-		"selectable": true,
-		"selected": false,
-		"isGroup": true
-	},
-	{
-		"jsonFile": "VAT",
+		"jsonFile": "Scores",
 		"selectable": true,
 		"selected": false,
 		"isGroup": true
 	}
-]
+]	
