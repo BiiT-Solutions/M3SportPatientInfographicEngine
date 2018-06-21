@@ -8,216 +8,6 @@
 	"elements": [
 		{
 			"content": {
-				"type": "basicshape",
-				"id": "rect",
-				"ry": 5.0,
-				"style": "fill:#1d841d;fill-opacity:1.0;stroke-width:0.0"
-			},
-			"origin": {
-				"x": 580,
-				"y": 130
-			},
-			"size": {
-				"width": 200.0,
-				"height": 30.0
-			}
-		},
-		{
-			"content": {
-				"type": "basicshape",
-				"id": "rect",
-				"ry": 5.0,
-				"style": "fill:#46b346;fill-opacity:1.0;stroke-width:0.0"
-			},
-			"origin": {
-				"x": 580,
-				"y": 160
-			},
-			"size": {
-				"width": 200.0,
-				"height": 30.0
-			}
-		},
-		{
-			"content": {
-				"type": "basicshape",
-				"id": "rect",
-				"ry": 5.0,
-				"style": "fill:#f1b900;fill-opacity:1.0;stroke-width:0.0"
-			},
-			"origin": {
-				"x": 580,
-				"y": 190
-			},
-			"size": {
-				"width": 200.0,
-				"height": 30.0
-			}
-		},
-		{
-			"content": {
-				"type": "basicshape",
-				"id": "rect",
-				"ry": 5.0,
-				"style": "fill:#ff7b23;fill-opacity:1.0;stroke-width:0.0"
-			},
-			"origin": {
-				"x": 580,
-				"y": 220
-			},
-			"size": {
-				"width": 200.0,
-				"height": 30.0
-			}
-		},
-		{
-			"content": {
-				"type": "basicshape",
-				"id": "rect",
-				"ry": 5.0,
-				"style": "fill:#ff2a2a;fill-opacity:1.0;stroke-width:0.0"
-			},
-			"origin": {
-				"x": 580,
-				"y": 250
-			},
-			"size": {
-				"width": 200.0,
-				"height": 30.0
-			}
-		},
-		{
-			"content": {
-				"type": "text",
-				"contentText": "Uitstekend",
-				"text-anchor": "middle",
-				"maxLineSize": 20,
-				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-			},
-			"origin": {
-				"x": 680,
-				"y": 150
-			}
-		},
-		{
-			"content": {
-				"type": "text",
-				"contentText": "Goed",
-				"text-anchor": "middle",
-				"maxLineSize": 20,
-				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-			},
-			"origin": {
-				"x": 680,
-				"y": 180
-			}
-		},
-		{
-			"content": {
-				"type": "text",
-				"contentText": "Gemiddeld",
-				"text-anchor": "middle",
-				"maxLineSize": 20,
-				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-			},
-			"origin": {
-				"x": 680,
-				"y": 210
-			}
-		},
-		{
-			"content": {
-				"type": "text",
-				"contentText": "Matig",
-				"text-anchor": "middle",
-				"maxLineSize": 20,
-				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-			},
-			"origin": {
-				"x": 680,
-				"y": 240
-			}
-		},
-		{
-			"content": {
-				"type": "text",
-				"contentText": "Zwak",
-				"text-anchor": "middle",
-				"maxLineSize": 20,
-				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-			},
-			"origin": {
-				"x": 680,
-				"y": 270
-			}
-		},
-		{
-			"content": {
-				"type": "text",
-				"contentText": "> 34",
-				"text-anchor": "middle",
-				"maxLineSize": 20,
-				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-			},
-			"origin": {
-				"x": 860,
-				"y": 150
-			}
-		},
-		{
-			"content": {
-				"type": "text",
-				"contentText": "30 - 34",
-				"text-anchor": "middle",
-				"maxLineSize": 20,
-				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-			},
-			"origin": {
-				"x": 860,
-				"y": 180
-			}
-		},
-		{
-			"content": {
-				"type": "text",
-				"contentText": "27 - 30",
-				"text-anchor": "middle",
-				"maxLineSize": 20,
-				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-			},
-			"origin": {
-				"x": 860,
-				"y": 210
-			}
-		},
-		{
-			"content": {
-				"type": "text",
-				"contentText": "23 - 27",
-				"text-anchor": "middle",
-				"maxLineSize": 20,
-				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-			},
-			"origin": {
-				"x": 860,
-				"y": 240
-			}
-		},
-		{
-			"content": {
-				"type": "text",
-				"contentText": "< 23",
-				"text-anchor": "middle",
-				"maxLineSize": 20,
-				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-			},
-			"origin": {
-				"x": 860,
-				"y": 270
-			}
-		},
-		{
-			"content": {
 				"type": "text",
 				"contentText": "VO2max",
 				"text-anchor": "start",
@@ -257,76 +47,58 @@
 		},
 		{
 			"content": {
-				"type": "text",
-				"contentText": "Uw maximale zuurstofopname capaciteit is ",
-				"text-anchor": "start",
-				"maxLineSize": 70,
-				"style": "font-family:Helvetica;font-size:25px;font-style:normal;font-variant:normal; font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-			},
-			"origin": {
-				"x": 20,
-				"y": 95
-			}
-		},
-		{
-			"content": {
-				"type": "text",
-				"contentText": "#DROOLS%MaximumVO2%Translation#",
-				"text-anchor": "start",
-				"maxLineSize": 20,
-				"style": "font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%MaximumVO2%Color#;fill-opacity:1.0;stroke:none"
-			},
-			"origin": {
-				"x": 500,
-				"y": 95
-			}
-		},
-		{
-			"content": {
 				"type": "score-selector",
 				"id": "score-selector",
 				"value": [
 					{
-						"label": "VO2",
+						"label": "V02",
 						"value": "#DROOLS%MaximumVO2%Value#"
 					}
 				],
-				"min": 20,
-				"max": 37,
-				"numericLabels": [
-					"20",
-					"37"
+				"min": 23,
+				"max": 50,
+				"numericLabels": [],
+				"insideBarLabels": [
+					"28",
+					"31.7",
+					"34.5",
+					"39.0",
+					"44.7"
 				],
-				"complexLabels": [
+				"bellowBarLabels": [
 					{
-						"number": "20",
+						"number": "23",
+						"text": "Erg zwak"
+					},
+					{
+						"number": "28",
 						"text": "Zwak"
 					},
 					{
-						"number": "23",
-						"text": "Matig"
+						"number": "31.7",
+						"text": "Fair"
 					},
 					{
-						"number": "27",
-						"text": "Gemiddeld"
-					},
-					{
-						"number": "30",
+						"number": "34.5",
 						"text": "Goed"
 					},
 					{
-						"number": "34",
+						"number": "39",
 						"text": "Uitstekend"
 					},
 					{
-						"number": "37",
-						"text": "superior"
+						"number": "44.7",
+						"text": "Superior"
+					},
+					{
+						"number": "50",
+						"text": "Superior"
 					}
 				]
 			},
 			"origin": {
 				"x": 15,
-				"y": 370
+				"y": 120
 			},
 			"size": {
 				"width": 40.0,
@@ -341,8 +113,8 @@
 				"style": "fill:#008080;fill-opacity:1.0;stroke-width:0.0"
 			},
 			"origin": {
-				"x": 10,
-				"y": 130
+				"x": 20,
+				"y": 230
 			},
 			"size": {
 				"width": 560.0,
@@ -358,8 +130,8 @@
 				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
 			},
 			"origin": {
-				"x": 20,
-				"y": 150
+				"x": 30,
+				"y": 250
 			}
 		}
 	]

@@ -12,11 +12,11 @@
 				"id": "big-table",
 				"headRow": [
 					"Activiteit",
-					"MET-waarde"
+					"VAT MET waarde"
 				],
 				"columnSizes": [
-					780,
-					150
+					750,
+					180
 				],
 				"groups": [
 					{
