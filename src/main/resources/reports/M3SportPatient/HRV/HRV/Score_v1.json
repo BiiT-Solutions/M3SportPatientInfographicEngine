@@ -1,0 +1,68 @@
+ {
+	"type": "freeLayout",
+	"width": 1000,
+	"height": 200,
+	"background": {
+		"backgroundColor": "#e4f5e6"
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "score-selector",
+				"id": "score-selector",
+				"value": [
+					{
+						"label": "HRV",
+						"value": "#DROOLS%HRV%Value#"
+					}
+				],
+				"min": 1,
+				"max": 15,
+				"numericLabels": [],
+				"insideBarLabels": [],
+				"complexLabels": [
+					{
+						"number": "1",
+						"text": "erg laag"
+					},
+					{
+						"number": "3",
+						"text": "laag"
+					},
+					{
+						"number": "4",
+						"text": "matig"
+					},
+					{
+						"number": "6",
+						"text": "voldoende"
+					},
+					{
+						"number": "8",
+						"text": "goed"
+					},
+					{
+						"number": "10",
+						"text": "erg goed"
+					},
+					{
+						"number": "12",
+						"text": "uitstekend"
+					},
+					{
+						"number": "15",
+						"text": "uitstekend"
+					}
+				]
+			},
+			"origin": {
+				"x": 100,
+				"y": 70
+			},
+			"size": {
+				"width": 40.0,
+				"height": 30
+			}
+		}
+	]
+}

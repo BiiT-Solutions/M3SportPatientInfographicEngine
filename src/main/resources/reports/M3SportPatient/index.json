@@ -69,6 +69,18 @@
 	"isGroup":true
 	},
 	{
+	"jsonFile":"BMR",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
+	"jsonFile":"HRV",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
 	"jsonFile":"Voeding",
 	"selectable":true,
 	"selected":false,
