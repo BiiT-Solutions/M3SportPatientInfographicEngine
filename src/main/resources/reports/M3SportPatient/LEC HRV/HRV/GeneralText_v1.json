@@ -11,7 +11,7 @@
 				"id": "rect",
 				"ry": 18.0,
 				"text": "Eengezondhartslaat,andersdanjezoudenken,nietmetderegelmaatvaneenmetronoom.Detijdtussentweehartslagenvarieert.Dievariatieweerspiegeltdeflexibeleaanpassingvanhethartaanallerleiinvloeden.Vanuithetlichaamzelfenvanbuitenaf.Dezevariatieisdusgezond.Bijeenhartslagvan60perminuutklopthethartgeregeldeveneensnelleroflangzamerafhankelijkvanofuin-ofuitademt,praat,eetdetrapoploopt,ofeenanderefysiekeinspanningdoet.Daarnaasttreedtdeehartslagvariatieookopalsuonderinvloedstaatvanbepaaldeemoties.Dehartslagvariatiezegtietsoveruwconditieenstressniveau.Weinighartslagvariatiekansamenhangenmetuiteenlopendegezondheidsproblemenalsvermoeidheid,spanningofziekte.",
-				"title": "Langdurige activiteiten en MET-Waarde",
+				"title": "HRV",
 				"maxLineSize": 57,
 				"backgroundColor": "#008080",
 				"textColor": "#ffffff"
@@ -21,7 +21,7 @@
 				"y": 40
 			},
 			"size": {
-				"width": 660.0
+				"width": 715.0
 			}
 		},
 		{
@@ -41,29 +41,15 @@
 		{
 			"content": {
 				"type": "svg",
-				"id": "lungs"
-			},
-			"origin": {
-				"x": 60,
-				"y": 40
-			},
-			"size": {
-				"width": 180.0,
-				"height": 180.0
-			}
-		},
-		{
-			"content": {
-				"type": "svg",
 				"id": "bloodPressure"
 			},
 			"origin": {
-				"x": 130,
-				"y": 130
+				"x": 85,
+				"y": 90
 			},
 			"size": {
-				"width": 70.0,
-				"height": 70.0
+				"width": 140,
+				"height": 140
 			}
 		}
 	]

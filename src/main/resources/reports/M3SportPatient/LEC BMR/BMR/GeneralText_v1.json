@@ -10,8 +10,8 @@
                 "type": "text-field-w-title",
                 "id": "rect",
                 "ry": 18.0,
-                "text": "vat text",
-                "title": "VAT",
+                "text": "#DROOLS%MaximumVO2%GeneralText#",
+                "title": "BMR score",
                 "maxLineSize": 57,
                 "backgroundColor": "#008080",
                 "textColor": "#ffffff"

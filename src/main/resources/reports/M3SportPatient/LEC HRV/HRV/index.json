@@ -2,16 +2,16 @@
 	{
 		"jsonFile": "GeneralText",
 		"jsonVersion": 1,
-		"examinationFormName": "LEC MET waarde",
+		"examinationFormName": "LEC HRV",
 		"examinationFormVersion": 1,
 		"selectable": false,
 		"selected": true,
 		"isGroup": false
 	},
 	{
-		"jsonFile": "VatScore",
+		"jsonFile": "Score",
 		"jsonVersion": 1,
-		"examinationFormName": "LEC MET waarde",
+		"examinationFormName": "LEC HRV",
 		"examinationFormVersion": 1,
 		"selectable": true,
 		"selected": false,

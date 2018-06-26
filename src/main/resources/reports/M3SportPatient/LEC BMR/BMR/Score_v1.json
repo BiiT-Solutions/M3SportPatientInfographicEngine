@@ -1,7 +1,7 @@
  {
 	"type": "freeLayout",
 	"width": 1000,
-	"height": 200,
+	"height": 160,
 	"background": {
 		"backgroundColor": "#e4f5e6"
 	},
@@ -16,42 +16,26 @@
 						"value": "#DROOLS%HRV%Value#"
 					}
 				],
-				"min": 1,
-				"max": 15,
+				"min": 1000,
+				"max": 2000,
 				"numericLabels": [],
 				"insideBarLabels": [],
 				"complexLabels": [
 					{
-						"number": "1",
-						"text": "erg laag"
+						"number": "1000",
+						"text": "Langzaam"
 					},
 					{
-						"number": "3",
-						"text": "laag"
+						"number": "1323",
+						"text": "Normaal"
 					},
 					{
-						"number": "4",
-						"text": "matig"
+						"number": "1754",
+						"text": "Snel"
 					},
 					{
-						"number": "6",
-						"text": "voldoende"
-					},
-					{
-						"number": "8",
-						"text": "goed"
-					},
-					{
-						"number": "10",
-						"text": "erg goed"
-					},
-					{
-						"number": "12",
-						"text": "uitstekend"
-					},
-					{
-						"number": "15",
-						"text": "uitstekend"
+						"number": "2000",
+						"text": ""
 					}
 				]
 			},

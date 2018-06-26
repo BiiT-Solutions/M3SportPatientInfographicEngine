@@ -9,7 +9,7 @@
 	{
 		"jsonFile": "Title",
 		"jsonVersion": 1,
-		"examinationFormName": "HRV",
+		"examinationFormName": "LEC HRV",
 		"examinationFormVersion": 1,
 		"selectable": false,
 		"selected": true,
@@ -24,7 +24,7 @@
 	{
 		"jsonFile": "Conclusion",
 		"jsonVersion": 1,
-		"examinationFormName": "HRV",
+		"examinationFormName": "LEC HRV",
 		"examinationFormVersion": 1,
 		"selectable": false,
 		"selected": true,
