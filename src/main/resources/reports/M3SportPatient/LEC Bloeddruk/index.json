@@ -1,0 +1,45 @@
+[
+	{
+		"jsonFile": "CompanyImage",
+		"jsonVersion": 1,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Title",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Bloeddruk",
+		"examinationFormVersion": 1,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Measurements",
+		"selectable": false,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "BMI",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "Blood Pressure",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "Conclusion",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Bloeddruk",
+		"examinationFormVersion": 1,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	}
+]
