@@ -1,14 +1,5 @@
 [
 	{
-		"jsonFile": "Title",
-		"jsonVersion": 1,
-		"examinationFormName": "LEC Bloeddruk",
-		"examinationFormVersion": 1,
-		"selectable": false,
-		"selected": true,
-		"isGroup": false
-	},
-	{
 		"jsonFile": "GeneralText",
 		"jsonVersion": 1,
 		"examinationFormName": "LEC Bloeddruk",
