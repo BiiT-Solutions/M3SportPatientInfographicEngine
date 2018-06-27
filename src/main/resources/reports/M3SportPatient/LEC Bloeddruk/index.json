@@ -16,18 +16,6 @@
 		"isGroup": false
 	},
 	{
-		"jsonFile": "Measurements",
-		"selectable": false,
-		"selected": false,
-		"isGroup": true
-	},
-	{
-		"jsonFile": "BMI",
-		"selectable": true,
-		"selected": false,
-		"isGroup": true
-	},
-	{
 		"jsonFile": "Blood Pressure",
 		"selectable": true,
 		"selected": false,
