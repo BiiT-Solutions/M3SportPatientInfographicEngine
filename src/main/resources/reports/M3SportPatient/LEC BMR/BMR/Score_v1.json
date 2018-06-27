@@ -13,7 +13,7 @@
 				"value": [
 					{
 						"label": "HRV",
-						"value": "#DROOLS%HRV%Value#"
+						"value": 1500
 					}
 				],
 				"min": 1000,

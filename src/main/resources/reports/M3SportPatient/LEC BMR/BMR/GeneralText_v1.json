@@ -10,7 +10,7 @@
                 "type": "text-field-w-title",
                 "id": "rect",
                 "ry": 18.0,
-                "text": "#DROOLS%MaximumVO2%GeneralText#",
+                "text": "its a text",
                 "title": "BMR score",
                 "maxLineSize": 57,
                 "backgroundColor": "#008080",
@@ -22,48 +22,6 @@
             },
             "size": {
                 "width": 660.0
-            }
-        },
-        {
-            "content": {
-                "type": "svg",
-                "id": "circle"
-            },
-            "origin": {
-                "x": 0,
-                "y": 0
-            },
-            "size": {
-                "width": 300.0,
-                "height": 300.0
-            }
-        },
-        {
-            "content": {
-                "type": "svg",
-                "id": "lungs"
-            },
-            "origin": {
-                "x": 60,
-                "y": 40
-            },
-            "size": {
-                "width": 180.0,
-                "height": 180.0
-            }
-        },
-        {
-            "content": {
-                "type": "svg",
-                "id": "bloodPressure"
-            },
-            "origin": {
-                "x": 130,
-                "y": 130
-            },
-            "size": {
-                "width": 70.0,
-                "height": 70.0
             }
         }
     ]
