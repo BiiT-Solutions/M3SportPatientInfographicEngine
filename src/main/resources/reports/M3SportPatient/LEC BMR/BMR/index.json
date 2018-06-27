@@ -2,8 +2,8 @@
 	{
 		"jsonFile": "GeneralText",
 		"jsonVersion": 1,
-		"examinationFormName": "LEC Centrum Inspanningstest (met ademgasanalyse)",
-		"examinationFormVersion": 5,
+		"examinationFormName": "LEC BMR",
+		"examinationFormVersion": 1,
 		"selectable": false,
 		"selected": true,
 		"isGroup": false
@@ -11,8 +11,8 @@
 	{
 		"jsonFile": "Score",
 		"jsonVersion": 1,
-		"examinationFormName": "LEC Centrum Inspanningstest (met ademgasanalyse)",
-		"examinationFormVersion": 5,
+		"examinationFormName": "LEC BMR",
+		"examinationFormVersion": 1,
 		"selectable": true,
 		"selected": false,
 		"isGroup": false

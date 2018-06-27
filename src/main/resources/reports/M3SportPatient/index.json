@@ -135,6 +135,12 @@
 	"isGroup":true
 	},
 	{
+	"jsonFile":"LEC Bloeddruk",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
 	"jsonFile":"LEC Kracht",
 	"selectable":true,
 	"selected":false,
