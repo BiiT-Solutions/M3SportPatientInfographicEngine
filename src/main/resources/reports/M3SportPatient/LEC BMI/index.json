@@ -17,8 +17,8 @@
 	},
 	{
 		"jsonFile": "Measurements",
-		"selectable": false,
-		"selected": false,
+		"selectable": true,
+		"selected": true,
 		"isGroup": true
 	},
 	{
