@@ -87,6 +87,12 @@
 	"isGroup":true
 	},
 	{
+	"jsonFile":"LEC BMR",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
 	"jsonFile":"Voeding",
 	"selectable":true,
 	"selected":false,
