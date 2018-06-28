@@ -2,26 +2,27 @@
 	{
 	"jsonFile":"Title",
 	"jsonVersion":1,
-	"examinationFormName":"LEC Biometrie",
-	"examinationFormVersion":5,
+	"examinationFormName":"LEC BMI",
+	"examinationFormVersion":1,
 	"selectable":false,
 	"selected":true,
 	"isGroup":false
 	},{
-	"jsonFile":"Score",
+	"jsonFile":"Weight",
 	"jsonVersion":1,
-	"examinationFormName":"LEC Biometrie",
-	"examinationFormVersion":5,
+	"examinationFormName":"LEC BMI",
+	"examinationFormVersion":1,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false
-	},{
-	"jsonFile":"Goal",
+	},
+	{
+	"jsonFile":"Height",
 	"jsonVersion":1,
-	"examinationFormName":"LEC Biometrie",
-	"examinationFormVersion":5,
+	"examinationFormName":"LEC BMI",
+	"examinationFormVersion":1,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false
 	}
-	]
+]

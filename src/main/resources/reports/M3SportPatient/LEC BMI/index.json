@@ -9,8 +9,8 @@
 	{
 		"jsonFile": "Title",
 		"jsonVersion": 1,
-		"examinationFormName": "LEC Biometrie",
-		"examinationFormVersion": 5,
+		"examinationFormName": "LEC BMI",
+		"examinationFormVersion": 1,
 		"selectable": false,
 		"selected": true,
 		"isGroup": false
@@ -28,16 +28,10 @@
 		"isGroup": true
 	},
 	{
-		"jsonFile": "Blood Pressure",
-		"selectable": true,
-		"selected": false,
-		"isGroup": true
-	},
-	{
 		"jsonFile": "Conclusion",
 		"jsonVersion": 1,
-		"examinationFormName": "LEC Biometrie",
-		"examinationFormVersion": 5,
+		"examinationFormName": "LEC BMI",
+		"examinationFormVersion": 1,
 		"selectable": false,
 		"selected": true,
 		"isGroup": false
