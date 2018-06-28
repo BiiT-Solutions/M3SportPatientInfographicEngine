@@ -1,13 +1,5 @@
 [
 	{
-	"jsonFile":"Title",
-	"jsonVersion":1,
-	"examinationFormName":"LEC BMI",
-	"examinationFormVersion":1,
-	"selectable":false,
-	"selected":true,
-	"isGroup":false
-	},{
 	"jsonFile":"Weight",
 	"jsonVersion":1,
 	"examinationFormName":"LEC BMI",
