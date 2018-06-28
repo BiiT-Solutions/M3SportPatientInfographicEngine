@@ -57,6 +57,12 @@
 	"isGroup":true
 	},
 	{
+	"jsonFile":"LEC PSK",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
 	"jsonFile":"Kracht test",
 	"selectable":true,
 	"selected":false,

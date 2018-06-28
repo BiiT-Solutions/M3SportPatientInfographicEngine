@@ -97,7 +97,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 						// Obtain goals.
 						setGoalsVariablesValues(examinationResult, appointment, infographicDefinition, parametersByType.get(ParameterType.GOAL));
 
-						// Obtain conclusion.
+						// Obtain defined variables.
 						setUsmoTextsVariablesValues(examinationResult, appointment, parametersByType.get(ParameterType.TEXT));
 
 					} else {
