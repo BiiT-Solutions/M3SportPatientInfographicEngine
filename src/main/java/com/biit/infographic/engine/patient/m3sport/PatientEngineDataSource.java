@@ -64,7 +64,6 @@ public class PatientEngineDataSource implements IEngineDataSource {
 
 	@Autowired
 	private IExaminationFormDao examinationFormDao;
-	
 
 	@Override
 	public Map<InfographicDefinition, Set<IParameter>> getValues(Map<InfographicDefinition, Set<IParameter>> parameters,
@@ -189,9 +188,17 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					InfographicEngineLogger.debug(getClass().toString(),
 							String.format("Appointment date found for ' %s '.", parameter.getName()));
 				} else if (attribute.equalsIgnoreCase(AttributeType.DOCTOR_FIRST_NAME.name())) {
-					attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getFirstName();
+					if(appointment.getPhysiotherapistId() != null) {
+						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getFirstName();
+					} else {
+						attributeValue = "";	
+					}
 				} else if (attribute.equalsIgnoreCase(AttributeType.DOCTOR_LAST_NAME.name())) {
-					attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getLastName();
+					if(appointment.getPhysiotherapistId() != null) {
+						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getLastName();
+					} else {
+						attributeValue = "";	
+					}
 				} else if (attribute.equalsIgnoreCase(AttributeType.PATIENT_FIRST_NAME.name())) {
 					attributeValue = appointment.getPatient().getFirstname();
 				} else if (attribute.equalsIgnoreCase(AttributeType.PATIENT_LAST_NAME.name())) {
