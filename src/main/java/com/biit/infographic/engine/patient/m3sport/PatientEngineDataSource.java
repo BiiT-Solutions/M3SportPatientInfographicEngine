@@ -192,13 +192,13 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					if (appointment.getPhysiotherapistId() != null) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getFirstName();
 					} else {
-						attributeValue = " ";
+						attributeValue = ".";
 					}
 				} else if (attribute.equalsIgnoreCase(AttributeType.DOCTOR_LAST_NAME.name())) {
 					if (appointment.getPhysiotherapistId() != null) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getLastName();
 					} else {
-						attributeValue = " ";
+						attributeValue = ".";
 					}
 				} else if (attribute.equalsIgnoreCase(AttributeType.PATIENT_FIRST_NAME.name())) {
 					attributeValue = appointment.getPatient().getFirstname();
@@ -207,12 +207,11 @@ public class PatientEngineDataSource implements IEngineDataSource {
 				} else if (attribute.equalsIgnoreCase(AttributeType.ORGANIZATION_NAME.name())) {
 					attributeValue = "M3Sport";
 					// attributeValue = appointment.getOrganizationId().toString();
-					try {
-						attributeValue = securityService.getOrganization(appointment.getOrganizationId())
-								.getUniqueName();
-					} catch (UserManagementException e) {
-						InfographicEngineLogger.severe(getClass().toString(), "Error conecting to liferay");
-					}
+					//try {
+						//attributeValue = securityService.getOrganization(appointment.getOrganizationId()).getUniqueName();
+					//} catch (UserManagementException e) {
+						//InfographicEngineLogger.severe(getClass().toString(), "Error conecting to liferay");
+					//}
 				} else {
 					InfographicEngineLogger.warning(getClass().getName(),
 							"Attribute '" + attribute + "' doesn't match any of the defined attributes.");
