@@ -191,13 +191,13 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					if(appointment.getPhysiotherapistId() != null) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getFirstName();
 					} else {
-						attributeValue = "";	
+						attributeValue = ".";	
 					}
 				} else if (attribute.equalsIgnoreCase(AttributeType.DOCTOR_LAST_NAME.name())) {
 					if(appointment.getPhysiotherapistId() != null) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getLastName();
 					} else {
-						attributeValue = "";	
+						attributeValue = ".";	
 					}
 				} else if (attribute.equalsIgnoreCase(AttributeType.PATIENT_FIRST_NAME.name())) {
 					attributeValue = appointment.getPatient().getFirstname();
