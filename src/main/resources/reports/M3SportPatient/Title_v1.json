@@ -1,48 +1,63 @@
 {
-  "width": 960.0,
-  "height": 250.0,
-  "type": "freeLayout",
-  "background":{
-    "backgroundColor":"#e4f5e6"
-  },
-  "elements": [
-      {"content": {
-        "type": "text",
-        "contentText": "M3Sport Report",
-        "maxLineSize": 100,
-        "style": "text-align:center;font-family:Helvetica;font-size:70px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#006060;fill-opacity:1.0;stroke:none",
-        "verticalAlign": "middle",
-        "text-anchor":"middle"
-      },
-      "origin": {
-        "x":  480,
-        "y": 80
-      }
-    },
-    {"content": {
-        "type": "text",
-      "contentText": "Doctor: #TEXT%Text%DOCTOR_FIRST_NAME# #TEXT%Text%DOCTOR_LAST_NAME#",
-        "maxLineSize": 100,
-        "style": "font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#006060;fill-opacity:1.0;stroke:none",
-        "verticalAlign": "middle"
-      },
-      "origin": {
-        "x": 500,
-        "y": 180
-      }
-    }
-    ,
-    {"content": {
-        "type": "text",
-      "contentText": "#TEXT%Text%APPOINTMENT_START#",
-        "maxLineSize": 100,
-        "style": "font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#006060;fill-opacity:1.0;stroke:none",
-        "verticalAlign": "middle"
-      },
-      "origin": {
-        "x": 500,
-        "y": 220
-      }
-    }
- ]
+	"width": 960.0,
+	"height": 270.0,
+	"type": "freeLayout",
+	"background": {
+		"backgroundColor": "#e4f5e6"
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "text",
+				"contentText": "#TEXT%Text%ORGANIZATION_NAME# Report",
+				"maxLineSize": 100,
+				"style": "text-align:center;font-family:Helvetica;font-size:70px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#006060;fill-opacity:1.0;stroke:none",
+				"verticalAlign": "middle",
+				"text-anchor": "middle"
+			},
+			"origin": {
+				"x": 480,
+				"y": 80
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Professional: #TEXT%Text%DOCTOR_FIRST_NAME# #TEXT%Text%DOCTOR_LAST_NAME#",
+				"maxLineSize": 100,
+				"style": "font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#006060;fill-opacity:1.0;stroke:none",
+				"verticalAlign": "middle"
+			},
+			"origin": {
+				"x": 480,
+				"y": 130
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Datum: #TEXT%Text%APPOINTMENT_START#",
+				"maxLineSize": 100,
+				"style": "font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#006060;fill-opacity:1.0;stroke:none",
+				"verticalAlign": "middle"
+			},
+			"origin": {
+				"x": 480,
+				"y": 170
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Klant: #TEXT%Text%PATIENT_FIRST_NAME# #TEXT%Text%PATIENT_LAST_NAME#",
+				"maxLineSize": 100,
+				"style": "font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#006060;fill-opacity:1.0;stroke:none",
+				"verticalAlign": "middle"
+			},
+			"origin": {
+				"x": 480,
+				"y": 210
+			}
+		}
+	]
 }
