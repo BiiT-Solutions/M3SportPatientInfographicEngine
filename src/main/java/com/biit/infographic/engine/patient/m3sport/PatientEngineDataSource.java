@@ -37,6 +37,7 @@ import com.biit.infographic.engine.patient.m3sport.exceptions.InvalidAppointment
 import com.biit.infographic.engine.types.IInfographicEngineContext;
 import com.biit.infographic.engine.types.IParameter;
 import com.biit.infographic.engine.types.InfographicDefinition;
+import com.biit.usermanager.security.exceptions.UserManagementException;
 import com.biit.usmo.core.drools.IDroolsReader;
 import com.biit.usmo.core.security.ISecurityService;
 import com.biit.usmo.persistence.dao.IExaminationFormDao;
@@ -188,16 +189,16 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					InfographicEngineLogger.debug(getClass().toString(),
 							String.format("Appointment date found for ' %s '.", parameter.getName()));
 				} else if (attribute.equalsIgnoreCase(AttributeType.DOCTOR_FIRST_NAME.name())) {
-					if(appointment.getPhysiotherapistId() != null) {
+					if (appointment.getPhysiotherapistId() != null) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getFirstName();
 					} else {
-						attributeValue = ".";	
+						attributeValue = " ";
 					}
 				} else if (attribute.equalsIgnoreCase(AttributeType.DOCTOR_LAST_NAME.name())) {
-					if(appointment.getPhysiotherapistId() != null) {
+					if (appointment.getPhysiotherapistId() != null) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getLastName();
 					} else {
-						attributeValue = ".";	
+						attributeValue = " ";
 					}
 				} else if (attribute.equalsIgnoreCase(AttributeType.PATIENT_FIRST_NAME.name())) {
 					attributeValue = appointment.getPatient().getFirstname();
@@ -205,7 +206,13 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					attributeValue = appointment.getPatient().getLastname();
 				} else if (attribute.equalsIgnoreCase(AttributeType.ORGANIZATION_NAME.name())) {
 					attributeValue = "M3Sport";
-					//attributeValue = appointment.getOrganizationId().toString();
+					// attributeValue = appointment.getOrganizationId().toString();
+					try {
+						attributeValue = securityService.getOrganization(appointment.getOrganizationId())
+								.getUniqueName();
+					} catch (UserManagementException e) {
+						InfographicEngineLogger.severe(getClass().toString(), "Error conecting to liferay");
+					}
 				} else {
 					InfographicEngineLogger.warning(getClass().getName(),
 							"Attribute '" + attribute + "' doesn't match any of the defined attributes.");
