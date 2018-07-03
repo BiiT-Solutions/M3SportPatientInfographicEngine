@@ -10,8 +10,8 @@
                 "type": "text-field-w-title",
                 "id": "rect",
                 "ry": 18.0,
-                "text": "#DROOLS%BMR%ScoreText#",
-                "title": "BMR score",
+                "text": "#DROOLS%BMR%GeneralText#",
+                "title": "BMR",
                 "maxLineSize": 57,
                 "backgroundColor": "#008080",
                 "textColor": "#ffffff"
