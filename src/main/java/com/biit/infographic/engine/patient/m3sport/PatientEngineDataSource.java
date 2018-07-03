@@ -192,26 +192,46 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					if (appointment.getPhysiotherapistId() != null) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getFirstName();
 					} else {
-						attributeValue = ".";
+						attributeValue = "\" \"";
 					}
 				} else if (attribute.equalsIgnoreCase(AttributeType.DOCTOR_LAST_NAME.name())) {
 					if (appointment.getPhysiotherapistId() != null) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getLastName();
 					} else {
-						attributeValue = ".";
+						attributeValue = "\" \"";
 					}
 				} else if (attribute.equalsIgnoreCase(AttributeType.PATIENT_FIRST_NAME.name())) {
 					attributeValue = appointment.getPatient().getFirstname();
 				} else if (attribute.equalsIgnoreCase(AttributeType.PATIENT_LAST_NAME.name())) {
 					attributeValue = appointment.getPatient().getLastname();
 				} else if (attribute.equalsIgnoreCase(AttributeType.ORGANIZATION_NAME.name())) {
-					attributeValue = "M3Sport";
-					// attributeValue = appointment.getOrganizationId().toString();
-					//try {
-						//attributeValue = securityService.getOrganization(appointment.getOrganizationId()).getUniqueName();
-					//} catch (UserManagementException e) {
-						//InfographicEngineLogger.severe(getClass().toString(), "Error conecting to liferay");
-					//}
+					try {
+						String organizationName = securityService.getOrganization(appointment.getOrganizationId())
+								.getUniqueName();
+						String[] splitted = organizationName.trim().split(" ");
+						String parsedName = "";
+						if (splitted.length > 1) {
+							for (int i = 0; i < splitted.length; i++) {
+								if (i == 0) {
+									parsedName += "\"";
+								}
+								parsedName += splitted[i];
+								if (i < splitted.length - 1) {
+									parsedName += " ";
+								}
+								if (i == splitted.length - 1) {
+									parsedName += "\"";
+								}
+							}
+						} else {
+							parsedName = organizationName;
+						}
+
+						attributeValue = parsedName;
+					} catch (UserManagementException e) {
+						attributeValue = "M3Sport";
+						InfographicEngineLogger.severe(getClass().toString(), "Error connecting to liferay");
+					}
 				} else {
 					InfographicEngineLogger.warning(getClass().getName(),
 							"Attribute '" + attribute + "' doesn't match any of the defined attributes.");
