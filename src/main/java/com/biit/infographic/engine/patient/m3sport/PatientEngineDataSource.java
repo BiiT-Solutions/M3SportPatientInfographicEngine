@@ -192,13 +192,13 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					if (appointment.getPhysiotherapistId() != null) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getFirstName();
 					} else {
-						attributeValue = "\" \"";
+						attributeValue = " ";
 					}
 				} else if (attribute.equalsIgnoreCase(AttributeType.DOCTOR_LAST_NAME.name())) {
 					if (appointment.getPhysiotherapistId() != null) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getLastName();
 					} else {
-						attributeValue = "\" \"";
+						attributeValue = " ";
 					}
 				} else if (attribute.equalsIgnoreCase(AttributeType.PATIENT_FIRST_NAME.name())) {
 					attributeValue = appointment.getPatient().getFirstname();
@@ -206,28 +206,8 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					attributeValue = appointment.getPatient().getLastname();
 				} else if (attribute.equalsIgnoreCase(AttributeType.ORGANIZATION_NAME.name())) {
 					try {
-						String organizationName = securityService.getOrganization(appointment.getOrganizationId())
-								.getUniqueName();
-						String[] splitted = organizationName.trim().split(" ");
-						String parsedName = "";
-						if (splitted.length > 1) {
-							for (int i = 0; i < splitted.length; i++) {
-								if (i == 0) {
-									parsedName += "\"";
-								}
-								parsedName += splitted[i];
-								if (i < splitted.length - 1) {
-									parsedName += " ";
-								}
-								if (i == splitted.length - 1) {
-									parsedName += "\"";
-								}
-							}
-						} else {
-							parsedName = organizationName;
-						}
-
-						attributeValue = parsedName;
+						attributeValue = securityService.getOrganization(appointment.getOrganizationId())
+								.getUniqueName().trim();
 					} catch (UserManagementException e) {
 						attributeValue = "M3Sport";
 						InfographicEngineLogger.severe(getClass().toString(), "Error connecting to liferay");
@@ -236,6 +216,10 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					InfographicEngineLogger.warning(getClass().getName(),
 							"Attribute '" + attribute + "' doesn't match any of the defined attributes.");
 					return;
+				}
+				//Json values with spaces must be between colons. 
+				if (attributeValue.contains(" ")) {
+					attributeValue = "\"" + attributeValue + "\"";
 				}
 				parameter.getAttributes().put(attribute, attributeValue);
 			}

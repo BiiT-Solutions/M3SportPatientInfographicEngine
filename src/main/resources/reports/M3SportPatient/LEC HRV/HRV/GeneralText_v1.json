@@ -10,7 +10,7 @@
 				"type": "text-field-w-title",
 				"id": "rect",
 				"ry": 18.0,
-				"text": "Een gezond hart slaat, anders dan je zou denken, niet met de regelmaat van een metronoom. De tijd tussen twee hartslagen varieert. Die variatie weerspiegelt de flexibele aanpassing van het hart aan allerlei invloeden. Vanuit het lichaam zelf en van buitenaf. Deze variatie is dus gezond. Bij een hartslag van 60 per minuut klopt het hart geregeld even een sneller of langzamer afhankelijk van of u in- of uitademt, praat, eet de trap op loopt, of een andere fysieke inspanning doet.  Daarnaast treedt dee hartslagvariatie ook op als u onder invloed staat van bepaalde emoties.De hartslagvariatie zegt iets over uw conditie en stressniveau. Weinig hartslagvariatie kan samenhangen met uiteenlopende gezondheidsproblemen als vermoeidheid, spanning of ziekte. ",
+				"text": "#DROOLS%HRV%GeneralText#",
 				"title": "HRV",
 				"maxLineSize": 57,
 				"backgroundColor": "#008080",
