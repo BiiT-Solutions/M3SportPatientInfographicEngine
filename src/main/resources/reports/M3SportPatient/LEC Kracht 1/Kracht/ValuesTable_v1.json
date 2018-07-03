@@ -1,0 +1,67 @@
+{
+	"type": "freeLayout",
+	"width": 960,
+	"height": 800,
+	"background": {
+		"backgroundColor": "#e4f5e6"
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "big-table",
+				"id": "big-table",
+				"headRow": [
+					"",
+					"Herhalingen",
+					"Kilogram",
+					"1RM",
+					"I.F.R."
+				],
+				"columnSizes": [
+					188,
+					188,
+					188,
+					188,
+					188
+				],
+				"groups": [
+					{
+						"questions": [
+							"Benen",
+							"1",
+							"2",
+							"3",
+							"4"
+						]
+					},
+					{
+						"questions": [
+							"Borstspieren",
+							"1",
+							"2",
+							"3",
+							"4"
+						]
+					},
+					{
+						"questions": [
+							"Rug",
+							"1",
+							"2",
+							"3",
+							"4"
+						]
+					}
+				]
+			},
+			"origin": {
+				"x": 15,
+				"y": 20
+			},
+			"size": {
+				"width": 40.0,
+				"height": 30
+			}
+		}
+	]
+}

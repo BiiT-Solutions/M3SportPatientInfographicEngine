@@ -5,8 +5,8 @@
 	"selectable":false,
 	"selected":true,
 	"isGroup":false
-	},
-	{
+},
+{
 	"jsonFile":"Title",
 	"jsonVersion":1,
 	"examinationFormName":"LEC Kracht 1",
@@ -14,7 +14,12 @@
 	"selectable":false,
 	"selected":true,
 	"isGroup":false
-	},{
+},{
+	"jsonFile":"Kracht",
+	"selectable":true,
+	"selected":true,
+	"isGroup":true
+},{
 	"jsonFile":"Conclusion",
 	"jsonVersion":1,
 	"examinationFormName":"LEC Kracht 1",
@@ -22,5 +27,4 @@
 	"selectable":false,
 	"selected":true,
 	"isGroup":false
-	}
-]
+}]
