@@ -1,0 +1,27 @@
+{
+	"type": "freeLayout",
+	"width": 960,
+	"height": 300,
+	"background": {
+		"backgroundColor": "#e4f5e6"
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "gauge-gradient",
+				"id": "gauge-gradient",
+				"value": "#DROOLS%Borst%BenchPressWeightRatio#",				
+				"min": 0,
+				"max": "#DROOLS%Borst%MaxValues#"
+			},
+			"origin": {
+				"x": 150,
+				"y": 80
+			},
+			"size": {
+				"width": 40.0,
+				"height": 30
+			}
+		}
+	]
+}

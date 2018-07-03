@@ -20,6 +20,11 @@
 	"selected":true,
 	"isGroup":true
 },{
+	"jsonFile":"1RM",
+	"selectable":true,
+	"selected":true,
+	"isGroup":true
+},{
 	"jsonFile":"Conclusion",
 	"jsonVersion":1,
 	"examinationFormName":"LEC Kracht 1",

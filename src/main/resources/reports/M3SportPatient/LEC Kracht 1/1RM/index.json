@@ -1,0 +1,30 @@
+
+[
+	{
+		"jsonFile":"1RM-Leg",
+		"jsonVersion":1,
+		"examinationFormName":"LEC Kracht 1",
+		"examinationFormVersion":1,
+		"selectable":true,
+		"selected":true,
+		"isGroup":false
+	},
+	{
+		"jsonFile":"1RM-Body",
+		"jsonVersion":1,
+		"examinationFormName":"LEC Kracht 1",
+		"examinationFormVersion":1,
+		"selectable":true,
+		"selected":true,
+		"isGroup":false
+	},
+	{
+		"jsonFile":"1RM-Back",
+		"jsonVersion":1,
+		"examinationFormName":"LEC Kracht 1",
+		"examinationFormVersion":1,
+		"selectable":true,
+		"selected":true,
+		"isGroup":false
+	}
+]
