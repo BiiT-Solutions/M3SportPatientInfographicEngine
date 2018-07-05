@@ -1,0 +1,138 @@
+{
+	"type": "freeLayout",
+	"width": 960,
+	"height": 600,
+	"background": {
+		"backgroundColor": "#e4f5e6"
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "text",
+				"contentText": "VO2max",
+				"text-anchor": "start",
+				"maxLineSize": 20,
+				"style": "font-family:Helvetica;font-size:25px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 20,
+				"y": 50
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "#DROOLS%MaximumVO2%Value#",
+				"text-anchor": "end",
+				"maxLineSize": 20,
+				"style": "font-family:Helvetica;font-size:25px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 180,
+				"y": 50
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "ml zuurstof/minuut/kg",
+				"text-anchor": "start",
+				"maxLineSize": 30,
+				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 185,
+				"y": 50
+			}
+		},
+		{
+			"content": {
+				"type": "score-selector",
+				"id": "score-selector",
+				"value": [
+					{
+						"label": "V02",
+						"value": "#DROOLS%MaximumVO2%Value#"
+					}
+				],
+				"min": 23,
+				"max": 50,
+				"numericLabels": [],
+				"insideBarLabels": [
+					"28",
+					"31.7",
+					"34.5",
+					"39.0",
+					"44.7"
+				],
+				"bellowBarLabels": [
+					{
+						"number": "23",
+						"text": "Erg zwak"
+					},
+					{
+						"number": "28",
+						"text": "Zwak"
+					},
+					{
+						"number": "31.7",
+						"text": "Fair"
+					},
+					{
+						"number": "34.5",
+						"text": "Goed"
+					},
+					{
+						"number": "39",
+						"text": "Uitstekend"
+					},
+					{
+						"number": "44.7",
+						"text": "Superior"
+					},
+					{
+						"number": "50",
+						"text": "Superior"
+					}
+				]
+			},
+			"origin": {
+				"x": 15,
+				"y": 120
+			},
+			"size": {
+				"width": 40.0,
+				"height": 30
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#008080;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 20,
+				"y": 230
+			},
+			"size": {
+				"width": 560.0,
+				"height": 150.0
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "#DROOLS%MaximumVO2%ScoreText#",
+				"text-anchor": "left",
+				"maxLineSize": 50,
+				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 30,
+				"y": 250
+			}
+		}
+	]
+}

@@ -93,6 +93,12 @@
 	"isGroup":true
 	},
 	{
+	"jsonFile":"LEC VO2MAX",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
 	"jsonFile":"Voeding",
 	"selectable":true,
 	"selected":false,
