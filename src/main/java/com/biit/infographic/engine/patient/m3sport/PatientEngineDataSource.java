@@ -307,8 +307,6 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					for (IParameter parameter : parameters) {
 						// Search for any variable defined in the parameters
 						for (String attribute : parameter.getAttributes().keySet()) {
-							// System.out.println(parameter.getName() +
-							// " <<<---->>> " + formElement.getPathName());
 							if (parameter.getName() != null
 									&& (parameter.getName().equalsIgnoreCase(formElement.getName()) || parameter.getName().equals(formElement.getPathName()))) {
 								String path = formElement.getXPath() + "/variables/" + attribute + "/text()";

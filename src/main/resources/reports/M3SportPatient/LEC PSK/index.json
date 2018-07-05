@@ -1,34 +1,45 @@
-
-[{
-	"jsonFile":"CompanyImage",
-	"jsonVersion":1,
-	"selectable":false,
-	"selected":true,
-	"isGroup":false
-	},
-	{
-	"jsonFile":"Title",
-	"jsonVersion":1,
-	"examinationFormName":"LEC PSK",
-	"examinationFormVersion":1,
-	"selectable":false,
-	"selected":true,
-	"isGroup":false
-	},{
-	"jsonFile":"FormResult",
-	"jsonVersion":1,
-	"examinationFormName":"LEC PSK",
-	"examinationFormVersion":1,
-	"selectable":true,
-	"selected":true,
-	"isGroup":false
-	},{
-	"jsonFile":"Conclusion",
-	"jsonVersion":1,
-	"examinationFormName":"LEC PSK",
-	"examinationFormVersion":1,
-	"selectable":false,
-	"selected":true,
-	"isGroup":false
-	}
+[
+   {
+      "jsonFile":"CompanyImage",
+      "jsonVersion":1,
+      "selectable":false,
+      "selected":true,
+      "isGroup":false
+   },
+   {
+      "jsonFile":"Title",
+      "jsonVersion":1,
+      "examinationFormName":"LEC PSK",
+      "examinationFormVersion":1,
+      "selectable":false,
+      "selected":true,
+      "isGroup":false
+   },
+   {
+      "jsonFile":"GeneralText",
+      "jsonVersion":1,
+      "examinationFormName":"LEC PSK",
+      "examinationFormVersion":1,
+      "selectable":false,
+      "selected":true,
+      "isGroup":false
+   },
+   {
+      "jsonFile":"FormResult",
+      "jsonVersion":1,
+      "examinationFormName":"LEC PSK",
+      "examinationFormVersion":1,
+      "selectable":true,
+      "selected":true,
+      "isGroup":false
+   },
+   {
+      "jsonFile":"Conclusion",
+      "jsonVersion":1,
+      "examinationFormName":"LEC PSK",
+      "examinationFormVersion":1,
+      "selectable":false,
+      "selected":true,
+      "isGroup":false
+   }
 ]
