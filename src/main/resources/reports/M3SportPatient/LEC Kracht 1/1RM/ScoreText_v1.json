@@ -11,7 +11,7 @@
 				"id": "rect",
 				"ry": 18.0,
 				"text": "#DROOLS%KrachtText%ScoreText#",
-				"title": "Kracht",
+				"title": "Kracht Score",
 				"maxLineSize": 57,
 				"backgroundColor": "#008080",
 				"textColor": "#ffffff"
