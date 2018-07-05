@@ -1,42 +1,46 @@
 
 [
 	{
-	"jsonFile":"Title",
-	"jsonVersion":1,
-	"examinationFormName":"LEC Longfunctie",
-	"examinationFormVersion":1,
-	"selectable":true,
-	"selected":false,
-	"isGroup":false
-	},{
-	"jsonFile":"FEV1 Score",
-	"jsonVersion":1,
-	"examinationFormName":"LEC Longfunctie",
-	"examinationFormVersion":1,
-	"selectable":true,
-	"selected":false,
-	"isGroup":false
-	},{
-	"jsonFile":"FVC Score",
-	"jsonVersion":1,
-	"examinationFormName":"LEC Longfunctie",
-	"examinationFormVersion":1,
-	"selectable":true,
-	"selected":false,
-	"isGroup":false
-	},{
-	"jsonFile":"LungsRisk",
-	"jsonVersion":1,
-	"selectable":true,
-	"selected":false,
-	"isGroup":true
-	},{
-	"jsonFile":"Conclusion",
-	"jsonVersion":1,
-	"examinationFormName":"LEC Longfunctie",
-	"examinationFormVersion":1,
-	"selectable":true,
-	"selected":false,
-	"isGroup":false
+		"jsonFile": "Title",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Longfunctie",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "FEV1 Score",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Longfunctie",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "FVC Score",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Longfunctie",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "LungsRisk",
+		"jsonVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "Conclusion",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Longfunctie",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
 	}
 ]

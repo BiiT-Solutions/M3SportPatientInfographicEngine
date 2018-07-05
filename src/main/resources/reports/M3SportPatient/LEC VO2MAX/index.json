@@ -1,0 +1,33 @@
+[
+	{
+		"jsonFile": "CompanyImage",
+		"jsonVersion": 1,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Title",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC VO2MAX",
+		"examinationFormVersion": 5,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "VO2MAX",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},	
+	{
+		"jsonFile": "Conclusion",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC VO2MAX",
+		"examinationFormVersion": 5,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	}
+]
