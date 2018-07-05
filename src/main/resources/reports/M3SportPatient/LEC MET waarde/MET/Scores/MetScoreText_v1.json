@@ -12,16 +12,16 @@
 				"ry": 18.0,
 				"text": "#DROOLS%VAT%ScoreText#",
 				"title": "MET Score",
-				"maxLineSize": 70,
+				"maxLineSize": 75,
 				"backgroundColor": "#008080",
 				"textColor": "#ffffff"
 			},
 			"origin": {
-				"x": 150,
+				"x": 50,
 				"y": 20
 			},
 			"size": {
-				"width": 740
+				"width": 870
 			}
 		}
 	]
