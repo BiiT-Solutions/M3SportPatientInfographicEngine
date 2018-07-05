@@ -18,6 +18,15 @@
 		"isGroup": false
 	},
 	{
+		"jsonFile": "MetScoreText",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC MET waarde",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
 		"jsonFile": "MetTable",
 		"jsonVersion": 1,
 		"examinationFormName": "LEC MET waarde",
