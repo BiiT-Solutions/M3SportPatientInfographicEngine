@@ -1,6 +1,8 @@
 package com.biit.infographic.engine.patient.m3sport;
 
 import java.io.IOException;
+import java.math.RoundingMode;
+import java.text.DecimalFormat;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.HashMap;
@@ -54,6 +56,8 @@ import com.google.gson.GsonBuilder;
 @Qualifier("m3sport")
 public class PatientEngineDataSource implements IEngineDataSource {
 	private static final String DATE_FORMAT = "dd-MM-yyyy";
+	private static DecimalFormat decimalFormat = new DecimalFormat(".##");
+
 	@Autowired
 	private IDroolsReader droolsReader;
 
@@ -287,7 +291,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 				domFactory.setNamespaceAware(true);
 				DocumentBuilder builder = domFactory.newDocumentBuilder();
 				Document document = builder.parse(new StringStreamSource(droolsAnswer).getInputStream());
-				XPath xpath = XPathFactory.newInstance().newXPath();
+				XPath xpathCompiler = XPathFactory.newInstance().newXPath();
 
 				LinkedHashSet<TreeObject> formElements = examinationResult.getFormResult().getAllChildrenInHierarchy();
 				// Allow to search on the form root too
@@ -296,24 +300,19 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					for (IParameter parameter : parameters) {
 						// Search for any variable defined in the parameters
 						for (String attribute : parameter.getAttributes().keySet()) {
+							// System.out.println(parameter.getName() +
+							// " <<<---->>> " + formElement.getPathName());
 							if (parameter.getName() != null
-									&& (parameter.getName().equalsIgnoreCase(formElement.getName()) || parameter.getName().equalsIgnoreCase(
-											formElement.getXPath()))) {
+									&& (parameter.getName().equalsIgnoreCase(formElement.getName()) || parameter.getName().equals(formElement.getPathName()))) {
 								String path = formElement.getXPath() + "/variables/" + attribute + "/text()";
-								InfographicEngineLogger.debug(this.getClass().getName(), "Searching variable in '" + path + "'.");
-								XPathExpression formulaExpression = xpath.compile(path);
-								String value = (String) formulaExpression.evaluate(document, XPathConstants.STRING);
-
+								// Search as a variable.
+								String value = getValue(path, document, xpathCompiler);
+								// Not a variable, maybe a question value.
+								if (value == null) {
+									path = formElement.getXPath() + "/" + attribute + "/text()";
+									value = getValue(path, document, xpathCompiler);
+								}
 								if (value != null && value.length() > 0) {
-									InfographicEngineLogger.debug(getClass().toString(), "Expression '" + path + "' has a value of '" + value.trim() + "'.");
-									// If the value is a number, format it to 1
-									// decimal position
-									try {
-										Double parsedValue = Double.parseDouble(value);
-										value = String.format("%.1f", parsedValue);
-									} catch (NumberFormatException e) {
-										InfographicEngineLogger.debug(getClass().getName(), "Cannot parse '" + value + "' to Double, keep going.");
-									}
 									String attributeValue = new GsonBuilder().create().toJson(value.trim());
 									parameter.getAttributes().put(attribute, attributeValue);
 								}
@@ -325,6 +324,25 @@ public class PatientEngineDataSource implements IEngineDataSource {
 				InfographicEngineLogger.errorMessage(this.getClass(), e);
 			}
 		}
+	}
+
+	private String getValue(String path, Document document, XPath xpathCompiler) throws XPathExpressionException {
+		InfographicEngineLogger.debug(this.getClass().getName(), "Searching variable in '" + path + "'.");
+		XPathExpression formulaExpression = xpathCompiler.compile(path);
+		String value = (String) formulaExpression.evaluate(document, XPathConstants.STRING);
+
+		if (value != null && value.length() > 0) {
+			InfographicEngineLogger.debug(getClass().toString(), "Expression '" + path + "' has a value of '" + value.trim() + "'.");
+			// If the value is a number, format it to X decimal position
+			try {
+				decimalFormat.setRoundingMode(RoundingMode.DOWN);
+				value = decimalFormat.format(value);
+			} catch (IllegalArgumentException e) {
+				InfographicEngineLogger.debug(getClass().getName(), "Value '" + value + "' is not a number.");
+			}
+			return value;
+		}
+		return null;
 	}
 
 	private Map<ParameterType, Set<IParameter>> groupParametersByType(Set<IParameter> parameters) throws InvalidParameterException {

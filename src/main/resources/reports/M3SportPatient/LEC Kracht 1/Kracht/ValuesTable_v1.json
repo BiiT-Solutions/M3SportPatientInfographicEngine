@@ -28,28 +28,28 @@
 					{
 						"questions": [
 							"Benen",
-							"1",
-							"2",
-							"3",
-							"4"
+							"#DROOLS%Kracht/Kracht/Benen/Herhalingen%value#",
+							"#DROOLS%Kracht/Kracht/Benen/Kilogram%value#",
+							"#DROOLS%Kracht/Kracht/Benen/OneRM%value#",
+							"#DROOLS%Kracht/Kracht/Benen/IFR%value#"
 						]
 					},
 					{
 						"questions": [
 							"Borstspieren",
-							"1",
-							"2",
-							"3",
-							"4"
+							"#DROOLS%Kracht/Kracht/Borst/Herhalingen%value#",
+							"#DROOLS%Kracht/Kracht/Borst/Kilogram%value#",
+							"#DROOLS%Kracht/Kracht/Borst/OneRM%value#",
+							"#DROOLS%Kracht/Kracht/Borst/IFR%value#"
 						]
 					},
 					{
 						"questions": [
 							"Rug",
-							"1",
-							"2",
-							"3",
-							"4"
+							"#DROOLS%Kracht/Kracht/Rug/Herhalingen%value#",
+							"#DROOLS%Kracht/Kracht/Rug/Kilogram%value#",
+							"#DROOLS%Kracht/Kracht/Rug/OneRM%value#",
+							"#DROOLS%Kracht/Kracht/Rug/IFR%value#"
 						]
 					}
 				]
