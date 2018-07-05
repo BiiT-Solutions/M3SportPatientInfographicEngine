@@ -56,7 +56,8 @@ import com.google.gson.GsonBuilder;
 @Qualifier("m3sport")
 public class PatientEngineDataSource implements IEngineDataSource {
 	private static final String DATE_FORMAT = "dd-MM-yyyy";
-	private static DecimalFormat decimalFormat = new DecimalFormat(".##");
+	private static final DecimalFormat DECIMAL_FORMAT_VALUES = new DecimalFormat(".##");
+	private static final DecimalFormat DECIMAL_FORMAT_GOALS = new DecimalFormat(".#");
 
 	@Autowired
 	private IDroolsReader droolsReader;
@@ -244,11 +245,17 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					for (ReportGoal examinationGoal : examinationResult.getReportContent().getGoals()) {
 						if (parameter.getName().toLowerCase().equalsIgnoreCase(examinationGoal.getName().toLowerCase())
 								&& examinationResult.getExaminationForm().getFileName().equalsIgnoreCase(examinationGoal.getFormName())) {
-							String value = String.format("%.1f", Double.parseDouble(examinationGoal.getDesiredValue()));
-							String attributeValue = new GsonBuilder().create().toJson(value);
-							parameter.getAttributes().put(attribute, attributeValue);
-							InfographicEngineLogger.debug(getClass().toString(),
-									String.format("Desired value of goal '" + parameter.getName() + "' is '" + examinationGoal.getDesiredValue() + "'."));
+							try {
+								DECIMAL_FORMAT_GOALS.setRoundingMode(RoundingMode.DOWN);
+								String value = DECIMAL_FORMAT_GOALS.format(Double.parseDouble(examinationGoal.getDesiredValue()));
+								String attributeValue = new GsonBuilder().create().toJson(value);
+								parameter.getAttributes().put(attribute, attributeValue);
+								InfographicEngineLogger.debug(getClass().toString(),
+										String.format("Desired value of goal '" + parameter.getName() + "' is '" + examinationGoal.getDesiredValue() + "'."));
+							} catch (IllegalArgumentException e) {
+								InfographicEngineLogger.debug(getClass().getName(), "Goal value '" + examinationGoal.getDesiredValue() + "' is not a number.");
+								break;
+							}
 						}
 					}
 				}
@@ -335,8 +342,8 @@ public class PatientEngineDataSource implements IEngineDataSource {
 			InfographicEngineLogger.debug(getClass().toString(), "Expression '" + path + "' has a value of '" + value.trim() + "'.");
 			// If the value is a number, format it to X decimal position
 			try {
-				decimalFormat.setRoundingMode(RoundingMode.DOWN);
-				value = decimalFormat.format(value);
+				DECIMAL_FORMAT_VALUES.setRoundingMode(RoundingMode.DOWN);
+				value = DECIMAL_FORMAT_VALUES.format(Double.parseDouble(value));
 			} catch (IllegalArgumentException e) {
 				InfographicEngineLogger.debug(getClass().getName(), "Value '" + value + "' is not a number.");
 			}
