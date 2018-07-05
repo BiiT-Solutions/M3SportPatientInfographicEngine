@@ -16,6 +16,15 @@
 		"isGroup": false
 	},
 	{
+      "jsonFile":"GeneralText",
+      "jsonVersion":1,
+      "examinationFormName":"LEC BMI",
+      "examinationFormVersion":1,
+      "selectable":false,
+      "selected":true,
+      "isGroup":false
+    },
+    {
 		"jsonFile": "Measurements",
 		"selectable": true,
 		"selected": true,
