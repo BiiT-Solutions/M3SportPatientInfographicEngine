@@ -44,6 +44,15 @@
 		"isGroup": true
 	},
 	{
+		"jsonFile": "Questions",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Longfunctie",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
 		"jsonFile": "Conclusion",
 		"jsonVersion": 1,
 		"examinationFormName": "LEC Longfunctie",

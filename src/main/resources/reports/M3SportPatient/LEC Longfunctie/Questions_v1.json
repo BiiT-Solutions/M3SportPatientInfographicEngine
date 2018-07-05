@@ -1,0 +1,46 @@
+{
+	"type": "freeLayout",
+	"width": 960,
+	"height": 115,
+	"background": {
+		"backgroundColor": "#e4f5e6"
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "big-table",
+				"id": "big-table",
+				"headRow": [
+					"Vraag",
+					""
+				],
+				"columnSizes": [
+					750,
+					180
+				],
+				"groups": [
+					{
+						"questions": [
+							"Rookt u?",
+							"#DROOLS%LFA/ARTS%value#"
+						]
+					},
+					{
+						"questions": [
+							"Bent u onder behandeling van een arts voor astma, COPD of andere longziekte?",
+							"#DROOLS%LFA/ARTS%value#"
+						]
+					}
+				]
+			},
+			"origin": {
+				"x": 15,
+				"y": 20
+			},
+			"size": {
+				"width": 40.0,
+				"height": 30
+			}
+		}
+	]
+}
