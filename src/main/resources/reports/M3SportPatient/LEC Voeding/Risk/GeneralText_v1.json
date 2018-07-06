@@ -41,7 +41,7 @@
         {
             "content": {
                 "type": "svg",
-                "id": "weight"
+                "id": "weight-control"
             },
             "origin": {
                 "x": 60,
