@@ -23,15 +23,15 @@
 				"complexLabels": [
 					{
 						"number": "950",
-						"text": "Langzaam"
+						"text": "#DROOLS%BMR%ScoreSlow#"
 					},
 					{
 						"number": "1323",
-						"text": "Normaal"
+						"text": "#DROOLS%BMR%ScoreNormal#"
 					},
 					{
 						"number": "1754",
-						"text": "Snel"
+						"text": "#DROOLS%BMR%ScoreFast#"
 					},
 					{
 						"number": "2000",

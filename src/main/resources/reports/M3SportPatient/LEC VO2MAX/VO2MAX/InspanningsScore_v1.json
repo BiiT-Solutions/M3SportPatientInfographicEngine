@@ -68,27 +68,27 @@
 				"bellowBarLabels": [
 					{
 						"number": "23",
-						"text": "Erg zwak"
+						"text": "#DROOLS%MaximumVO2%ScoreTerrible#"
 					},
 					{
 						"number": "28",
-						"text": "Zwak"
+						"text": "#DROOLS%MaximumVO2%ScoreBad#"
 					},
 					{
 						"number": "31.7",
-						"text": "Fair"
+						"text": "#DROOLS%MaximumVO2%ScoreAverage#"
 					},
 					{
 						"number": "34.5",
-						"text": "Goed"
+						"text": "#DROOLS%MaximumVO2%ScoreGood#"
 					},
 					{
 						"number": "39",
-						"text": "Uitstekend"
+						"text": "#DROOLS%MaximumVO2%ScoreExcellent#"
 					},
 					{
 						"number": "44.7",
-						"text": "Superior"
+						"text": "#DROOLS%MaximumVO2%ScoreSuperior#"
 					},
 					{
 						"number": "50",
