@@ -44,26 +44,12 @@
                 "id": "weight-control"
             },
             "origin": {
-                "x": 60,
-                "y": 40
+                "x": 80,
+                "y": 80
             },
             "size": {
-                "width": 180.0,
-                "height": 180.0
-            }
-        },
-        {
-            "content": {
-                "type": "svg",
-                "id": "bloodPressure"
-            },
-            "origin": {
-                "x": 130,
-                "y": 130
-            },
-            "size": {
-                "width": 70.0,
-                "height": 70.0
+                "width": 140.0,
+                "height": 140.0
             }
         }
     ]
