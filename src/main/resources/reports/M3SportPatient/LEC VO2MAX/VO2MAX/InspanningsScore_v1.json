@@ -94,7 +94,9 @@
 						"number": "50",
 						"text": "Superior"
 					}
-				]
+				],
+				"selectedRangeColor": "#000000",
+				"notSelectedRangeColor": "#808080"
 			},
 			"origin": {
 				"x": 15,
