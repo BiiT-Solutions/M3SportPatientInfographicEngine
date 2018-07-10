@@ -9,15 +9,23 @@
 	{
 	"jsonFile":"Title",
 	"jsonVersion":1,
-	"examinationFormName":"Par-q",
+	"examinationFormName":"LEC Par-q",
 	"examinationFormVersion":1,
 	"selectable":false,
 	"selected":true,
 	"isGroup":false
 	},{
+		"jsonFile": "GeneralText",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Par-q",
+		"examinationFormVersion": 1,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	},{
 	"jsonFile":"FormResult",
 	"jsonVersion":1,
-	"examinationFormName":"Par-q",
+	"examinationFormName":"LEC Par-q",
 	"examinationFormVersion":1,
 	"selectable":true,
 	"selected":false,
@@ -25,7 +33,7 @@
 	},{
 	"jsonFile":"Conclusion",
 	"jsonVersion":1,
-	"examinationFormName":"Par-q",
+	"examinationFormName":"LEC Par-q",
 	"examinationFormVersion":1,
 	"selectable":false,
 	"selected":true,
