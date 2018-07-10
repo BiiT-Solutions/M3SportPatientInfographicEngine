@@ -1,613 +1,605 @@
 {
-  "type": "freeLayout",
-  "width":800,
-  "height":400,
-  "background": {
-      "backgroundColor": "#e4f5e6"
-      },
-   "elements": [
-       {
-      "content": {
-        "type": "basicshape",
-        "id": "rect",
-        "ry": 5.0,
-        "style": "fill:#46b346;fill-opacity:1.0;stroke-width:0.0"
-      },
-      "origin": {
-        "x": 580,
-        "y": 130
-      },
-      "size": {
-        "width": 200.0,
-        "height": 30.0
-    }
-  },
-     {
-      "content": {
-        "type": "basicshape",
-        "id": "rect",
-        "ry": 5.0,
-        "style": "fill:#46b346;fill-opacity:1.0;stroke-width:0.0"
-      },
-      "origin": {
-        "x": 580,
-        "y": 160
-      },
-      "size": {
-        "width": 200.0,
-        "height": 30.0
-    }
-  },
-     {
-      "content": {
-        "type": "basicshape",
-        "id": "rect",
-        "ry": 5.0,
-        "style": "fill:#ff7b23;fill-opacity:1.0;stroke-width:0.0"
-      },
-      "origin": {
-        "x": 580,
-        "y": 190
-      },
-      "size": {
-        "width": 200.0,
-        "height": 30.0
-    }
-  },
-     {
-      "content": {
-        "type": "basicshape",
-        "id": "rect",
-        "ry": 5.0,
-        "style": "fill:#ff2a2a;fill-opacity:1.0;stroke-width:0.0"
-      },
-      "origin": {
-        "x": 580,
-        "y": 220
-      },
-      "size": {
-        "width": 200.0,
-        "height": 30.0
-    }
-  },
-     {
-      "content": {
-        "type": "basicshape",
-        "id": "rect",
-        "ry": 5.0,
-        "style": "fill:#ff2a2a;fill-opacity:1.0;stroke-width:0.0"
-      },
-      "origin": {
-        "x": 580,
-        "y": 250
-      },
-      "size": {
-        "width": 200.0,
-        "height": 30.0
-    }
-  },
-     {
-      "content": {
-        "type": "basicshape",
-        "id": "rect",
-        "ry": 5.0,
-        "style": "fill:#000000;fill-opacity:1.0;stroke-width:0.0"
-      },
-      "origin": {
-        "x": 580,
-        "y": 280
-      },
-      "size": {
-        "width": 200.0,
-        "height": 30.0
-    }
-  },
-  
-     
-     
-   {
-      "content": {
-        "type": "basicshape",
-        "id": "rect",
-        "ry": 5.0,
-        "style": "fill:#46b346;fill-opacity:1.0;stroke-width:0.0"
-      },
-      "origin": {
-        "x": 380,
-        "y": 130
-      },
-      "size": {
-        "width": 200.0,
-        "height": 30.0
-    }
-  },
-     {
-      "content": {
-        "type": "basicshape",
-        "id": "rect",
-        "ry": 5.0,
-        "style": "fill:#46b346;fill-opacity:1.0;stroke-width:0.0"
-      },
-      "origin": {
-        "x": 380,
-        "y": 160
-      },
-      "size": {
-        "width": 200.0,
-        "height": 30.0
-    }
-  },
-     {
-      "content": {
-        "type": "basicshape",
-        "id": "rect",
-        "ry": 5.0,
-        "style": "fill:#f1b900;fill-opacity:1.0;stroke-width:0.0"
-      },
-      "origin": {
-        "x": 380,
-        "y": 190
-      },
-      "size": {
-        "width": 200.0,
-        "height": 30.0
-    }
-  },
-     {
-      "content": {
-        "type": "basicshape",
-        "id": "rect",
-        "ry": 5.0,
-        "style": "fill:#ff7b23;fill-opacity:1.0;stroke-width:0.0"
-      },
-      "origin": {
-        "x": 380,
-        "y": 220
-      },
-      "size": {
-        "width": 200.0,
-        "height": 30.0
-    }
-  },
-     {
-      "content": {
-        "type": "basicshape",
-        "id": "rect",
-        "ry": 5.0,
-        "style": "fill:#ff2a2a;fill-opacity:1.0;stroke-width:0.0"
-      },
-      "origin": {
-        "x": 380,
-        "y": 250
-      },
-      "size": {
-        "width": 200.0,
-        "height": 30.0
-    }
-  },
-     {
-      "content": {
-        "type": "basicshape",
-        "id": "rect",
-        "ry": 5.0,
-        "style": "fill:#000000;fill-opacity:1.0;stroke-width:0.0"
-      },
-      "origin": {
-        "x": 380,
-        "y": 280
-      },
-      "size": {
-        "width": 200.0,
-        "height": 30.0
-    }
-  },
-    
-     
-     
-     
-    {
-    "content": {
-      "type": "text",
-      "contentText": "Geen verhoogd risico",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 680,
-      "y": 150
-    }
-  },
-    {
-    "content": {
-      "type": "text",
-      "contentText": "Geen verhoogd risico",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 680,
-      "y": 180
-    }
-  },
-    {
-    "content": {
-      "type": "text",
-      "contentText": "Hoog risico",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 680,
-      "y": 210
-    }
-  } ,
-    {
-    "content": {
-      "type": "text",
-      "contentText": "Zeer hoog risico",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 680,
-      "y": 240
-    }
-  } ,
-    {
-    "content": {
-      "type": "text",
-      "contentText": "Zeer hoog risico",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 680,
-      "y": 270
-    }
-  } ,
-    {
-    "content": {
-      "type": "text",
-      "contentText": "Extreem hoog risico",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 680,
-      "y": 300
-    }
-  }
- 
-  ,
-     
-     
-     
-     
-     
-     {
-    "content": {
-      "type": "text",
-      "contentText": "Geen verhoogd risico",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 480,
-      "y": 150
-    }
-  },
-    {
-    "content": {
-      "type": "text",
-      "contentText": "Geen verhoogd risico",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 480,
-      "y": 180
-    }
-  },
-    {
-    "content": {
-      "type": "text",
-      "contentText": "Verhogd risico",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 480,
-      "y": 210
-    }
-  } ,
-    {
-    "content": {
-      "type": "text",
-      "contentText": "Hoog risico",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 480,
-      "y": 240
-    }
-  } ,
-    {
-    "content": {
-      "type": "text",
-      "contentText": "Zeer hoog risico",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 480,
-      "y": 270
-    }
-  } ,
-    {
-    "content": {
-      "type": "text",
-      "contentText": "Extreem hoog risico",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 480,
-      "y": 300
-    }
-  },
-     
-     
-     
-     
-     
-     {
-    "content": {
-      "type": "text",
-      "contentText": "<18,5",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 280,
-      "y": 150
-    }
-  },{
-    "content": {
-      "type": "text",
-      "contentText": "18,5 - 24,9",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 280,
-      "y": 180
-    }
-  } ,{
-    "content": {
-      "type": "text",
-      "contentText": "25 - 29,9",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 280,
-      "y": 210
-    }
-  },{
-    "content": {
-      "type": "text",
-      "contentText": "30 - 34,9",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 280,
-      "y": 240
-    }
-  },{
-    "content": {
-      "type": "text",
-      "contentText": "35 - 39,9",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 280,
-      "y": 270
-    }
-  } ,{
-    "content": {
-      "type": "text",
-      "contentText": ">=40",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 280,
-      "y": 300
-    }
-  }     
-     
-     
-,{
-    "content": {
-      "type": "text",
-      "contentText": "ONDERGEWICHT",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 120,
-      "y": 150
-    }
-  } ,{
-    "content": {
-      "type": "text",
-      "contentText": "GEZOND GEWICHT",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 120,
-      "y": 180
-    }
-  } ,{
-    "content": {
-      "type": "text",
-      "contentText": "OVERGEWICHT",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 120,
-      "y": 210
-    }
-  } ,{
-    "content": {
-      "type": "text",
-      "contentText": "OBESITAS NIVEAU I",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 120,
-      "y": 240
-    }
-  } ,{
-    "content": {
-      "type": "text",
-      "contentText": "OBESITAS NIVEAU II",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 120,
-      "y": 270
-    }
-  } ,{
-    "content": {
-      "type": "text",
-      "contentText": "OBESITAS NIVEAU III",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 120,
-      "y": 300
-    }
-  }      
-     
-     
-     
-  ,{
-    "content": {
-      "type": "text",
-      "contentText": "BMI",
-      "text-anchor":"middle",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 280,
-      "y": 50
-    }
-  } ,{
-    "content": {
-      "type": "text",
-      "contentText": "Middelometrek:",
-      "text-anchor":"start",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 380,
-      "y": 50
-    }
-  } ,{
-    "content": {
-      "type": "text",
-      "contentText": "<88 cm bij vrouwen",
-      "text-anchor":"start",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 380,
-      "y": 75
-    }
-  },{
-    "content": {
-      "type": "text",
-      "contentText": "<102 cm bij mannen",
-      "text-anchor":"start",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 380,
-      "y": 95
-    }
-  },{
-    "content": {
-      "type": "text",
-      "contentText": "Middelometrek:",
-      "text-anchor":"start",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 580,
-      "y": 50
-    }
-  } ,{
-    "content": {
-      "type": "text",
-      "contentText": ">=88 cm bij vrouwen",
-      "text-anchor":"start",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 580,
-      "y": 75
-    }
-  },{
-    "content": {
-      "type": "text",
-      "contentText": ">=102 cm bij mannen",
-      "text-anchor":"start",
-      "maxLineSize": 20,
-      "style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
-    },
-      "origin": {
-      "x": 580,
-      "y": 95
-    }
-  }       
-   ]
-      }
+	"type": "freeLayout",
+	"width": 800,
+	"height": 400,
+	"background": {
+		"backgroundColor": "#e4f5e6"
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#46b346;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 580,
+				"y": 130
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#46b346;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 580,
+				"y": 160
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#ff7b23;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 580,
+				"y": 190
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#ff2a2a;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 580,
+				"y": 220
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#ff2a2a;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 580,
+				"y": 250
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#000000;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 580,
+				"y": 280
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#46b346;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 380,
+				"y": 130
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#46b346;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 380,
+				"y": 160
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#f1b900;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 380,
+				"y": 190
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#ff7b23;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 380,
+				"y": 220
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#ff2a2a;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 380,
+				"y": 250
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#000000;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 380,
+				"y": 280
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Geen verhoogd risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 680,
+				"y": 150
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Geen verhoogd risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 680,
+				"y": 180
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Hoog risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 680,
+				"y": 210
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Zeer hoog risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 680,
+				"y": 240
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Zeer hoog risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 680,
+				"y": 270
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Extreem hoog risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 680,
+				"y": 300
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Geen verhoogd risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 480,
+				"y": 150
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Geen verhoogd risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 480,
+				"y": 180
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Verhogd risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 480,
+				"y": 210
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Hoog risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 480,
+				"y": 240
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Zeer hoog risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 480,
+				"y": 270
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Extreem hoog risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 480,
+				"y": 300
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "<18,5",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%underweighColor#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 280,
+				"y": 150
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "18,5 - 24,9",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%normalweighColor#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 280,
+				"y": 180
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "25 - 29,9",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%overweighColor#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 280,
+				"y": 210
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "30 - 34,9",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%obesitas1Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 280,
+				"y": 240
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "35 - 39,9",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%obesitas2Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 280,
+				"y": 270
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": ">=40",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%obesitas3Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 280,
+				"y": 300
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "ONDERGEWICHT",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%underweighColor#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 120,
+				"y": 150
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "GEZOND GEWICHT",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%normalWeighColor#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 120,
+				"y": 180
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "OVERGEWICHT",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%overweighColor#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 120,
+				"y": 210
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "OBESITAS NIVEAU I",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%obesitas1Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 120,
+				"y": 240
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "OBESITAS NIVEAU II",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%obesitas2Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 120,
+				"y": 270
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "OBESITAS NIVEAU III",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%obesitas3Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 120,
+				"y": 300
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "BMI",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 280,
+				"y": 95
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Middelometrek:",
+				"text-anchor": "start",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%column1Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 380,
+				"y": 50
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "<88 cm bij vrouwen",
+				"text-anchor": "start",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%column1Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 380,
+				"y": 75
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "<102 cm bij mannen",
+				"text-anchor": "start",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%column1Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 380,
+				"y": 95
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Middelometrek:",
+				"text-anchor": "start",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%column2Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 580,
+				"y": 50
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": ">=88 cm bij vrouwen",
+				"text-anchor": "start",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%column2Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 580,
+				"y": 75
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": ">=102 cm bij mannen",
+				"text-anchor": "start",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Form%column2Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 580,
+				"y": 95
+			}
+		}
+	]
+}

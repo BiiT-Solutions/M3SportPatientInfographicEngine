@@ -1,70 +1,69 @@
 {
-    "type": "freeLayout",
-    "width": 1000,
-    "background": {
-        "backgroundColor": "#e4f5e6"
-    },
-    "elements": [
-        {
-            "content": {
-                "type": "text-field-w-title",
-                "id": "rect",
-                "ry": 18.0,
-                "text": "De combinate van BMI en middelometrek geeft een nauwkeurige indicate welk risco op hart- en vaatziekten je loopt.",
-                "title": "BMI en middelomtrek",
-                "maxLineSize": 57,
-                "backgroundColor": "#008080",
-                "textColor": "#ffffff"
-            },
-            "origin": {
-                "x": 250,
-                "y": 40
-            },
-            "size": {
-                "width": 660.0
-            }
-        },
-        {
-            "content": {
-                "type": "svg",
-                "id": "circle"
-            },
-            "origin": {
-                "x": 0,
-                "y": 0
-            },
-            "size": {
-                "width": 300.0,
-                "height": 300.0
-            }
-        },
-        {
-            "content": {
-                "type": "svg",
-                "id": "weight-control"
-            },
-            "origin": {
-                "x": 60,
-                "y": 40
-            },
-            "size": {
-                "width": 180.0,
-                "height": 180.0
-            }
-        },
-        {
-            "content": {
-                "type": "svg",
-                "id": "bloodPressure"
-            },
-            "origin": {
-                "x": 130,
-                "y": 130
-            },
-            "size": {
-                "width": 70.0,
-                "height": 70.0
-            }
-        }
-    ]
+	"type": "freeLayout",
+	"width": 1000,
+	"background": {
+		"backgroundColor": "#e4f5e6"
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "text-field-w-title",
+				"id": "rect",
+				"ry": 18.0,
+				"text": "De combinate van BMI en middelometrek geeft een nauwkeurige indicate welk risco op hart- en vaatziekten je loopt. Acording to your BMI score so you are #DROOLS%Form%status# with #DROOLS%Form%risk#",
+				"title": "BMI en middelomtrek",
+				"maxLineSize": 57,
+				"backgroundColor": "#008080",
+				"textColor": "#ffffff"
+			},
+			"origin": {
+				"x": 250,
+				"y": 40
+			},
+			"size": {
+				"width": 660.0
+			}
+		},
+		{
+			"content": {
+				"type": "svg",
+				"id": "circle"
+			},
+			"origin": {
+				"x": 0,
+				"y": 0
+			},
+			"size": {
+				"width": 300.0,
+				"height": 300.0
+			}
+		},
+		{
+			"content": {
+				"type": "svg",
+				"id": "weight-control"
+			},
+			"origin": {
+				"x": 80,
+				"y": 58
+			},
+			"size": {
+				"width": 140,
+				"height": 140
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "#DROOLS%Form%BMI#",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 152,
+				"y": 240
+			}
+		}
+	]
 }
