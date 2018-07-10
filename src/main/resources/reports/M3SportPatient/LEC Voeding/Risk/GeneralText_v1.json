@@ -10,7 +10,7 @@
 				"type": "text-field-w-title",
 				"id": "rect",
 				"ry": 18.0,
-				"text": "De combinate van BMI en middelometrek geeft een nauwkeurige indicate welk risco op hart- en vaatziekten je loopt. Acording to your BMI score so you are #DROOLS%Form%status# with #DROOLS%Form%risk#",
+				"text": "De combinate van BMI en middelometrek geeft een nauwkeurige indicate welk risco op hart- en vaatziekten je loopt. Acording to your BMI score you are #DROOLS%Form%status# with #DROOLS%Form%risk#",
 				"title": "BMI en middelomtrek",
 				"maxLineSize": 57,
 				"backgroundColor": "#008080",
