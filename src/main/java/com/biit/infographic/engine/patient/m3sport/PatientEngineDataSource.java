@@ -144,8 +144,13 @@ public class PatientEngineDataSource implements IEngineDataSource {
 								String.format("Conclusion found for '" + parameter.getName() + "' is '" + examinationResult.getReportContent().getConclusion()
 										+ "'."));
 					} else if (attribute.equalsIgnoreCase(AttributeType.FORMRESULT.name())) {
-						attributeValue = ExaminationResultToInfographicsQuestionnaire.getQuestionsAnswers(examinationResult);
-						InfographicEngineLogger.debug(getClass().toString(), String.format("Question answers found for '" + parameter.getName() + "'."));
+						try {
+							attributeValue = ExaminationResultToInfographicsQuestionnaire.getQuestionsAnswers(examinationResult,
+									securityService.getOrganization(appointment.getOrganizationId()));
+							InfographicEngineLogger.debug(getClass().toString(), String.format("Question answers found for '" + parameter.getName() + "'."));
+						} catch (UserManagementException e) {
+							InfographicEngineLogger.errorMessage(this.getClass().getName(), e);
+						}
 					} else if (attribute.equalsIgnoreCase(AttributeType.APPOINTMENT_START.name())) {
 						SimpleDateFormat format = new SimpleDateFormat(DATE_FORMAT);
 						attributeValue = format.format(new Date(appointment.getStartTime().getTime()));
@@ -319,7 +324,9 @@ public class PatientEngineDataSource implements IEngineDataSource {
 								}
 								if (value != null && value.length() > 0) {
 									String attributeValue = new GsonBuilder().create().toJson(value.trim());
-									//InfographicEngineLogger.info(getClass().getName(), attribute.toString() + " "+ attributeValue);
+									// InfographicEngineLogger.info(getClass().getName(),
+									// attribute.toString() + " "+
+									// attributeValue);
 									parameter.getAttributes().put(attribute, attributeValue);
 								}
 							}
