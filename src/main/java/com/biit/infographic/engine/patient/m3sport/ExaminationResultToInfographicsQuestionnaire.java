@@ -4,9 +4,9 @@ import java.io.FileNotFoundException;
 import java.util.List;
 
 import com.biit.form.entity.IQuestionWithAnswers;
+import com.biit.infographic.engine.logger.InfographicEngineLogger;
 import com.biit.usermanager.entity.IGroup;
 import com.biit.usmo.core.examinations.ExaminationFolderManager;
-import com.biit.usmo.logger.UsmoLogger;
 import com.biit.usmo.persistence.entity.ExaminationForm;
 import com.biit.usmo.persistence.entity.ExaminationResult;
 import com.biit.webforms.persistence.entity.Form;
@@ -25,10 +25,15 @@ public class ExaminationResultToInfographicsQuestionnaire {
 		if (formWithQuestionLabels != null) {
 			for (IQuestionWithAnswers question : questionsAnswers) {
 				JsonObject json = new JsonObject();
-				json.addProperty("question", formWithQuestionLabels.getChild(question.getPathName()).getLabel());
-				examinationResult.getFormResult().getChild(question.getPathName()).getLabel();
-				json.addProperty("answer", question.getAnswers().iterator().next());
-				jsonArray.add(json);
+				if (formWithQuestionLabels.getChild(question.getPathName()) != null) {
+					json.addProperty("question", formWithQuestionLabels.getChild(question.getPathName()).getLabel());
+					examinationResult.getFormResult().getChild(question.getPathName()).getLabel();
+					json.addProperty("answer", question.getAnswers().iterator().next());
+					jsonArray.add(json);
+				} else {
+					InfographicEngineLogger.warning(ExaminationResultToInfographicsQuestionnaire.class.getName(), "Question '" + question.getPathName()
+							+ "' not found in '" + formWithQuestionLabels + "'.");
+				}
 			}
 		}
 		return gson.toJson(jsonArray);
@@ -39,7 +44,7 @@ public class ExaminationResultToInfographicsQuestionnaire {
 			String file = ExaminationFolderManager.getExaminationContent(examinationForm, organization);
 			return Form.fromJson(file);
 		} catch (FileNotFoundException e) {
-			UsmoLogger.errorMessage(ExaminationResultToInfographicsQuestionnaire.class.getName(), e);
+			InfographicEngineLogger.errorMessage(ExaminationResultToInfographicsQuestionnaire.class.getName(), e);
 			return null;
 		}
 	}

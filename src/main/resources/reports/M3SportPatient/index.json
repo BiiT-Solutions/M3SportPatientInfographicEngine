@@ -75,12 +75,6 @@
 	"isGroup":true
 	},
 	{
-	"jsonFile":"BMR",
-	"selectable":true,
-	"selected":false,
-	"isGroup":true
-	},
-	{
 	"jsonFile":"LEC HRV",
 	"selectable":true,
 	"selected":false,
