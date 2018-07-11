@@ -37,13 +37,6 @@
 		"isGroup": false
 	},
 	{
-		"jsonFile": "LungsRisk",
-		"jsonVersion": 1,
-		"selectable": true,
-		"selected": false,
-		"isGroup": true
-	},
-	{
 		"jsonFile": "Questions",
 		"jsonVersion": 1,
 		"examinationFormName": "LEC Longfunctie",
@@ -51,6 +44,13 @@
 		"selectable": true,
 		"selected": true,
 		"isGroup": false
+	},
+	{
+		"jsonFile": "LungsRisk",
+		"jsonVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
 	},
 	{
 		"jsonFile": "Conclusion",
