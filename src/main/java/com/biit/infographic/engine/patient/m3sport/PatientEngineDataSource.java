@@ -324,9 +324,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 								}
 								if (value != null && value.length() > 0) {
 									String attributeValue = new GsonBuilder().create().toJson(value.trim());
-									// InfographicEngineLogger.info(getClass().getName(),
-									// attribute.toString() + " "+
-									// attributeValue);
+									 InfographicEngineLogger.info(getClass().getName(),attribute.toString() + " "+attributeValue);
 									parameter.getAttributes().put(attribute, attributeValue);
 								}
 							}
