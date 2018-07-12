@@ -305,7 +305,7 @@
 		{
 			"content": {
 				"type": "text",
-				"contentText": "Verhogd risico",
+				"contentText": "Verhoogd risico",
 				"text-anchor": "middle",
 				"maxLineSize": 20,
 				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
