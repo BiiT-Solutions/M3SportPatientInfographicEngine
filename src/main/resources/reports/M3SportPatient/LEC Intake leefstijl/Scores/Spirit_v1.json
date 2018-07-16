@@ -61,20 +61,22 @@
       }
     },
     {
-      "content": {
-        "type": "svg",
-        "id": "#DROOLS%Spirit%Image#",
-        "color":"#DROOLS%Spirit%Color#"
+         "content":{
+            "type":"gauge-gradient",
+            "id":"gauge-gradient",
+            "value":"#DROOLS%Spirit%Value#",
+            "min":0,
+            "max":5
+         },
+         "origin":{
+            "x":67,
+            "y":70
+         },
+         "size":{
+            "width":160,
+            "height":160
+         }
       },
-      "origin": {
-        "x": 70,
-        "y": 40
-      },
-      "size": {
-        "width": 160.0,
-        "height": 160.0
-      }
-    },
     {
       "content": {
         "type": "text",
@@ -85,8 +87,20 @@
       },
       "origin": {
         "x": 150,
-        "y": 215
+        "y": 225
       }
-    }
+    },{
+            "content":{
+                "type":"text",
+                "contentText":"#DROOLS%Spirit%ScoreText#",
+                "text-anchor":"middle",
+                "maxLineSize":20,
+                "style":"font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+            },
+            "origin":{
+                "x":150,
+                "y":190
+            }
+        }
   ]
 }
