@@ -12,7 +12,7 @@
 				"id": "score-selector",
 				"value": [
 					{
-						"label": "Leefstijl algemeen",
+						"label": "Leefstijl",
 						"value": "#DROOLS%HRV%Value#"
 					}
 				],
