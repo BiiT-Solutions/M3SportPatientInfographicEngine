@@ -1,0 +1,56 @@
+{
+	"type": "freeLayout",
+	"width": 960,
+	"background": {
+		"backgroundColor": "#e4f5e6"
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "text-field-w-title",
+				"id": "rect",
+				"ry": 18.0,
+				"text": "#DROOLS%Form%GeneralText#",
+				"title": "Bewegen",
+				"maxLineSize": 57,
+				"backgroundColor": "#008080",
+				"textColor": "#ffffff"
+			},
+			"origin": {
+				"x": 250,
+				"y": 40
+			},
+			"size": {
+				"width": 715.0
+			}
+		},
+		{
+			"content": {
+				"type": "svg",
+				"id": "circle"
+			},
+			"origin": {
+				"x": 0,
+				"y": 0
+			},
+			"size": {
+				"width": 300.0,
+				"height": 300.0
+			}
+		},
+		{
+			"content": {
+				"type": "svg",
+				"id": "HearRateVariability"
+			},
+			"origin": {
+				"x": 80,
+				"y": 83
+			},
+			"size": {
+				"width": 140,
+				"height": 140
+			}
+		}
+	]
+}

@@ -1,0 +1,97 @@
+ {
+	"type": "freeLayout",
+	"width": 1000,
+	"height": 400,
+	"background": {
+		"backgroundColor": "#e4f5e6"
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "score-selector",
+				"id": "score-selector",
+				"value": [
+					{
+						"label": "HRV",
+						"value": "#DROOLS%HRV%Value#"
+					}
+				],
+				"min": 1,
+				"max": 15,
+				"numericLabels": [],
+				"insideBarLabels": [],
+				"complexLabels": [
+					{
+						"number": "1",
+						"text": "erg laag"
+					},
+					{
+						"number": "3",
+						"text": "laag"
+					},
+					{
+						"number": "4",
+						"text": "matig"
+					},
+					{
+						"number": "6",
+						"text": "voldoende"
+					},
+					{
+						"number": "8",
+						"text": "goed"
+					},
+					{
+						"number": "10",
+						"text": "erg goed"
+					},
+					{
+						"number": "12",
+						"text": "uitstekend"
+					},
+					{
+						"number": "15",
+						"text": "uitstekend"
+					}
+				]
+			},
+			"origin": {
+				"x": 100,
+				"y": 70
+			},
+			"size": {
+				"width": 40.0,
+				"height": 30
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#008080;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 100,
+				"y": 150
+			},
+			"size": {
+				"width": 680.0,
+				"height": 240
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "#DROOLS%Form%ScoreText#",
+				"text-anchor": "left",
+				"maxLineSize": 65,
+				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 120,
+				"y": 180
+			}
+		}
+	]
+}

@@ -96,7 +96,8 @@
 					}
 				],
 				"selectedRangeColor": "#000000",
-				"notSelectedRangeColor": "#808080"
+				"notSelectedRangeColor": "#808080",
+				"fontSizeBellow": 15
 			},
 			"origin": {
 				"x": 15,

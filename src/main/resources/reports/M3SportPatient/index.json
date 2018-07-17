@@ -81,6 +81,18 @@
 	"isGroup":true
 	},
 	{
+	"jsonFile":"LEC Bewegen",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
+	"jsonFile":"LEC Leefstijl algemeen",
+	"selectable":true,
+	"selected":false,
+	"isGroup":true
+	},
+	{
 	"jsonFile":"LEC BMR",
 	"selectable":true,
 	"selected":false,
