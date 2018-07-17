@@ -25,7 +25,16 @@
       "isGroup":false
    },
    {
-      "jsonFile":"FormResult",
+      "jsonFile":"FormResult_1Page",
+      "jsonVersion":1,
+      "examinationFormName":"LEC PSK",
+      "examinationFormVersion":1,
+      "selectable":true,
+      "selected":true,
+      "isGroup":false
+   },
+   {
+      "jsonFile":"FormResult_2Page",
       "jsonVersion":1,
       "examinationFormName":"LEC PSK",
       "examinationFormVersion":1,
