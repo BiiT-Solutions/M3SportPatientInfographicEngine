@@ -1,34 +1,109 @@
-{
-    "width":"960",
-    "type": "freeLayout",
-    "background": {
-      "backgroundColor": "#e4f5e6"
-      },
-    "elements": [
-      {
-        "content": {
-          "type": "questionnaire-slider",
-          "id": "questions",
-          "questionsAnswers": "#TEXT%Text%FormResult#",
-          "maxLineSize": 90,
-          "questionFontSize":20,
-          "answerFontSize":22,
-          "padding":20,
-          "questionColor":"#93173c",
-          "answerColor":"#006d52",
-          "startingRow": 3,
-          "totalRows": 6,
-          "min": 1,
-          "max": 10,
-          "numericLabels": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10" ]
-        },
-        "origin": {
-          "x": 20,
-          "y": 70
-        },
-        "size": {
-          "width": 960.0
-        }
-      }
-    ]
-  }
+
+  {
+	"type": "gridLayout",
+	"width": 960,
+	"height": 1200,
+	"background": {
+		"backgroundColor": "#e4f5e6"
+	},
+	"numColumns": 2,
+	"numRows": 1,
+	"cells": [
+		{
+			"xColumn": 0,
+			"yColumn": 0,
+			"content": {
+				"type": "freeLayout",
+				"width": 400,
+				"height": 1000,
+				"background": {
+					"backgroundColor": "#e4f5e6"
+				},
+				"elements": [
+					{
+						"content": {
+							"type": "questionnaire-slider",
+							"id": "questions",
+							"isMinimalist": true,
+							"questionsAnswers": "#TEXT%Text%FormResult#",
+							"maxLineSize": 30,
+							"questionFontSize": 20,
+							"answerFontSize": 22,
+							"padding": 20,
+							"questionColor": "#93173c",
+							"answerColor": "#006d52",
+							"startingRow": 5,
+							"totalRows": 4,
+							"min": 1,
+							"max": 10,
+							"numericLabels": [
+								"1",
+								"2",
+								"3",
+								"4",
+								"5",
+								"6",
+								"7",
+								"8",
+								"9",
+								"10"
+							]
+						},
+						"origin": {
+							"x": 20,
+							"y": 70
+						}
+					}
+				]
+			}
+		},
+		{
+			"xColumn": 1,
+			"yColumn": 0,
+			"content": {
+				"type": "freeLayout",
+				"width": 400,
+				"height": 1000,
+				"background": {
+					"backgroundColor": "#e4f5e6"
+				},
+				"elements": [
+					{
+						"content": {
+							"type": "questionnaire-slider",
+							"id": "questions",
+							"isMinimalist": true,
+							"questionsAnswers": "#TEXT%Text%FormResult#",
+							"maxLineSize": 30,
+							"questionFontSize": 20,
+							"answerFontSize": 22,
+							"padding": 20,
+							"questionColor": "#93173c",
+							"answerColor": "#006d52",
+							"startingRow": 9,
+							"totalRows": 4,
+							"min": 1,
+							"max": 10,
+							"numericLabels": [
+								"1",
+								"2",
+								"3",
+								"4",
+								"5",
+								"6",
+								"7",
+								"8",
+								"9",
+								"10"
+							]
+						},
+						"origin": {
+							"x": 20,
+							"y": 70
+						}
+					}
+				]
+			}
+		}
+	]
+}
