@@ -12,7 +12,7 @@
 				"id": "score-selector",
 				"value": [
 					{
-						"label": "HRV",
+						"label": "Bewegen",
 						"value": "#DROOLS%HRV%Value#"
 					}
 				],
