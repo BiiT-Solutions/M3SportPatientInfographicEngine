@@ -16,5 +16,14 @@
 		"selectable": true,
 		"selected": false,
 		"isGroup": false
+	},
+	{
+		"jsonFile": "ScoreText",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Bewegen",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
 	}
 ]
