@@ -3,7 +3,7 @@
 	{
 	"jsonFile":"Title",
 	"jsonVersion":1,
-	"examinationFormName":"LEC Voeding",
+	"examinationFormName":"LEC Biometrie",
 	"examinationFormVersion":1,
 	"selectable":true,
 	"selected":false,
@@ -17,7 +17,7 @@
 	},{
 	"jsonFile":"Conclusion",
 	"jsonVersion":1,
-	"examinationFormName":"LEC Voeding",
+	"examinationFormName":"LEC Biometrie",
 	"examinationFormVersion":1,
 	"selectable":true,
 	"selected":false,
