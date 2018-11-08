@@ -3,8 +3,8 @@
 	{
 	"jsonFile":"Title",
 	"jsonVersion":1,
-	"examinationFormName":"Voeding",
-	"examinationFormVersion":1,
+	"examinationFormName":"LEC Voeding",
+	"examinationFormVersion":2,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false
@@ -17,8 +17,8 @@
 	},{
 	"jsonFile":"Conclusion",
 	"jsonVersion":1,
-	"examinationFormName":"Voeding",
-	"examinationFormVersion":1,
+	"examinationFormName":"LEC Voeding",
+	"examinationFormVersion":2,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false

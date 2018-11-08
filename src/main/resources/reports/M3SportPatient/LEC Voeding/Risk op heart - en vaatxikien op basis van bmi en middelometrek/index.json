@@ -3,8 +3,8 @@
 {
 	"jsonFile":"GeneralText",
 	"jsonVersion":1,
-	"examinationFormName":"Voeding",
-	"examinationFormVersion":1,
+	"examinationFormName":"LEC Voeding",
+	"examinationFormVersion":2,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false
@@ -12,8 +12,8 @@
 	{
 	"jsonFile":"Score",
 	"jsonVersion":1,
-	"examinationFormName":"Voeding",
-	"examinationFormVersion":1,
+	"examinationFormName":"LEC Voeding",
+	"examinationFormVersion":2,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false
@@ -21,8 +21,8 @@
 	{	
 	"jsonFile":"ScoreTable",
 	"jsonVersion":1,
-	"examinationFormName":"Voeding",
-	"examinationFormVersion":1,
+	"examinationFormName":"LEC Voeding",
+	"examinationFormVersion":2,
 	"selectable":true,
 	"selected":false,
 	"isGroup":false
