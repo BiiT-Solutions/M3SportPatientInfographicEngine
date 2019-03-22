@@ -4,7 +4,7 @@
 	"width": 960,
 	"height": 1200,
 	"background": {
-		"backgroundColor": "#e4f5e6"
+		
 	},
 	"numColumns": 2,
 	"numRows": 1,
@@ -17,7 +17,7 @@
 				"width": 400,
 				"height": 1000,
 				"background": {
-					"backgroundColor": "#e4f5e6"
+					
 				},
 				"elements": [
 					{
@@ -65,7 +65,7 @@
 				"width": 400,
 				"height": 1000,
 				"background": {
-					"backgroundColor": "#e4f5e6"
+					
 				},
 				"elements": [
 					{

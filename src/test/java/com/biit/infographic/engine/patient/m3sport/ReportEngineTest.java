@@ -14,15 +14,16 @@ import org.testng.annotations.Test;
 
 import com.biit.infographic.engine.exceptions.ElementDoesNotExistsException;
 import com.biit.infographic.engine.exceptions.InvalidParameterException;
+import com.biit.infographic.engine.exceptions.ReportNotReady;
 import com.biit.infographic.engine.patient.m3sport.M3SportPatientInfographicEngine;
 import com.biit.infographic.engine.patient.m3sport.PatientEngineDataSource;
 import com.biit.infographic.engine.patient.m3sport.definitions.AttributeType;
 import com.biit.infographic.engine.patient.m3sport.definitions.ParameterName;
 import com.biit.infographic.engine.patient.m3sport.exceptions.InvalidAppointmentException;
-import com.biit.infographic.engine.patient.m3sport.mock.M3SportParameterFactory;
 import com.biit.infographic.engine.patient.m3sport.mock.DroolsReader;
 import com.biit.infographic.engine.patient.m3sport.mock.ExaminationFormDao;
 import com.biit.infographic.engine.patient.m3sport.mock.ExaminationResultDao;
+import com.biit.infographic.engine.patient.m3sport.mock.M3SportParameterFactory;
 import com.biit.infographic.engine.types.IParameter;
 import com.biit.infographic.engine.types.InfographicDefinition;
 import com.biit.infographic.engine.types.Parameter;
@@ -121,14 +122,14 @@ public class ReportEngineTest {
 	}
 
 	@Test(dependsOnMethods = "checkMockClasses", expectedExceptions = { InvalidAppointmentException.class })
-	public void onlyStartedAppointmentsAllowed() throws InvalidParameterException, ElementDoesNotExistsException {
+	public void onlyStartedAppointmentsAllowed() throws InvalidParameterException, ElementDoesNotExistsException, ReportNotReady {
 		Map<InfographicDefinition, Set<IParameter>> parameters = createParameters();
 		Appointment appointment = new Appointment();
 		orbisSportReportEngine.getValues(parameters, appointment);
 	}
 
 	@Test(dependsOnMethods = "checkMockClasses")
-	public void getDroolsValues() throws InvalidParameterException, ElementDoesNotExistsException {
+	public void getDroolsValues() throws InvalidParameterException, ElementDoesNotExistsException, ReportNotReady {
 		InfographicDefinition infographicDefinition = createInfographicDefinition();
 		Map<InfographicDefinition, Set<IParameter>> parameters = createParameters(infographicDefinition);
 		Appointment appointment = new Appointment();
@@ -140,12 +141,12 @@ public class ReportEngineTest {
 		Assert.assertTrue(values.size() == 1);
 		Assert.assertEquals(values.keySet().iterator().next(), infographicDefinition);
 		//For localre reasons, replace all decimal separators ',' by '.'
-		Assert.assertEquals(getParameter(ParameterName.FMS, values.get(infographicDefinition)).getAttributes().get("Value").replaceAll(",", "."), new GsonBuilder().create().toJson("15.0"));
+		Assert.assertEquals(getParameter(ParameterName.FMS, values.get(infographicDefinition)).getAttributes().get("Value"), new GsonBuilder().create().toJson("15"));
 		Assert.assertEquals(getParameter(ParameterName.FMS, values.get(infographicDefinition)).getAttributes().get("Image"), new GsonBuilder().create().toJson("gauge.svg"));
 	}
 
 	@Test(dependsOnMethods = "checkMockClasses")
-	public void getGoalsValues() throws InvalidParameterException, ElementDoesNotExistsException {
+	public void getGoalsValues() throws InvalidParameterException, ElementDoesNotExistsException, ReportNotReady {
 		InfographicDefinition infographicDefinition = createInfographicDefinition();
 		Map<InfographicDefinition, Set<IParameter>> parameters = createParameters(infographicDefinition);
 		Appointment appointment = new Appointment();
@@ -156,11 +157,11 @@ public class ReportEngineTest {
 
 		Assert.assertTrue(values.size() == 1);
 		Assert.assertEquals(values.keySet().iterator().next(), infographicDefinition);
-		Assert.assertEquals(getParameter(ParameterName.FMS_GOAL, values.get(infographicDefinition)).getAttributes().get("Score").replaceAll(",", "."), new GsonBuilder().create().toJson("5.0"));
+		Assert.assertEquals(getParameter(ParameterName.FMS_GOAL, values.get(infographicDefinition)).getAttributes().get("Score"), new GsonBuilder().create().toJson("5"));
 	}
 
 	@Test(dependsOnMethods = "checkMockClasses")
-	public void getConclusionValues() throws InvalidParameterException, ElementDoesNotExistsException {
+	public void getConclusionValues() throws InvalidParameterException, ElementDoesNotExistsException, ReportNotReady {
 		InfographicDefinition infographicDefinition = createInfographicDefinition();
 		Map<InfographicDefinition, Set<IParameter>> parameters = createParameters(infographicDefinition);
 

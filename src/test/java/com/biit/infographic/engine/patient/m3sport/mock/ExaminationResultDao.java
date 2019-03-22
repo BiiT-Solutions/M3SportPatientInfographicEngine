@@ -113,4 +113,10 @@ public class ExaminationResultDao implements com.biit.usmo.persistence.dao.IExam
 	public int makeTransientBy(Appointment appointment) {
 		return 0;
 	}
+
+	@Override
+	public int getRowCount(ExaminationForm arg0) {
+
+		return 0;
+	}
 }

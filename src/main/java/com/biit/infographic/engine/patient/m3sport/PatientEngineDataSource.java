@@ -3,13 +3,16 @@ package com.biit.infographic.engine.patient.m3sport;
 import java.io.IOException;
 import java.math.RoundingMode;
 import java.text.DecimalFormat;
+import java.text.DecimalFormatSymbols;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedHashSet;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
+import java.util.spi.LocaleNameProvider;
 
 import javax.xml.parsers.DocumentBuilder;
 import javax.xml.parsers.DocumentBuilderFactory;
@@ -56,8 +59,8 @@ import com.google.gson.GsonBuilder;
 @Qualifier("m3sport")
 public class PatientEngineDataSource implements IEngineDataSource {
 	private static final String DATE_FORMAT = "dd-MM-yyyy";
-	private static final DecimalFormat DECIMAL_FORMAT_VALUES = new DecimalFormat(".##");
-	private static final DecimalFormat DECIMAL_FORMAT_GOALS = new DecimalFormat(".#");
+	private static final DecimalFormat DECIMAL_FORMAT_VALUES = new DecimalFormat("#.##", new DecimalFormatSymbols(Locale.ENGLISH));
+	private static final DecimalFormat DECIMAL_FORMAT_GOALS = new DecimalFormat("#.#", new DecimalFormatSymbols(Locale.ENGLISH));
 
 	@Autowired
 	private IDroolsReader droolsReader;

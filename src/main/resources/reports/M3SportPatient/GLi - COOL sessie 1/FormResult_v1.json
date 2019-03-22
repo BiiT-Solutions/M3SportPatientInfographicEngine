@@ -2,7 +2,7 @@
     "width":"960",
     "type": "freeLayout",
     "background": {
-      "backgroundColor": "#e4f5e6"
+      
       },
     "elements": [
     {"content": {
@@ -27,8 +27,7 @@
           "answerFontSize":22,
           "padding":20,
           "questionColor":"#93173c",
-          "answerColor":"#006d52",
-          "startingRow": 0
+          "answerColor":"#006d52"
         },
         "origin": {
           "x": 20,

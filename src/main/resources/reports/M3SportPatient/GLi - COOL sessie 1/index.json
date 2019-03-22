@@ -6,16 +6,16 @@
 		"examinationFormName": "GLi - COOL sessie 1",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	},
 	{
 		"jsonFile": "GeneralText",
 		"jsonVersion": 1,
-		"examinationFormName": "LEC Par-q",
-		"examinationFormVersion": 2,
+		"examinationFormName": "GLi - COOL sessie 1",
+		"examinationFormVersion": 1,
 		"selectable": false,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
