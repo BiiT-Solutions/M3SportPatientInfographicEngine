@@ -12,7 +12,6 @@ import java.util.LinkedHashSet;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
-import java.util.spi.LocaleNameProvider;
 
 import javax.xml.parsers.DocumentBuilder;
 import javax.xml.parsers.DocumentBuilderFactory;
@@ -42,15 +41,23 @@ import com.biit.infographic.engine.patient.m3sport.exceptions.InvalidAppointment
 import com.biit.infographic.engine.types.IInfographicEngineContext;
 import com.biit.infographic.engine.types.IParameter;
 import com.biit.infographic.engine.types.InfographicDefinition;
+import com.biit.liferay.access.ArticleService;
+import com.biit.liferay.access.exceptions.NotConnectedToWebServiceException;
+import com.biit.liferay.access.exceptions.WebServiceAccessError;
+import com.biit.liferay.model.IArticle;
+import com.biit.usermanager.security.exceptions.AuthenticationRequired;
 import com.biit.usermanager.security.exceptions.UserManagementException;
 import com.biit.usmo.core.drools.IDroolsReader;
 import com.biit.usmo.core.security.ISecurityService;
+import com.biit.usmo.logger.UsmoLogger;
 import com.biit.usmo.persistence.dao.IExaminationFormDao;
 import com.biit.usmo.persistence.dao.IExaminationResultDao;
+import com.biit.usmo.persistence.dao.ILiferayMessageDao;
 import com.biit.usmo.persistence.entity.Appointment;
 import com.biit.usmo.persistence.entity.AppointmentStatus;
 import com.biit.usmo.persistence.entity.ExaminationForm;
 import com.biit.usmo.persistence.entity.ExaminationResult;
+import com.biit.usmo.persistence.entity.LiferayMessage;
 import com.biit.usmo.persistence.entity.ReportGoal;
 import com.google.gson.GsonBuilder;
 
@@ -73,6 +80,19 @@ public class PatientEngineDataSource implements IEngineDataSource {
 
 	@Autowired
 	private IExaminationFormDao examinationFormDao;
+
+	@Autowired
+	private ILiferayMessageDao liferayMessageDao;
+
+	private ArticleService knowledgeBaseService;
+
+	private ArticleService getKnoledgeBaseService() {
+		if (knowledgeBaseService == null) {
+			knowledgeBaseService = new ArticleService();
+			knowledgeBaseService.serverConnection();
+		}
+		return knowledgeBaseService;
+	}
 
 	@Override
 	public Map<InfographicDefinition, Set<IParameter>> getValues(Map<InfographicDefinition, Set<IParameter>> parameters, IInfographicEngineContext context)
@@ -108,6 +128,10 @@ public class PatientEngineDataSource implements IEngineDataSource {
 
 						// Obtain defined variables.
 						setUsmoTextsVariablesValues(examinationResult, appointment, parametersByType.get(ParameterType.TEXT));
+
+						// Obtain custom defined variables.
+						setUsmoCustomTextsVariablesValues(examinationResult, appointment, parametersByType.get(ParameterType.CUSTOM_TEXT),
+								infographicDefinition.getExaminationFormName());
 
 					} else {
 						InfographicEngineLogger.warning(
@@ -171,6 +195,44 @@ public class PatientEngineDataSource implements IEngineDataSource {
 						return;
 					}
 					parameter.getAttributes().put(attribute, attributeValue);
+				}
+			}
+		}
+	}
+
+	/**
+	 * Add to the parameters the CUSTOM_TEXT retrieved
+	 * 
+	 * @param examinationResult
+	 *            examinationResult to search for.
+	 * @param appointment
+	 *            appointment to get values from.
+	 * @param parameters
+	 *            requested parameters
+	 */
+	private void setUsmoCustomTextsVariablesValues(ExaminationResult examinationResult, Appointment appointment, Set<IParameter> parameters,
+			String infographicName) {
+		if (parameters == null || parameters.isEmpty()) {
+			return;
+		}
+		for (IParameter parameter : parameters) {
+			for (String attribute : parameter.getAttributes().keySet()) {
+				LiferayMessage liferayMessage = liferayMessageDao.getLiferayMessage(appointment.getOrganizationId(), appointment.getExaminationType(),
+						infographicName, parameter.getName(), attribute);
+				//String attributeLiferrayMessage liferayMessage.;
+				if (liferayMessage != null) {
+					try {
+						IArticle<Long> article = getKnoledgeBaseService().getLatestArticle((long) liferayMessage.getLiferayArticleId());
+						String attributeValue = new GsonBuilder().create().toJson(article.getContent());
+						parameter.getAttributes().put(attribute, attributeValue);
+						InfographicEngineLogger.debug(getClass().toString(),
+								String.format("Custom text found for '" + parameter.getName() + "' is '" + attributeValue + "'."));
+					} catch (NotConnectedToWebServiceException | IOException | AuthenticationRequired | WebServiceAccessError e) {
+						UsmoLogger.errorMessage(this.getClass().getName(), e);
+					}
+				} else {
+					InfographicEngineLogger.warning(getClass().toString(),
+							String.format("No message found for '" + infographicName + "' atttribute '" + attribute + "'."));
 				}
 			}
 		}
@@ -251,7 +313,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 			for (IParameter parameter : parameters) {
 				for (String attribute : parameter.getAttributes().keySet()) {
 					for (ReportGoal examinationGoal : examinationResult.getReportContent().getGoals()) {
-						if (parameter.getName().toLowerCase().equalsIgnoreCase(examinationGoal.getName().toLowerCase())
+						if (parameter.getName().equalsIgnoreCase(examinationGoal.getName())
 								&& examinationResult.getExaminationForm().getFileName().equalsIgnoreCase(examinationGoal.getFormName())) {
 							try {
 								DECIMAL_FORMAT_GOALS.setRoundingMode(RoundingMode.DOWN);
@@ -327,7 +389,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 								}
 								if (value != null && value.length() > 0) {
 									String attributeValue = new GsonBuilder().create().toJson(value.trim());
-									 InfographicEngineLogger.info(getClass().getName(),attribute.toString() + " "+attributeValue);
+									InfographicEngineLogger.info(getClass().getName(), attribute.toString() + " " + attributeValue);
 									parameter.getAttributes().put(attribute, attributeValue);
 								}
 							}
@@ -377,6 +439,11 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					parametersByType.put(ParameterType.TEXT, new HashSet<IParameter>());
 				}
 				parametersByType.get(ParameterType.TEXT).add(parameter);
+			} else if (parameter.getType().equalsIgnoreCase(ParameterType.CUSTOM_TEXT.name())) {
+				if (parametersByType.get(ParameterType.CUSTOM_TEXT) == null) {
+					parametersByType.put(ParameterType.CUSTOM_TEXT, new HashSet<IParameter>());
+				}
+				parametersByType.get(ParameterType.CUSTOM_TEXT).add(parameter);
 			} else {
 				throw new InvalidParameterException("Parameter '" + parameter + "' has type '" + parameter.getType() + "' and it is not implemented!");
 			}

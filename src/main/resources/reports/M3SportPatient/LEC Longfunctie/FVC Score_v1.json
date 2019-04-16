@@ -37,7 +37,7 @@
     {
       "content": {
         "type": "text",
-        "contentText": "#DROOLS%FVC%ScoreText#",
+        "contentText": "#TEXT%FVC%ScoreText#",
         "maxLineSize": 60,
         "style": "font-family:Helvetica;font-size:25px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
       },
@@ -77,7 +77,7 @@
     {
       "content": {
         "type": "text",
-        "contentText": "#DROOLS%FVC%Value#",
+        "contentText": "#TEXT%FVC%Value#",
         "text-anchor":"middle",
         "maxLineSize": 20,
         "style": "font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
