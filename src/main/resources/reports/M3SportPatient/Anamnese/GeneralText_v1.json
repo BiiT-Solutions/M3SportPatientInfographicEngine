@@ -1,0 +1,29 @@
+{
+	"type": "freeLayout",
+	"height": 200.0,
+	"width": 1000,
+	"background": {
+		
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "text-field-w-title",
+				"id": "rect",
+				"ry": 18.0,
+				"text": "#CUSTOM_TEXT%Form%GeneralText#",
+				"title": "Anamnese",
+				"maxLineSize": 57,
+				"backgroundColor": "#008080",
+				"textColor": "#ffffff"
+			},
+			"origin": {
+				"x": 105,
+				"y": 40
+			},
+			"size": {
+				"width": 750.0
+			}
+		}
+	]
+}

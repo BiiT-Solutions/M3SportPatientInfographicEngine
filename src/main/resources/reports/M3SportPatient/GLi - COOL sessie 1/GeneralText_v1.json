@@ -8,14 +8,21 @@
 	"elements": [
 		{
 			"content": {
-				"type": "text",
-				"contentText": "#CUSTOM_TEXT%Form%GeneralText#",
-				"maxLineSize": 73,
-				"style": "font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#008080;fill-opacity:1.0;stroke:none"
+				"type": "text-field-w-title",
+				"id": "rect",
+				"ry": 18.0,
+				"text": "#CUSTOM_TEXT%Form%GeneralText#",
+				"title": "GLi - COOL",
+				"maxLineSize": 57,
+				"backgroundColor": "#008080",
+				"textColor": "#ffffff"
 			},
 			"origin": {
-				"x": 250,
+				"x": 105,
 				"y": 40
+			},
+			"size": {
+				"width": 750.0
 			}
 		}
 	]

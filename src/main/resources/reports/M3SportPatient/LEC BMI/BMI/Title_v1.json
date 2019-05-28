@@ -1,6 +1,6 @@
 {
   "width": 960.0,
-  "height": 100.0,
+  "height": 310.0,
   "type": "freeLayout",
   "background":{
     
@@ -15,7 +15,7 @@
       },
       "origin": {
         "x": 70,
-        "y": 80
+        "y": 220
       }
     }
  ]
