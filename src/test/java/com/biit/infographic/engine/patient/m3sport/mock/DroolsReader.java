@@ -4,12 +4,15 @@ import java.io.FileNotFoundException;
 import java.nio.charset.Charset;
 import java.util.Date;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Set;
 
 import com.biit.form.entity.BaseCategory;
 import com.biit.form.result.FormResult;
+import com.biit.usermanager.entity.IUser;
 import com.biit.usmo.persistence.entity.ExaminationResult;
 import com.biit.usmo.persistence.entity.Patient;
+import com.biit.usmo.persistence.entity.ReportGoal;
 import com.biit.utils.file.FileReader;
 
 public class DroolsReader implements com.biit.usmo.core.drools.IDroolsReader {
@@ -43,6 +46,12 @@ public class DroolsReader implements com.biit.usmo.core.drools.IDroolsReader {
 
 	@Override
 	public Set<String> getRecommendedExercisesFromDrools(ExaminationResult result) {
+		return null;
+	}
+
+
+	@Override
+	public List<ReportGoal> getGoals(FormResult examinationFormResult, Patient patient, IUser<Long> user) {
 		return null;
 	}
 
