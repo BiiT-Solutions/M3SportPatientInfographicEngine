@@ -3,7 +3,7 @@
 	{
 		"jsonFile": "Title",
 		"jsonVersion": 1,
-		"examinationFormName": "0 Anamnese",
+		"examinationFormName": "Anamnese",
 		"examinationFormVersion": 1,
 		"selectable": false,
 		"selected": true,
