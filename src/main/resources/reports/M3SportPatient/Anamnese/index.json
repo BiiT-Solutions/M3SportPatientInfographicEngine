@@ -10,15 +10,6 @@
 		"isGroup": false
 	},
 	{
-		"jsonFile": "GeneralText",
-		"jsonVersion": 1,
-		"examinationFormName": "Anamnese",
-		"examinationFormVersion": 1,
-		"selectable": false,
-		"selected": true,
-		"isGroup": false
-	},
-	{
 		"jsonFile": "FormResult",
 		"jsonVersion": 1,
 		"examinationFormName": "Anamnese",
