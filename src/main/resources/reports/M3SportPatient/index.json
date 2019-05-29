@@ -34,6 +34,12 @@
 		"isGroup": true
 	},
 	{
+		"jsonFile": "Anamnese",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
 		"jsonFile": "1 Antropometrie",
 		"selectable": true,
 		"selected": false,

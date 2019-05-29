@@ -12,19 +12,19 @@
 	{
 		"jsonFile": "FormResult",
 		"jsonVersion": 1,
-		"examinationFormName": "0 Anamnese",
+		"examinationFormName": "Anamnese",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	},
 	{
 		"jsonFile": "Conclusion",
 		"jsonVersion": 1,
-		"examinationFormName": "0 Anamnese",
+		"examinationFormName": "Anamnese",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	}
 ]
