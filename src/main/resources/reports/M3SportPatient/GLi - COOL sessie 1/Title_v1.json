@@ -6,7 +6,7 @@
   "elements": [
     {
       "content": {
-        "type": "title",
+        "type": "text",
         "contentText": "GLi - COOL sessie 1",
         "maxLineSize": 100,
 	"verticalAlign": "middle",
