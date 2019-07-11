@@ -10,7 +10,7 @@
 				"type": "text-field-w-title",
 				"id": "rect",
 				"ry": 18.0,
-				"text": "#DROOLS%Biometrie%DescriptionText#",
+				"text": "#CUSTOM_TEXT%Biometrie%DescriptionText#",
 				"title": "",
 				"maxLineSize": 57,
 				"backgroundColor": "#008080",

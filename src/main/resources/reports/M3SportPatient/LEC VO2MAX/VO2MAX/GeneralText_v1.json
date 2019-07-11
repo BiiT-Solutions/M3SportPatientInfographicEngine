@@ -10,7 +10,7 @@
 				"type": "text-field-w-title",
 				"id": "rect",
 				"ry": 18.0,
-				"text": "#DROOLS%MaximumVO2%GeneralText#",
+				"text": "#CUSTOM_TEXT%MaximumVO2%GeneralText#",
 				"title": "Inspanningscapaciteit VO2/Kg-mL/min/Kg",
 				"maxLineSize": 57,
 				"backgroundColor": "#008080",

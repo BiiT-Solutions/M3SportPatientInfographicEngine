@@ -10,7 +10,7 @@
                 "id": "rect",
                 "ry": 18.0,
                 "title": "Physical Energy",
-                "text": "#DROOLS%Body%GeneralText#",
+                "text": "#CUSTOM_TEXT%Body%GeneralText#",
                 "maxLineSize": 85,
                 "backgroundColor": "#008080",
                 "textColor": "#ffffff"

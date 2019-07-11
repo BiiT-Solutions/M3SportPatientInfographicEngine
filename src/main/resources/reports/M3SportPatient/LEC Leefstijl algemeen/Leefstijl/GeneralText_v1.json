@@ -10,7 +10,7 @@
 				"type": "text-field-w-title",
 				"id": "rect",
 				"ry": 18.0,
-				"text": "#DROOLS%Form%GeneralText#",
+				"text": "#CUSTOM_TEXT%Form%GeneralText#",
 				"title": "Leefstijl algemeen",
 				"maxLineSize": 57,
 				"backgroundColor": "#008080",

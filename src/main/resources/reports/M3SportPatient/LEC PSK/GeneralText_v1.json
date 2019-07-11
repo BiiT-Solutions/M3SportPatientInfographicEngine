@@ -11,7 +11,7 @@
 				"type": "text-field-w-title",
 				"id": "rect",
 				"ry": 18.0,
-				"text": "#DROOLS%IND%DescriptionText#",
+				"text": "#CUSTOM_TEXT%IND%DescriptionText#",
 				"title": "PSK",
 				"maxLineSize": 57,
 				"backgroundColor": "#008080",

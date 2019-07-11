@@ -10,7 +10,7 @@
                 "id": "rect",
                 "ry": 18.0,
                 "title": "Focus of Energy",
-                "text": "#DROOLS%Mind%GeneralText#",
+                "text": "#CUSTOM_TEXT%Mind%GeneralText#",
                 "maxLineSize": 85,
                 "backgroundColor": "#008080",
                 "textColor": "#ffffff"

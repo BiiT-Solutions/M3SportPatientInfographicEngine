@@ -10,7 +10,7 @@
                 "id": "rect",
                 "ry": 18.0,
                 "title": "Quality of Energy",
-                "text": "#DROOLS%Emotions%GeneralText#",
+                "text": "#CUSTOM_TEXT%Emotions%GeneralText#",
                 "maxLineSize": 84,
                 "backgroundColor": "#008080",
                 "textColor": "#ffffff"

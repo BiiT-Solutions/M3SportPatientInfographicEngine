@@ -134,10 +134,8 @@ public class PatientEngineDataSource implements IEngineDataSource {
 								infographicDefinition.getExaminationFormName());
 
 					} else {
-						InfographicEngineLogger.warning(
-								getClass().toString(),
-								String.format("Examination result '%s' not found for '%s' ", examinationForm.getDisplayName(),
-										infographicDefinition.getJsonFile()));
+						InfographicEngineLogger.warning(getClass().toString(), String.format("Examination result '%s' not found for '%s' ",
+								examinationForm.getDisplayName(), infographicDefinition.getJsonFile()));
 					}
 				} else {
 					InfographicEngineLogger.warning(getClass().toString(), "ExaminationForm '" + infographicDefinition.getExaminationFormName()
@@ -166,10 +164,8 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					if (attribute.equalsIgnoreCase(AttributeType.CONCLUSION.name())) {
 						attributeValue = new GsonBuilder().create().toJson(examinationResult.getReportContent().getConclusion());
 						parameter.getAttributes().put(attribute, attributeValue);
-						InfographicEngineLogger.debug(
-								getClass().toString(),
-								String.format("Conclusion found for '" + parameter.getName() + "' is '" + examinationResult.getReportContent().getConclusion()
-										+ "'."));
+						InfographicEngineLogger.debug(getClass().toString(), String.format(
+								"Conclusion found for '" + parameter.getName() + "' is '" + examinationResult.getReportContent().getConclusion() + "'."));
 					} else if (attribute.equalsIgnoreCase(AttributeType.FORMRESULT.name())) {
 						try {
 							attributeValue = ExaminationResultToInfographicsQuestionnaire.getQuestionsAnswers(examinationResult,
@@ -226,7 +222,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 						String attributeValue = new GsonBuilder().create().toJson(article.getContent());
 						parameter.getAttributes().put(attribute, attributeValue);
 						InfographicEngineLogger.debug(getClass().toString(),
-								String.format("Custom text found for '" + parameter.getName() + "' is '" + attributeValue + "'."));
+								"Custom text found for '" + parameter.getName() + "' is '" + attributeValue + "'.");
 					} catch (NotConnectedToWebServiceException | IOException | AuthenticationRequired | WebServiceAccessError e) {
 						UsmoLogger.errorMessage(this.getClass().getName(), e);
 					}
@@ -358,8 +354,8 @@ public class PatientEngineDataSource implements IEngineDataSource {
 
 		examinationResult.getFormResult();
 		String droolsAnswer = droolsReader.getResultsFromDrools(examinationResult.getFormResult(), appointment.getPatient().getPatientId());
-		InfographicEngineLogger.debug(getClass().getName(), "Set drools variables for examination '" + examinationResult.getFormResult().getLabel()
-				+ "'. Response from drools: '" + droolsAnswer + "'");
+		InfographicEngineLogger.debug(getClass().getName(),
+				"Set drools variables for examination '" + examinationResult.getFormResult().getLabel() + "'. Response from drools: '" + droolsAnswer + "'");
 		if (droolsAnswer == null || droolsAnswer.length() == 0) {
 			InfographicEngineLogger.warning(getClass().getName(), "No response for: " + examinationResult.getFormResult().toJson());
 		} else {

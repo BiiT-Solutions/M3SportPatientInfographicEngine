@@ -10,7 +10,7 @@
 				"type": "text-field-w-title",
 				"id": "rect",
 				"ry": 18.0,
-				"text": "#DROOLS%HRV%GeneralText#",
+				"text": "#CUSTOM_TEXT%HRV%GeneralText#",
 				"title": "HRV",
 				"maxLineSize": 57,
 				"backgroundColor": "#008080",

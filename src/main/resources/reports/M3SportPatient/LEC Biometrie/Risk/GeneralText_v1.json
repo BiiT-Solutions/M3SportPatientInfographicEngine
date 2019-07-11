@@ -10,7 +10,7 @@
 				"type": "text-field-w-title",
 				"id": "rect",
 				"ry": 18.0,
-				"text": "#DROOLS%HeartRisk%GeneralText# #DROOLS%Form%status# (#DROOLS%Form%risk#)",
+				"text": "#CUSTOM_TEXT%HeartRisk%GeneralText# #DROOLS%Form%status# (#DROOLS%Form%risk#)",
 				"title": "BMI en middelomtrek",
 				"maxLineSize": 57,
 				"backgroundColor": "#008080",

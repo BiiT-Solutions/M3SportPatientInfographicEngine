@@ -10,7 +10,7 @@
                 "type": "text-field-w-title",
                 "id": "rect",
                 "ry": 18.0,
-                "text": "#DROOLS%BMR%GeneralText#",
+                "text": "#CUSTOM_TEXT%BMR%GeneralText#",
                 "title": "BMR",
                 "maxLineSize": 57,
                 "backgroundColor": "#008080",
