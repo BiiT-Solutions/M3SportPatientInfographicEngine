@@ -1,0 +1,20 @@
+[
+	{
+	"jsonFile":"Alcohol",
+	"jsonVersion":1,
+	"examinationFormName":"LEC BRAVOS",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	},
+	{
+	"jsonFile":"DrinkWeek",
+	"jsonVersion":1,
+	"examinationFormName":"LEC BRAVOS",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	}
+]

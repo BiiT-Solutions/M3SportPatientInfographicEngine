@@ -1,0 +1,63 @@
+
+[
+	{
+		"jsonFile": "Title",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC BRAVOS",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Bewegen",
+		"jsonVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "Roken",
+		"jsonVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "Alcohol",
+		"jsonVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "Voeding",
+		"jsonVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "Ontspanning",
+		"jsonVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "Slaap",
+		"jsonVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "Conclusion",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC BRAVOS",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": false,
+		"isGroup": false
+	}
+]

@@ -1,0 +1,29 @@
+[
+	{
+	"jsonFile":"Spiernorm",
+	"jsonVersion":1,
+	"examinationFormName":"LEC BRAVOS",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	},
+	{
+	"jsonFile":"Scores",
+	"jsonVersion":1,
+	"examinationFormName":"LEC BRAVOS",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	},
+	{
+	"jsonFile":"ScoreText",
+	"jsonVersion":1,
+	"examinationFormName":"LEC BRAVOS",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":false,
+	"isGroup":false
+	}
+]
