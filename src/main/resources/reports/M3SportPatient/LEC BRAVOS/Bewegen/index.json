@@ -3,8 +3,8 @@
 	"jsonFile":"Title",
 	"jsonVersion":1,
 	"examinationFormName":"LEC BRAVOS",
-	"examinationFormVersion":1,
-	"selectable":false,
+	"examinationFormVersion":2,
+	"selectable":true,
 	"selected":true,
 	"isGroup":false
 	},
@@ -12,14 +12,14 @@
 	"jsonFile":"Beweegnorm",
 	"jsonVersion":1,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":true
 	},
 	{
 	"jsonFile":"Spiernorm",
 	"jsonVersion":1,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":true
 	}
 ]

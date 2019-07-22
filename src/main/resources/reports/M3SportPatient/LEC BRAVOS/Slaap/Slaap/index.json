@@ -3,18 +3,18 @@
 	"jsonFile":"Slaap",
 	"jsonVersion":1,
 	"examinationFormName":"LEC BRAVOS",
-	"examinationFormVersion":1,
+	"examinationFormVersion":2,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	},
 	{
 	"jsonFile":"ScoreSlaap",
 	"jsonVersion":1,
 	"examinationFormName":"LEC BRAVOS",
-	"examinationFormVersion":1,
+	"examinationFormVersion":2,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	}
 ]

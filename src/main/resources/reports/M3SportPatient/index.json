@@ -200,5 +200,11 @@
 		"selectable": true,
 		"selected": false,
 		"isGroup": true
+	},
+	{
+		"jsonFile": "LEC BRAVOS",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
 	}
 ]

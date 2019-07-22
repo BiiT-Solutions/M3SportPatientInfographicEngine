@@ -26,19 +26,7 @@
         {
             "content":{
                 "type":"text",
-                "contentText":"#DROOLS%VOED%Title#",
-                "maxLineSize":35,
-                "style":"font-family:Helvetica;font-size:30px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
-            },
-            "origin":{
-                "x":280,
-                "y":105
-            }
-        },
-        {
-            "content":{
-                "type":"text",
-                "contentText":"#CUSTOM_TEXT%VOED%ScoreText#",
+                "contentText":"#DROOLS%VOED%ScoreText#",
                 "maxLineSize":73,
                 "style":"font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
             },

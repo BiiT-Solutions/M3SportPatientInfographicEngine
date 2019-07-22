@@ -3,18 +3,18 @@
 	"jsonFile":"Roken",
 	"jsonVersion":1,
 	"examinationFormName":"LEC BRAVOS",
-	"examinationFormVersion":1,
+	"examinationFormVersion":2,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	},
 	{
 	"jsonFile":"SmokeWeek",
 	"jsonVersion":1,
 	"examinationFormName":"LEC BRAVOS",
-	"examinationFormVersion":1,
+	"examinationFormVersion":2,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	}
 ]

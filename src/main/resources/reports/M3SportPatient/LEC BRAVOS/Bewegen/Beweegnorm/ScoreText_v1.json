@@ -10,8 +10,8 @@
 				"type": "text-field-w-title",
 				"id": "rect",
 				"ry": 18.0,
-				"text": "#CUSTOM_TEXT%Beweegnorm%ScoreText#",
-				"title": "MET Score",
+				"text": "#DROOLS%Beweegnorm%ScoreText#",
+				"title": "",
 				"maxLineSize": 75,
 				"backgroundColor": "#008080",
 				"textColor": "#ffffff"
