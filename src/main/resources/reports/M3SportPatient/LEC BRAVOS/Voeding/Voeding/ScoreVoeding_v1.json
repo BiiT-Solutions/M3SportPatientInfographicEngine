@@ -54,8 +54,8 @@
                 "type":"gauge-gradient",
                 "id":"gauge-gradient",
                 "value":"#DROOLS%VCIJF%NumericValue#",
-                "min":"#DROOLS%VCIJF%MinValues#",
-                "max":"#DROOLS%VCIJF%MaxValues#"
+                "min":"#DROOLS%VCIJF%MinValue#",
+                "max":"#DROOLS%VCIJF%MaxValue#"
             },
             "origin":{
                 "x":67,

@@ -1,0 +1,41 @@
+{
+	"type": "freeLayout",
+	"width": 960,
+	"height": 800,
+	"background": {},
+	"elements": [
+		{
+			"content": {
+				"type": "questionnaire-slider",
+				"id": "questions",
+				"isMinimalist": true,
+				"questionsAnswers": "#TEXT%Text%FormResult#",
+				"maxLineSize": 120,
+				"questionFontSize": 20,
+				"answerFontSize": 22,
+				"padding": 20,
+				"questionColor": "#93173c",
+				"answerColor": "#006d52",
+				"startingRow": 20,
+				"min": 1,
+				"max": 10,
+				"numericLabels": [
+					"1",
+					"2",
+					"3",
+					"4",
+					"5",
+					"6",
+					"7",
+					"8",
+					"9",
+					"10"
+				]
+			},
+			"origin": {
+				"x": 20,
+				"y": 30
+			}
+		}
+	]
+}

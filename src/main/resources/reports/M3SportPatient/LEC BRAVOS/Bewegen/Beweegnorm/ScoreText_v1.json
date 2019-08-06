@@ -10,7 +10,7 @@
 				"type": "text-field-w-title",
 				"id": "rect",
 				"ry": 18.0,
-				"text": "#DROOLS%Beweegnorm%ScoreText#",
+				"text": "#DROOLS%Beweegnorm%QuestionScoreText#",
 				"title": "",
 				"maxLineSize": 75,
 				"backgroundColor": "#008080",

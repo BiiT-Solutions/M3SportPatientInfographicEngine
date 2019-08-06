@@ -11,7 +11,7 @@
 				"type": "text-field-w-title",
 				"id": "rect",
 				"ry": 18.0,
-				"text": "#CUSTOM_TEXT%IND%DescriptionText#",
+				"text": "#CUSTOM_TEXT%IND%GeneralText#",
 				"title": "PSK",
 				"maxLineSize": 57,
 				"backgroundColor": "#008080",
@@ -35,7 +35,7 @@
 			},
 			"origin": {
 				"x": 20,
-				"y": 300
+				"y": 320
 			}
 		}
 	]

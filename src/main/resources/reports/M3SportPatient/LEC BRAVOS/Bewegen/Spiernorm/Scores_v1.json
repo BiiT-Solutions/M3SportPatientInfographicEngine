@@ -22,17 +22,23 @@
 				],
 				"min": 0,
 				"max": 7,
+				"numericLabels": [],
+				"insideBarLabels": [],
 				"complexLabels": [
 					{
-						"number": "-1",
+						"number": "3",
 						"text": "Slecht"
 					},
 					{
-						"number": "2",
+						"number": "-2",
 						"text": "Voldoende"
 					},
 					{
-						"number": "3",
+						"number": "6",
+						"text": "Goed"
+					},
+					{
+						"number": "6",
 						"text": "Goed"
 					}
 				]

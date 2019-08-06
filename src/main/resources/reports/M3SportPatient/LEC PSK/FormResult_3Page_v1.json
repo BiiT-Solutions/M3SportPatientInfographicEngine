@@ -2,7 +2,7 @@
   {
 	"type": "gridLayout",
 	"width": 960,
-	"height": 1000,
+	"height": 1200,
 	"background": {
 		
 	},
@@ -15,7 +15,7 @@
 			"content": {
 				"type": "freeLayout",
 				"width": 400,
-				"height": 800,
+				"height": 1000,
 				"background": {
 					
 				},
@@ -63,7 +63,7 @@
 			"content": {
 				"type": "freeLayout",
 				"width": 400,
-				"height": 800,
+				"height": 1000,
 				"background": {
 					
 				},
@@ -81,6 +81,7 @@
 							"questionColor": "#93173c",
 							"answerColor": "#006d52",
 							"startingRow": 16,
+							"totalRows": 3,
 							"min": 1,
 							"max": 10,
 							"numericLabels": [
