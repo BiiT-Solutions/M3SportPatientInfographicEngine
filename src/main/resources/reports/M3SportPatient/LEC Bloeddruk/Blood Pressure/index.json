@@ -9,12 +9,21 @@
 		"isGroup": false
 	},
 	{
+		"jsonFile": "Score2",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Bloeddruk",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
 		"jsonFile": "Score",
 		"jsonVersion": 1,
 		"examinationFormName": "LEC Bloeddruk",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	},
 	{
@@ -23,7 +32,7 @@
 		"examinationFormName": "LEC Bloeddruk",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	},
 	{
@@ -32,7 +41,7 @@
 		"examinationFormName": "LEC Bloeddruk",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	}
 ]

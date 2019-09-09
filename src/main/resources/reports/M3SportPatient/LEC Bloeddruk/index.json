@@ -10,8 +10,11 @@
 	},
 	{
 		"jsonFile": "Blood Pressure",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Bloeddruk",
+		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": true
 	},
 	{

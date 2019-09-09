@@ -6,16 +6,43 @@
 	"examinationFormName":"LEC Biometrie",
 	"examinationFormVersion":1,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	},
 	{	
-	"jsonFile":"ScoreTable",
+	"jsonFile":"TitleScoreTable",
 	"jsonVersion":1,
 	"examinationFormName":"LEC Biometrie",
 	"examinationFormVersion":1,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
+	"isGroup":false
+	},
+	{	
+	"jsonFile":"ScoreTable",
+	"jsonVersion":2,
+	"examinationFormName":"LEC Biometrie",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":true,
+	"isGroup":false
+	},
+	{	
+	"jsonFile":"TitleBMITable",
+	"jsonVersion":1,
+	"examinationFormName":"LEC Biometrie",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":true,
+	"isGroup":false
+	},
+	{	
+	"jsonFile":"BMITable",
+	"jsonVersion":1,
+	"examinationFormName":"LEC Biometrie",
+	"examinationFormVersion":1,
+	"selectable":true,
+	"selected":true,
 	"isGroup":false
 	}
 ]

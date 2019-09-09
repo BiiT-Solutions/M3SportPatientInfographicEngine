@@ -1,0 +1,555 @@
+{
+	"type": "freeLayout",
+	"width": 800,
+	"height": 400,
+	"background": {
+		
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#ff2a2a;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 0,
+				"y": 100
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#ff2a2a;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 0,
+				"y": 130
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#46b346;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 200,
+				"y": 100
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#46b346;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 200,
+				"y": 130
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#ff7b23;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 400,
+				"y": 100
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#ff7b23;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 400,
+				"y": 130
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#ff2a2a;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 600,
+				"y": 100
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "basicshape",
+				"id": "rect",
+				"ry": 5.0,
+				"style": "fill:#ff2a2a;fill-opacity:1.0;stroke-width:0.0"
+			},
+			"origin": {
+				"x": 600,
+				"y": 130
+			},
+			"size": {
+				"width": 200.0,
+				"height": 30.0
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Verhoogd risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 100,
+				"y": 120
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Je bent te licht",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 100,
+				"y": 150
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Green",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 300,
+				"y": 120
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Verhoogd risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 300,
+				"y": 150
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Je zit in",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 500,
+				"y": 120
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Het risicogebled",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 500,
+				"y": 150
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Verhoogd risico",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 700,
+				"y": 120
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Je bent te zwaar",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 700,
+				"y": 150
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Vrouw",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiWoman1Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 100,
+				"y": 180
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "68cm of minder",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiWoman1Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 100,
+				"y": 210
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Vrouw",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiWoman2Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 300,
+				"y": 180
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "68cm - 80cm",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiWoman2Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 300,
+				"y": 210
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Vrouw",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiWoman3Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 500,
+				"y": 180
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "80cm - 88cm",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiWoman3Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 500,
+				"y": 210
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Vrouw",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiWoman4Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 700,
+				"y": 180
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "88cm of meer",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiWoman4Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 700,
+				"y": 210
+			}
+		},		
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Man",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiMen1Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 100,
+				"y": 240
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "79cm of minder",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiMen1Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 100,
+				"y": 270
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Man",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiMen2Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 300,
+				"y": 240
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "79cm - 94 cm",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiMen2Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 300,
+				"y": 270
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Man",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiMen3Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 500,
+				"y": 240
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "94cm - 102cm",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiMen3Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 500,
+				"y": 270
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Man",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiMen4Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 700,
+				"y": 240
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "102cm of meer",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiMen4Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 700,
+				"y": 270
+			}
+		},
+		
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Probeer iets",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiText1Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 100,
+				"y": 300
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "aan te komen",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiText1Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 100,
+				"y": 330
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Probeer dit",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiText2Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 300,
+				"y": 300
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "gewicht te houden",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiText2Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 300,
+				"y": 330
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Zorg dat je nlet",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiText3Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 500,
+				"y": 300
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "meer aankomt",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiText3Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 500,
+				"y": 330
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Probeer af",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiText4Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 700,
+				"y": 300
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "te vallen",
+				"text-anchor": "middle",
+				"maxLineSize": 20,
+				"style": "font-family:Sans;font-size:20px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#DROOLS%Biometrie%bmiText4Color#;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 700,
+				"y": 330
+			}
+		}
+	]
+}
