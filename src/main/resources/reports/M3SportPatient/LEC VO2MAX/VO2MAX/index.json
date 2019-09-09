@@ -3,7 +3,11 @@
 		"jsonFile": "GeneralText",
 		"jsonVersion": 1,
 		"examinationFormName": "LEC VO2MAX",
+<<<<<<< HEAD
 		"examinationFormVersion": 7,
+=======
+		"examinationFormVersion": 6,
+>>>>>>> 8f19e02971f7a01f0e35d50ebd278d2db363d48c
 		"selectable": false,
 		"selected": true,
 		"isGroup": false
@@ -21,7 +25,11 @@
 		"jsonFile": "InspanningsScore",
 		"jsonVersion": 1,
 		"examinationFormName": "LEC VO2MAX",
+<<<<<<< HEAD
 		"examinationFormVersion": 7,
+=======
+		"examinationFormVersion": 6,
+>>>>>>> 8f19e02971f7a01f0e35d50ebd278d2db363d48c
 		"selectable": true,
 		"selected": true,
 		"isGroup": false
