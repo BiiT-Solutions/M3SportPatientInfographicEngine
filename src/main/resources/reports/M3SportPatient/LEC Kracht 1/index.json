@@ -4,7 +4,7 @@
 		"jsonFile": "Title",
 		"jsonVersion": 1,
 		"examinationFormName": "LEC Kracht 1",
-		"examinationFormVersion": 1,
+		"examinationFormVersion": 2,
 		"selectable": false,
 		"selected": true,
 		"isGroup": false
@@ -13,7 +13,7 @@
 		"jsonFile": "GeneralText",
 		"jsonVersion": 1,
 		"examinationFormName": "LEC Kracht 1",
-		"examinationFormVersion": 1,
+		"examinationFormVersion": 2,
 		"selectable": true,
 		"selected": true,
 		"isGroup": false
@@ -34,7 +34,7 @@
 		"jsonFile": "Conclusion",
 		"jsonVersion": 1,
 		"examinationFormName": "LEC Kracht 1",
-		"examinationFormVersion": 1,
+		"examinationFormVersion": 2,
 		"selectable": false,
 		"selected": true,
 		"isGroup": false

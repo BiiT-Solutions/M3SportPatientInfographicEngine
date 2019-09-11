@@ -2,9 +2,9 @@
 [
 	{
 		"jsonFile":"ValuesTable",
-		"jsonVersion":1,
+		"jsonVersion":2,
 		"examinationFormName":"LEC Kracht 1",
-		"examinationFormVersion":1,
+		"examinationFormVersion":2,
 		"selectable":true,
 		"selected":true,
 		"isGroup":false

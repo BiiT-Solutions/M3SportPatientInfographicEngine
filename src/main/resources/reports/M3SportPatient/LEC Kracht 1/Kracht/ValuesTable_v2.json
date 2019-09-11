@@ -1,0 +1,67 @@
+{
+	"type": "freeLayout",
+	"width": 960,
+	"height": 150,
+	"background": {
+		
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "big-table",
+				"id": "big-table",
+				"headRow": [
+					"",
+					"Herhalingen",
+					"Kilogram",
+					"1RM",
+					"I.F.R."
+				],
+				"columnSizes": [
+					188,
+					188,
+					188,
+					188,
+					188
+				],
+				"groups": [
+					{
+						"questions": [
+							"Benen",
+							"#DROOLS%Kracht/Kracht/Benen/Herhalingen%value#",
+							"#DROOLS%Kracht/Kracht/Benen/Kilogram%value#",
+							"#DROOLS%Benen%OneRMValue#",
+							"#DROOLS%Kracht/Kracht/Benen/IFR%value#"
+						]
+					},
+					{
+						"questions": [
+							"Borstspieren",
+							"#DROOLS%Kracht/Kracht/Borst/Herhalingen%value#",
+							"#DROOLS%Kracht/Kracht/Borst/Kilogram%value#",
+							"#DROOLS%Borst%OneRMValue#",
+							"#DROOLS%Kracht/Kracht/Borst/IFR%value#"
+						]
+					},
+					{
+						"questions": [
+							"Rug",
+							"#DROOLS%Kracht/Kracht/Rug/Herhalingen%value#",
+							"#DROOLS%Kracht/Kracht/Rug/Kilogram%value#",
+							"#DROOLS%Rug%OneRMValue#",
+							"#DROOLS%Kracht/Kracht/Rug/IFR%value#"
+						]
+					}
+				]
+			},
+			"origin": {
+				"x": 15,
+				"y": 20
+			},
+			"size": {
+				"width": 40.0,
+				"height": 30
+			}
+		}
+	]
+}
