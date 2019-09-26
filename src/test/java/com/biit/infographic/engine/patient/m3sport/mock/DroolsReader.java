@@ -40,7 +40,7 @@ public class DroolsReader implements com.biit.usmo.core.drools.IDroolsReader {
 	}
 
 	@Override
-	public Set<String> getAllAvailableCorrectiveExercises(FormResult formContent, String examinationFileName, Long version) {
+	public Set<String> getAllAvailableCorrectiveExercises(FormResult formContent, String patientComparationId) {
 		return null;
 	}
 

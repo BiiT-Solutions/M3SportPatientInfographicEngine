@@ -9,7 +9,6 @@ echo ""
 
 echo ""
 echo "########--M3SportPatientInfographicEngine--########"
-cd M3SportPatientInfographicEngine 
 mvn clean install
 
 set -- target/${targetName}-*
