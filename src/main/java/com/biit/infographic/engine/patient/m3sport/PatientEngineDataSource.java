@@ -355,7 +355,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 		examinationResult.getFormResult();
 		String droolsAnswer = droolsReader.getResultsFromDrools(examinationResult.getFormResult(), appointment.getPatient().getComparationId());
 		InfographicEngineLogger.debug(getClass().getName(),
-				"Set drools variables for examination '" + examinationResult.getFormResult().getLabel() + "'. Response from drools: '" + droolsAnswer + "'");
+				"Setting drools variables for examination '" + examinationResult.getFormResult().getLabel() + "'. Response from drools:\n " + droolsAnswer);
 		if (droolsAnswer == null || droolsAnswer.length() == 0) {
 			InfographicEngineLogger.warning(getClass().getName(), "No response for: " + examinationResult.getFormResult().toJson());
 		} else {
