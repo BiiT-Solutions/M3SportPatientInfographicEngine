@@ -206,5 +206,12 @@
 		"selectable": true,
 		"selected": false,
 		"isGroup": true
+	},
+	{
+		"jsonFile": "AppointmentConclusion",
+		"jsonVersion": 1,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
 	}
 ]

@@ -17,6 +17,8 @@ public class M3SportParameterFactory {
 		parameters.add(createParameter(ParameterName.FMS, ParameterType.DROOLS, "Value", "Image"));
 		parameters.add(createParameter(ParameterName.FMS_GOAL, ParameterType.GOAL, "Score", "Value"));
 		parameters.add(createParameter(ParameterName.CONCLUSION, ParameterType.TEXT, ParameterName.CONCLUSION.name()));
+		parameters.add(createParameter(ParameterName.APPOINTMENT_CONCLUSION, ParameterType.TEXT,
+				ParameterName.APPOINTMENT_CONCLUSION.name()));
 	}
 
 	public static M3SportParameterFactory getInstance() {
