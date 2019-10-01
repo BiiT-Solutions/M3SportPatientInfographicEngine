@@ -242,7 +242,11 @@ public class PatientEngineDataSource implements IEngineDataSource {
 						IArticle<Long> article = getKnoledgeBaseService()
 								.getLatestArticle((long) liferayMessage.getLiferayArticleId());
 						String attributeValue = new GsonBuilder().create().toJson(article.getContent());
-						parameter.getAttributes().put(attribute, attributeValue);
+						if (attributeValue == null || attributeValue.equalsIgnoreCase("null")) {
+							parameter.getAttributes().put(attribute, "");
+						} else {
+							parameter.getAttributes().put(attribute, attributeValue);
+						}
 						InfographicEngineLogger.debug(getClass().toString(),
 								"Custom text found for '" + parameter.getName() + "' is '" + attributeValue + "'.");
 					} catch (NotConnectedToWebServiceException | IOException | AuthenticationRequired
