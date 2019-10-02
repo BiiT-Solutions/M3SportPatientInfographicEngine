@@ -426,6 +426,11 @@ public class PatientEngineDataSource implements IEngineDataSource {
 									InfographicEngineLogger.info(getClass().getName(),
 											attribute.toString() + " " + attributeValue);
 									parameter.getAttributes().put(attribute, attributeValue);
+								} else {
+									String attributeValue = "";
+									InfographicEngineLogger.warning(getClass().getName(),
+											attribute.toString() + " has empty value.");
+									parameter.getAttributes().put(attribute, attributeValue);
 								}
 							}
 						}
