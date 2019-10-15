@@ -14,7 +14,7 @@
 		"examinationFormName": "LEC BMR",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	}
 ]

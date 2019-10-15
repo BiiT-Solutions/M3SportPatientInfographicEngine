@@ -11,7 +11,7 @@
 	{
 		"jsonFile": "Leefstijl",
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": true
 	},
 	{

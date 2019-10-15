@@ -24,7 +24,7 @@
 		"examinationFormName": "LEC Par-q",
 		"examinationFormVersion": 3,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	},
 	{

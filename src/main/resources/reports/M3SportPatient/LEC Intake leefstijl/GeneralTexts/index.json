@@ -5,7 +5,7 @@
 		"examinationFormName": "LEC Intake leefstijl",
 		"examinationFormVersion": 3,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	},
 	{
@@ -14,7 +14,7 @@
 		"examinationFormName": "LEC Intake leefstijl",
 		"examinationFormVersion": 3,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	},
 	{
@@ -23,7 +23,7 @@
 		"examinationFormName": "LEC Intake leefstijl",
 		"examinationFormVersion": 3,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	},
 	{
@@ -32,7 +32,7 @@
 		"examinationFormName": "LEC Intake leefstijl",
 		"examinationFormVersion": 3,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	}
 ]

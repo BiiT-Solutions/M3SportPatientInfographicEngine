@@ -11,13 +11,13 @@
 	{
 		"jsonFile": "GeneralTexts",
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": true
 	},
 	{
 		"jsonFile": "Scores",
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": true
 	},
 	{

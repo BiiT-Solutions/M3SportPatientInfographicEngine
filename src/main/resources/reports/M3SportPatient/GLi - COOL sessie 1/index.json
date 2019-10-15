@@ -24,7 +24,7 @@
 		"examinationFormName": "GLi - COOL sessie 1",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	},
 	{
@@ -32,8 +32,8 @@
 		"jsonVersion": 1,
 		"examinationFormName": "GLi - COOL sessie 1",
 		"examinationFormVersion": 1,
-		"selectable": true,
-		"selected": false,
+		"selectable": false,
+		"selected": true,
 		"isGroup": false
 	}
 ]

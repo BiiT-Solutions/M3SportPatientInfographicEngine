@@ -11,7 +11,7 @@
 	{
 		"jsonFile": "MET",
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": true
 	},	
 	{

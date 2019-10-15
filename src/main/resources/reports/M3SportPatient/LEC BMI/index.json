@@ -26,7 +26,7 @@
 	{
 		"jsonFile": "BMI",
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": true
 	},
 	{

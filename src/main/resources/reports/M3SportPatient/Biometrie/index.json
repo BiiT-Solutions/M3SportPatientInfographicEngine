@@ -17,13 +17,13 @@
 	{
 		"jsonFile": "BMI",
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": true
 	},
 	{
 		"jsonFile": "Blood Pressure",
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": true
 	},
 	{

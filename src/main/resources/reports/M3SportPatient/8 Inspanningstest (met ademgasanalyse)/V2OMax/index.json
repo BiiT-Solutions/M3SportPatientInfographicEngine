@@ -14,7 +14,7 @@
 		"examinationFormName": "8 Inspanningstest (met ademgasanalyse)",
 		"examinationFormVersion": 5,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	}
 ]

@@ -23,7 +23,7 @@
 		"examinationFormName": "1 Antropometrie",
 		"examinationFormVersion": 4,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	},
 	{
@@ -32,7 +32,7 @@
 		"examinationFormName": "1 Antropometrie",
 		"examinationFormVersion": 4,
 		"selectable": true,
-		"selected": false,
+		"selected": true,
 		"isGroup": false
 	}
 ]
