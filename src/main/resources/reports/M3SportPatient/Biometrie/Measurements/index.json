@@ -13,7 +13,7 @@
 	"examinationFormName":"Biometrie",
 	"examinationFormVersion":5,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	},{
 	"jsonFile":"4 Folds",
@@ -21,7 +21,7 @@
 	"examinationFormName":"Biometrie",
 	"examinationFormVersion":5,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	},{
 	"jsonFile":"Waist",
@@ -29,7 +29,7 @@
 	"examinationFormName":"Biometrie",
 	"examinationFormVersion":5,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	},
 	{
@@ -38,7 +38,7 @@
 	"examinationFormName":"Biometrie",
 	"examinationFormVersion":5,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	},{
 	"jsonFile":"Blood Pressure",
@@ -46,7 +46,7 @@
 	"examinationFormName":"Biometrie",
 	"examinationFormVersion":5,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	}
 	]

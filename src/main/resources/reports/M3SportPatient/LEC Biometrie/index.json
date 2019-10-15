@@ -5,14 +5,14 @@
 	"jsonVersion":1,
 	"examinationFormName":"LEC Biometrie",
 	"examinationFormVersion":1,
-	"selectable":true,
-	"selected":false,
+	"selectable":false,
+	"selected":true,
 	"isGroup":false
 	},{
 	"jsonFile":"Risk",
 	"jsonVersion":1,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":true
 	},{
 	"jsonFile":"Conclusion",
@@ -20,7 +20,7 @@
 	"examinationFormName":"LEC Biometrie",
 	"examinationFormVersion":1,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	}
 ]

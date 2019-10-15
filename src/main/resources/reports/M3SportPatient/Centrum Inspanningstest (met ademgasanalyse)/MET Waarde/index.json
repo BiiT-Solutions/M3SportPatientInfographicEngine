@@ -6,7 +6,7 @@
 	"examinationFormName":"Centrum Inspanningstest (met ademgasanalyse)",
 	"examinationFormVersion":5,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	},
 	{
@@ -15,7 +15,7 @@
 	"examinationFormName":"Centrum Inspanningstest (met ademgasanalyse)",
 	"examinationFormVersion":5,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	},
 	{	
@@ -24,7 +24,7 @@
 	"examinationFormName":"Centrum Inspanningstest (met ademgasanalyse)",
 	"examinationFormVersion":5,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	}
 ]

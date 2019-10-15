@@ -13,7 +13,7 @@
 	"examinationFormName":"EnergyBalance",
 	"examinationFormVersion":2,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	},{
 	"jsonFile":"Mind Goal",
@@ -21,7 +21,7 @@
 	"examinationFormName":"EnergyBalance",
 	"examinationFormVersion":2,
 	"selectable":true,
-	"selected":false,
+	"selected":true,
 	"isGroup":false
 	}
 	]
