@@ -11,7 +11,7 @@
 	{
 		"jsonFile": "VO2MAX",
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},	
 	{

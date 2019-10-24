@@ -5,8 +5,8 @@
 		"jsonVersion": 1,
 		"examinationFormName": "LEC Longfunctie",
 		"examinationFormVersion": 1,
-		"selectable": true,
-		"selected": false,
+		"selectable": false,
+		"selected": true,
 		"isGroup": false
 	},
 	{
@@ -42,7 +42,7 @@
 		"examinationFormName": "LEC Longfunctie",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -57,8 +57,8 @@
 		"jsonVersion": 1,
 		"examinationFormName": "LEC Longfunctie",
 		"examinationFormVersion": 1,
-		"selectable": true,
-		"selected": false,
+		"selectable": false,
+		"selected": true,
 		"isGroup": false
 	}
 ]

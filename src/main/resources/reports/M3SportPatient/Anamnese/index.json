@@ -15,7 +15,7 @@
 		"examinationFormName": "Anamnese",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{

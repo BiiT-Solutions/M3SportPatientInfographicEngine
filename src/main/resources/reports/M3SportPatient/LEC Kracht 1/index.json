@@ -15,19 +15,19 @@
 		"examinationFormName": "LEC Kracht 1",
 		"examinationFormVersion": 2,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
 		"jsonFile": "Kracht",
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{
 		"jsonFile": "1RM",
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{

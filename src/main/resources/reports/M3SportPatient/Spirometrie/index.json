@@ -5,8 +5,8 @@
 	"jsonVersion":1,
 	"examinationFormName":"Spirometrie",
 	"examinationFormVersion":1,
-	"selectable":true,
-	"selected":false,
+	"selectable":false,
+	"selected":true,
 	"isGroup":false
 	},{
 	"jsonFile":"FEV1 Score",
