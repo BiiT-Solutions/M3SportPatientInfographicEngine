@@ -11,7 +11,7 @@
 	{
 		"jsonFile": "BMR",
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{

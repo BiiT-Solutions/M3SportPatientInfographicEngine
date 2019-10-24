@@ -14,7 +14,7 @@
 		"examinationFormName": "LEC Bewegen",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -23,7 +23,7 @@
 		"examinationFormName": "LEC Bewegen",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	}
 ]

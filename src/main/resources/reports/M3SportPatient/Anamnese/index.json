@@ -23,7 +23,7 @@
 		"jsonVersion": 1,
 		"examinationFormName": "Anamnese",
 		"examinationFormVersion": 1,
-		"selectable": false,
+		"selectable": true,
 		"selected": true,
 		"isGroup": false
 	}

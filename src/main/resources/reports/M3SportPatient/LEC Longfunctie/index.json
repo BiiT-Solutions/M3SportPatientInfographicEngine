@@ -6,7 +6,7 @@
 		"examinationFormName": "LEC Longfunctie",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -15,7 +15,7 @@
 		"examinationFormName": "LEC Longfunctie",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -24,7 +24,7 @@
 		"examinationFormName": "LEC Longfunctie",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -33,7 +33,7 @@
 		"examinationFormName": "LEC Longfunctie",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -49,7 +49,7 @@
 		"jsonFile": "LungsRisk",
 		"jsonVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{
@@ -58,7 +58,7 @@
 		"examinationFormName": "LEC Longfunctie",
 		"examinationFormVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	}
 ]
