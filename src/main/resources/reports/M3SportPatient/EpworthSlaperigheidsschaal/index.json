@@ -11,7 +11,7 @@
 	},{
 	"jsonFile":"ESS",
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":true
 	},{
 	"jsonFile":"Conclusion",

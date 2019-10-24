@@ -6,13 +6,13 @@
 	"examinationFormName":"LEC Voeding",
 	"examinationFormVersion":2,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	},{
 	"jsonFile":"Risk op heart - en vaatxikien op basis van bmi en middelometrek",
 	"jsonVersion":1,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":true
 	},{
 	"jsonFile":"Conclusion",
@@ -20,7 +20,7 @@
 	"examinationFormName":"LEC Voeding",
 	"examinationFormVersion":2,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	}
 ]
