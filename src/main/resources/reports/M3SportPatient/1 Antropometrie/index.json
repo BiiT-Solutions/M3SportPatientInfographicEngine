@@ -17,19 +17,19 @@
 	{
 		"jsonFile": "BMI",
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{
 		"jsonFile": "FatPercentage",
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{
 		"jsonFile": "Blood Pressure",
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{

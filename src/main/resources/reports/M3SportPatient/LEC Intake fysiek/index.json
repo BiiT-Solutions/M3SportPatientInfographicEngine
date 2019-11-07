@@ -14,7 +14,7 @@
 	"examinationFormName":"LEC Intake fysiek",
 	"examinationFormVersion":2,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	},{
 	"jsonFile":"Conclusion",

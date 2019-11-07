@@ -4,7 +4,7 @@
 	"jsonVersion":1,
 	"examinationFormName":"LEC BRAVOS",
 	"examinationFormVersion":2,
-	"selectable":true,
+	"selectable":false,
 	"selected":true,
 	"isGroup":false
 	},

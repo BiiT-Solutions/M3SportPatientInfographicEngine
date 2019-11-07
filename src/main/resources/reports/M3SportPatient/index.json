@@ -11,7 +11,7 @@
 		"jsonVersion": 1,
 		"examinationFormName": "100 FMS Scoring Form",
 		"examinationFormVersion": 1,
-		"selectable": false,
+		"selectable": true,
 		"selected": false,
 		"isGroup": false
 	},

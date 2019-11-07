@@ -4,14 +4,14 @@
 		"jsonVersion": 1,
 		"examinationFormName": "LEC MET waarde",
 		"examinationFormVersion": 1,
-		"selectable": false,
-		"selected": true,
+		"selectable": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
 		"jsonFile": "Scores",
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	}
 ]	

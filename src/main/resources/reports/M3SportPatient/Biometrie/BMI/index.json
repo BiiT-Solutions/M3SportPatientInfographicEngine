@@ -13,7 +13,7 @@
 	"examinationFormName":"Biometrie",
 	"examinationFormVersion":5,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	},{
 	"jsonFile":"Goal",
@@ -21,7 +21,7 @@
 	"examinationFormName":"Biometrie",
 	"examinationFormVersion":5,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	}
 	]

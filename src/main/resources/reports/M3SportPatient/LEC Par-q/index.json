@@ -14,8 +14,8 @@
 		"jsonVersion": 1,
 		"examinationFormName": "LEC Par-q",
 		"examinationFormVersion": 3,
-		"selectable": false,
-		"selected": true,
+		"selectable": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -24,7 +24,7 @@
 		"examinationFormName": "LEC Par-q",
 		"examinationFormVersion": 3,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{

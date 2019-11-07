@@ -6,7 +6,7 @@
 	"examinationFormName":"LEC Centrum Inspanningstest (met ademgasanalyse)",
 	"examinationFormVersion":5,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	},
 	{
@@ -15,7 +15,7 @@
 	"examinationFormName":"LEC Centrum Inspanningstest (met ademgasanalyse)",
 	"examinationFormVersion":5,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	},
 	{	
@@ -24,7 +24,7 @@
 	"examinationFormName":"LEC Centrum Inspanningstest (met ademgasanalyse)",
 	"examinationFormVersion":5,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	}
 ]

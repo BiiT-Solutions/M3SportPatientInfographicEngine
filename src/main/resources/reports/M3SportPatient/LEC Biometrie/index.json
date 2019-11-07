@@ -12,15 +12,20 @@
 	"jsonFile":"Risk",
 	"jsonVersion":1,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":true
 	},{
 	"jsonFile":"Conclusion",
 	"jsonVersion":1,
 	"examinationFormName":"LEC Biometrie",
 	"examinationFormVersion":1,
+<<<<<<< HEAD
 	"selectable":false,
 	"selected":true,
+=======
+	"selectable":true,
+	"selected":false,
+>>>>>>> branch 'master' of git.biit-solutions.com:M3SportPatientInfographicEngine.git
 	"isGroup":false
 	}
 ]

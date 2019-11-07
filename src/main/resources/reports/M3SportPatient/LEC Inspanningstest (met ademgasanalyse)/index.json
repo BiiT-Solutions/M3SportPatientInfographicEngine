@@ -11,13 +11,13 @@
 	{
 		"jsonFile": "MET Waarde",
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},		
 	{
 		"jsonFile": "V2OMax",
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{

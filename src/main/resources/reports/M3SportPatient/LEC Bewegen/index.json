@@ -11,7 +11,7 @@
 	{
 		"jsonFile": "Bewegen",
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{

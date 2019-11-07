@@ -14,7 +14,7 @@
 	"examinationFormName":"FMS Scoring Form",
 	"examinationFormVersion":1,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	},{
 	"jsonFile":"FMS Score",
@@ -22,7 +22,7 @@
 	"examinationFormName":"FMS Scoring Form",
 	"examinationFormVersion":1,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	},{
 	"jsonFile":"FMS Goal",
@@ -30,7 +30,7 @@
 	"examinationFormName":"FMS Scoring Form",
 	"examinationFormVersion":1,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	},{
 	"jsonFile":"Conclusion",

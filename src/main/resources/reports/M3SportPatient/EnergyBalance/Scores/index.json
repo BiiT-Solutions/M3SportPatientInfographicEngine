@@ -5,7 +5,7 @@
 		"examinationFormName": "EnergyBalance",
 		"examinationFormVersion": 2,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},{
 		"jsonFile": "Energy Balance Goal",
@@ -13,7 +13,7 @@
 		"examinationFormName": "EnergyBalance",
 		"examinationFormVersion": 2,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -22,7 +22,7 @@
 		"examinationFormName": "EnergyBalance",
 		"examinationFormVersion": 2,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -31,7 +31,7 @@
 		"examinationFormName": "EnergyBalance",
 		"examinationFormVersion": 2,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -40,7 +40,7 @@
 		"examinationFormName": "EnergyBalance",
 		"examinationFormVersion": 2,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -49,7 +49,7 @@
 		"examinationFormName": "EnergyBalance",
 		"examinationFormVersion": 2,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -58,7 +58,7 @@
 		"examinationFormName": "EnergyBalance",
 		"examinationFormVersion": 2,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -67,7 +67,7 @@
 		"examinationFormName": "EnergyBalance",
 		"examinationFormVersion": 2,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -76,7 +76,7 @@
 		"examinationFormName": "EnergyBalance",
 		"examinationFormVersion": 2,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	},
 	{
@@ -85,7 +85,7 @@
 		"examinationFormName": "EnergyBalance",
 		"examinationFormVersion": 2,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": false
 	}
 ]

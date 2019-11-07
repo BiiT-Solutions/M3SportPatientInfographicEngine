@@ -13,7 +13,7 @@
 	"examinationFormName":"LEC BMI",
 	"examinationFormVersion":1,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	},{
 	"jsonFile":"Goal",
@@ -21,7 +21,7 @@
 	"examinationFormName":"LEC BMI",
 	"examinationFormVersion":1,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	}
 	]

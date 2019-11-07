@@ -13,42 +13,42 @@
 		"jsonFile": "Bewegen",
 		"jsonVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{
 		"jsonFile": "Roken",
 		"jsonVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{
 		"jsonFile": "Alcohol",
 		"jsonVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{
 		"jsonFile": "Voeding",
 		"jsonVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{
 		"jsonFile": "Ontspanning",
 		"jsonVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{
 		"jsonFile": "Slaap",
 		"jsonVersion": 1,
 		"selectable": true,
-		"selected": true,
+		"selected": false,
 		"isGroup": true
 	},
 	{

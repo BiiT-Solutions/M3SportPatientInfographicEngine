@@ -5,7 +5,7 @@
 	"jsonVersion":1,
 	"examinationFormName":"Spirometrie",
 	"examinationFormVersion":1,
-	"selectable":true,
+	"selectable":false,
 	"selected":true,
 	"isGroup":false
 	},{
@@ -14,7 +14,7 @@
 	"examinationFormName":"Spirometrie",
 	"examinationFormVersion":1,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	},{
 	"jsonFile":"FVC Score",
@@ -22,21 +22,21 @@
 	"examinationFormName":"Spirometrie",
 	"examinationFormVersion":1,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":false
 	},{
 	"jsonFile":"LungsRisk",
 	"jsonVersion":1,
 	"selectable":true,
-	"selected":true,
+	"selected":false,
 	"isGroup":true
 	},{
 	"jsonFile":"Conclusion",
 	"jsonVersion":1,
 	"examinationFormName":"Spirometrie",
 	"examinationFormVersion":1,
-	"selectable":false,
-	"selected":true,
+	"selectable":true,
+	"selected":false,
 	"isGroup":false
 	}
 ]
