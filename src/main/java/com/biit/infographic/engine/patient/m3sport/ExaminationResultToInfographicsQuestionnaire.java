@@ -1,10 +1,14 @@
 package com.biit.infographic.engine.patient.m3sport;
 
 import java.io.FileNotFoundException;
+import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 import java.util.stream.Collectors;
 
 import com.biit.form.entity.IQuestionWithAnswers;
+import com.biit.form.entity.TreeObject;
 import com.biit.infographic.engine.logger.InfographicEngineLogger;
 import com.biit.usermanager.entity.IGroup;
 import com.biit.usmo.core.examinations.ExaminationFolderManager;
@@ -30,7 +34,9 @@ public class ExaminationResultToInfographicsQuestionnaire {
 				if (formWithQuestionLabels.getChild(question.getPathName()) != null) {
 					json.addProperty("question", formWithQuestionLabels.getChild(question.getPathName()).getLabel());
 					examinationResult.getFormResult().getChild(question.getPathName()).getLabel();
-					json.addProperty("answer", question.getAnswers().stream().collect(Collectors.joining(" | ")));
+					Set<String> translatedAnswers = getAnswersTranslations(question.getAnswers(), question.getPath(),
+							formWithQuestionLabels);
+					json.addProperty("answer", translatedAnswers.stream().collect(Collectors.joining(" | ")));
 					jsonArray.add(json);
 				} else {
 					InfographicEngineLogger.warning(ExaminationResultToInfographicsQuestionnaire.class.getName(),
@@ -39,6 +45,28 @@ public class ExaminationResultToInfographicsQuestionnaire {
 			}
 		}
 		return gson.toJson(jsonArray);
+	}
+
+	private static Set<String> getAnswersTranslations(Set<String> answers, List<String> questionDestinationPath,
+			Form destinationForm) {
+		// Search real answer if exists ignoring case:
+		Set<String> convertedAnswers = new HashSet<>();
+		for (String answer : answers) {
+			List<String> answerPath = new ArrayList<>(questionDestinationPath);
+			answerPath.add(answer);
+			TreeObject realAnswer = destinationForm.getChild(answerPath, true);
+			if (realAnswer != null) {
+				convertedAnswers.add(realAnswer.getLabel());
+				InfographicEngineLogger.warning(ExaminationResultToInfographicsQuestionnaire.class.getName(),
+						"Answer '" + answer + "' converted to '" + realAnswer.getName() + "'.");
+			} else {
+				convertedAnswers.add(answer);
+				InfographicEngineLogger.warning(ExaminationResultToInfographicsQuestionnaire.class.getName(),
+						"Answer '" + answer + "' from Question '" + questionDestinationPath
+								+ "' label not found in '" + destinationForm + "'.");
+			}
+		}
+		return convertedAnswers;
 	}
 
 	public static Form loadForm(ExaminationForm examinationForm, IGroup<Long> organization) {
