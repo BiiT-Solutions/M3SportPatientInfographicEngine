@@ -3,7 +3,7 @@
       "jsonFile":"Title",
       "jsonVersion":1,
       "examinationFormName":"LEC PSK",
-      "examinationFormVersion":1,
+      "examinationFormVersion":3,
       "selectable":false,
       "selected":true,
       "isGroup":false
@@ -12,7 +12,7 @@
       "jsonFile":"GeneralText",
       "jsonVersion":1,
       "examinationFormName":"LEC PSK",
-      "examinationFormVersion":1,
+      "examinationFormVersion":3,
       "selectable":true,
       "selected":false,
       "isGroup":false
@@ -21,7 +21,7 @@
       "jsonFile":"FormResult_1Page",
       "jsonVersion":1,
       "examinationFormName":"LEC PSK",
-      "examinationFormVersion":1,
+      "examinationFormVersion":3,
       "selectable":true,
       "selected":false,
       "isGroup":false
@@ -30,7 +30,7 @@
       "jsonFile":"Conclusion",
       "jsonVersion":1,
       "examinationFormName":"LEC PSK",
-      "examinationFormVersion":1,
+      "examinationFormVersion":3,
       "selectable":false,
       "selected":true,
       "isGroup":false
