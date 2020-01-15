@@ -140,7 +140,7 @@ public class ReportEngineTest {
 
 		Assert.assertTrue(values.size() == 1);
 		Assert.assertEquals(values.keySet().iterator().next(), infographicDefinition);
-		//For localre reasons, replace all decimal separators ',' by '.'
+		//For locale reasons, replace all decimal separators ',' by '.'
 		Assert.assertEquals(getParameter(ParameterName.FMS, values.get(infographicDefinition)).getAttributes().get("Value"), new GsonBuilder().create().toJson("15"));
 		Assert.assertEquals(getParameter(ParameterName.FMS, values.get(infographicDefinition)).getAttributes().get("Image"), new GsonBuilder().create().toJson("gauge.svg"));
 	}

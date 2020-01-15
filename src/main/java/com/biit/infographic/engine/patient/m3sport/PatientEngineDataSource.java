@@ -42,6 +42,7 @@ import com.biit.infographic.engine.types.IInfographicEngineContext;
 import com.biit.infographic.engine.types.IParameter;
 import com.biit.infographic.engine.types.InfographicDefinition;
 import com.biit.liferay.access.ArticleService;
+import com.biit.liferay.access.exceptions.ArticleNotFoundException;
 import com.biit.liferay.access.exceptions.NotConnectedToWebServiceException;
 import com.biit.liferay.access.exceptions.WebServiceAccessError;
 import com.biit.liferay.model.IArticle;
@@ -142,7 +143,6 @@ public class PatientEngineDataSource implements IEngineDataSource {
 						setUsmoCustomTextsVariablesValues(examinationResult, appointment,
 								parametersByType.get(ParameterType.CUSTOM_TEXT),
 								infographicDefinition.getExaminationFormName());
-
 					} else {
 						InfographicEngineLogger.warning(getClass().toString(),
 								String.format("Examination result '%s' not found for '%s' ",
@@ -152,7 +152,6 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					InfographicEngineLogger.warning(getClass().toString(),
 							"ExaminationForm '" + infographicDefinition.getExaminationFormName() + "' with version '"
 									+ infographicDefinition.getExaminationFormVersion() + "' does not exists.");
-
 				}
 			} else {
 				filledParams.put(infographicDefinition, parameters.get(infographicDefinition));
@@ -236,7 +235,6 @@ public class PatientEngineDataSource implements IEngineDataSource {
 			for (String attribute : parameter.getAttributes().keySet()) {
 				LiferayMessage liferayMessage = liferayMessageDao.getLiferayMessage(appointment.getOrganizationId(),
 						appointment.getExaminationType(), infographicName, parameter.getName(), attribute);
-				// String attributeLiferrayMessage liferayMessage.;
 				if (liferayMessage != null) {
 					try {
 						IArticle<Long> article = getKnoledgeBaseService()
@@ -245,12 +243,12 @@ public class PatientEngineDataSource implements IEngineDataSource {
 						if (attributeValue == null || attributeValue.equalsIgnoreCase("null")) {
 							parameter.getAttributes().put(attribute, "");
 						} else {
-							parameter.getAttributes().put(attribute, attributeValue);
+							parameter.getAttributes().put(attribute, replaceInvalidChars(attributeValue));
 						}
 						InfographicEngineLogger.debug(getClass().toString(),
-								"Custom text found for '" + parameter.getName() + "' is '" + attributeValue + "'.");
+								"Custom text found for '" + parameter.getName() + "' is '" + parameter.getAttributes().get(attribute) + "'.");
 					} catch (NotConnectedToWebServiceException | IOException | AuthenticationRequired
-							| WebServiceAccessError e) {
+							| WebServiceAccessError | ArticleNotFoundException e) {
 						UsmoLogger.errorMessage(this.getClass().getName(), e);
 					}
 				} else {
@@ -259,6 +257,13 @@ public class PatientEngineDataSource implements IEngineDataSource {
 				}
 			}
 		}
+	}
+	
+	private String replaceInvalidChars(String text) {
+		if (text == null) {
+			return "";
+		}
+		return text.replace("\n", "").replace("\r", "");
 	}
 
 	private void setUsmoGeneralInfoTextsVariablesValues(Appointment appointment, Set<IParameter> parameters) {
