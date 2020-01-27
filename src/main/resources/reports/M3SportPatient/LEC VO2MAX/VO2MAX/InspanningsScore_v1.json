@@ -131,11 +131,89 @@
 			},
 			"origin": {
 				"x": 0,
-				"y": 350
+				"y": 390
 			},
 			"size": {
 				"width": 960.0
 			}
-		}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Omslagpunt (AT):",
+				"text-anchor": "middle",
+				"maxLineSize": 70,
+				"style": "font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 180,
+				"y": 320
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "#DROOLS%MaximumVO2%HeartAtP#",
+				"text-anchor": "middle",
+				"maxLineSize": 70,
+				"style": "font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 266,
+				"y": 320
+			}
+			},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Omslagpunt (RCP):",
+				"text-anchor": "middle",
+				"maxLineSize": 70,
+				"style": "font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 175,
+				"y": 340
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "#DROOLS%MaximumVO2%HeartMax#",
+				"text-anchor": "middle",
+				"maxLineSize": 70,
+				"style": "font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 266,
+				"y": 340
+			}
+			},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Maximaal:",
+				"text-anchor": "middle",
+				"maxLineSize": 70,
+				"style": "font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 208,
+				"y": 360
+			}
+		},
+			{
+			"content": {
+				"type": "text",
+				"contentText": "#DROOLS%MaximumVO2%HeartRcp#",
+				"text-anchor": "middle",
+				"maxLineSize": 70,
+				"style": "font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 266,
+				"y": 360
+			}
+			}
 	]
 }
