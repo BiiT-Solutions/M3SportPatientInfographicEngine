@@ -13,6 +13,7 @@ import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
 
+import javax.inject.Inject;
 import javax.xml.parsers.DocumentBuilder;
 import javax.xml.parsers.DocumentBuilderFactory;
 import javax.xml.parsers.ParserConfigurationException;
@@ -23,7 +24,6 @@ import javax.xml.xpath.XPathExpressionException;
 import javax.xml.xpath.XPathFactory;
 
 import org.activiti.engine.impl.util.io.StringStreamSource;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
 import org.w3c.dom.Document;
@@ -49,6 +49,7 @@ import com.biit.liferay.model.IArticle;
 import com.biit.usermanager.security.exceptions.AuthenticationRequired;
 import com.biit.usermanager.security.exceptions.UserManagementException;
 import com.biit.usmo.core.drools.IDroolsReader;
+import com.biit.usmo.core.report.IAnamneseReport;
 import com.biit.usmo.core.security.ISecurityService;
 import com.biit.usmo.logger.UsmoLogger;
 import com.biit.usmo.persistence.dao.IExaminationFormDao;
@@ -72,20 +73,23 @@ public class PatientEngineDataSource implements IEngineDataSource {
 	private static final DecimalFormat DECIMAL_FORMAT_GOALS = new DecimalFormat("#.#",
 			new DecimalFormatSymbols(Locale.ENGLISH));
 
-	@Autowired
+	@Inject
 	private IDroolsReader droolsReader;
 
-	@Autowired
+	@Inject
 	private ISecurityService securityService;
 
-	@Autowired
+	@Inject
 	private IExaminationResultDao examinationResultDao;
 
-	@Autowired
+	@Inject
 	private IExaminationFormDao examinationFormDao;
 
-	@Autowired
+	@Inject
 	private ILiferayMessageDao liferayMessageDao;
+
+	@Inject
+	private IAnamneseReport anamneseReport;
 
 	private ArticleService knowledgeBaseService;
 
@@ -119,8 +123,16 @@ public class PatientEngineDataSource implements IEngineDataSource {
 				if (examinationForm != null) {
 					ExaminationResult examinationResult = examinationResultDao.getExaminationResult(appointment,
 							examinationForm);
+					if (examinationResult == null) {
+						// Anamnese report?
+						examinationResult = anamneseReport.getAnamneseAsExaminationResult(appointment);
+						if (examinationResult != null) {
+							InfographicEngineLogger.info(getClass().toString(),
+									String.format("Anamnese result '%s' found for '%s' ",
+											examinationForm.getDisplayName(), infographicDefinition.getJsonFile()));
+						}
+					}
 					if (examinationResult != null) {
-
 						filledParams.put(infographicDefinition, parameters.get(infographicDefinition));
 
 						// Group parameters by type.
@@ -147,6 +159,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 						InfographicEngineLogger.warning(getClass().toString(),
 								String.format("Examination result '%s' not found for '%s' ",
 										examinationForm.getDisplayName(), infographicDefinition.getJsonFile()));
+
 					}
 				} else {
 					InfographicEngineLogger.warning(getClass().toString(),
@@ -245,20 +258,20 @@ public class PatientEngineDataSource implements IEngineDataSource {
 						} else {
 							parameter.getAttributes().put(attribute, replaceInvalidChars(attributeValue));
 						}
-						InfographicEngineLogger.debug(getClass().toString(),
-								"Custom text found for '" + parameter.getName() + "' is '" + parameter.getAttributes().get(attribute) + "'.");
+						InfographicEngineLogger.debug(getClass().toString(), "Custom text found for '"
+								+ parameter.getName() + "' is '" + parameter.getAttributes().get(attribute) + "'.");
 					} catch (NotConnectedToWebServiceException | IOException | AuthenticationRequired
 							| WebServiceAccessError | ArticleNotFoundException e) {
 						UsmoLogger.errorMessage(this.getClass().getName(), e);
 					}
 				} else {
 					InfographicEngineLogger.warning(getClass().toString(), String
-							.format("No message found for '" + infographicName + "' atttribute '" + attribute + "'."));
+							.format("No message found for '" + infographicName + "' attribute '" + attribute + "'."));
 				}
 			}
 		}
 	}
-	
+
 	private String replaceInvalidChars(String text) {
 		if (text == null) {
 			return "";
