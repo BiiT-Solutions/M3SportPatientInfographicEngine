@@ -4,7 +4,7 @@
 	<groupId>com.biit</groupId>
 	<artifactId>m3sport-patient-infographic-engine</artifactId>
 	<packaging>jar</packaging>
-	<version>0.0.143-SNAPSHOT</version>
+	<version>0.0.145-SNAPSHOT</version>
 	<name>M3Sport implementation for the Report Generator</name>
 
 	<distributionManagement>
@@ -40,7 +40,7 @@
 		<maven-scm-provider-gitexe.version>1.9.2</maven-scm-provider-gitexe.version>
 		<!-- BiiT Dependencies -->
 		<infographic-engine.version>[0.0,0.1)</infographic-engine.version>
-		<usmo.version>[2.3, 2.4)</usmo.version>
+		<usmo.version>[2.4, 2.5)</usmo.version>
 		<bean-hot-deployer-annotations.version>[1.0,1.1)</bean-hot-deployer-annotations.version>
 	</properties>
 
@@ -81,6 +81,7 @@
 	</dependencies>
 
 	<build>
+		<finalName>${artifactId}</finalName>
 		<plugins>
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
