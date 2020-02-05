@@ -1,0 +1,26 @@
+[
+	{
+		"jsonFile": "Title",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC VO2MAX",
+		"examinationFormVersion": 8,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "VO2MAX",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "Conclusion",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC VO2MAX",
+		"examinationFormVersion": 8,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	}
+]

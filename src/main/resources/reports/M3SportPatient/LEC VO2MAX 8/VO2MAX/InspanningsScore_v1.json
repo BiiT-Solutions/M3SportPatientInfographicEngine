@@ -1,0 +1,219 @@
+{
+	"type": "freeLayout",
+	"width": 960,
+	"height": 660,
+	"background": {
+		
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "text",
+				"contentText": "VO2max",
+				"text-anchor": "start",
+				"maxLineSize": 20,
+				"style": "font-family:Helvetica;font-size:25px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 20,
+				"y": 50
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "#DROOLS%MaximumVO2%Value#",
+				"text-anchor": "end",
+				"maxLineSize": 20,
+				"style": "font-family:Helvetica;font-size:25px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#0000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 180,
+				"y": 50
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "ml zuurstof/minuut/kg",
+				"text-anchor": "start",
+				"maxLineSize": 30,
+				"style": "font-family:Helvetica;font-size:20px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 185,
+				"y": 50
+			}
+		},
+		{
+			"content": {
+				"type": "score-selector",
+				"id": "score-selector",
+				"value": [
+					{
+						"label": "V02",
+						"value": "#DROOLS%MaximumVO2%Value#"
+					}
+				],
+				"min": 23,
+				"max": 50,
+				"numericLabels": [],
+				"insideBarLabels": [
+					"28",
+					"31.7",
+					"34.5",
+					"39.0",
+					"44.7"
+				],
+				"bellowBarLabels": [
+					{
+						"number": "23",
+						"text": "#DROOLS%MaximumVO2%ScoreTerrible#"
+					},
+					{
+						"number": "28",
+						"text": "#DROOLS%MaximumVO2%ScoreBad#"
+					},
+					{
+						"number": "31.7",
+						"text": "#DROOLS%MaximumVO2%ScoreAverage#"
+					},
+					{
+						"number": "34.5",
+						"text": "#DROOLS%MaximumVO2%ScoreGood#"
+					},
+					{
+						"number": "39",
+						"text": "#DROOLS%MaximumVO2%ScoreExcellent#"
+					},
+					{
+						"number": "44.7",
+						"text": "#DROOLS%MaximumVO2%ScoreSuperior#"
+					},
+					{
+						"number": "50",
+						"text": "Superior"
+					}
+				],
+				"selectedRangeColor": "#000000",
+				"notSelectedRangeColor": "#808080",
+				"fontSizeBellow": 17
+			},
+			"origin": {
+				"x": 60,
+				"y": 140
+			},
+			"size": {
+				"width": 40.0,
+				"height": 30
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "#DROOLS%MetWaarde%ScoreText#",
+				"text-anchor": "middle",
+				"maxLineSize": 70,
+				"style": "font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 380,
+				"y": 280
+			}
+		},
+		{
+			"content": {
+				"type": "text-field",
+				"text": "#CUSTOM_TEXT%MaximumVO2%ScoreText#",
+				"maxLineSize": 90,
+				"backgroundColor": "#008080",
+				"textColor": "#ffffff"
+			},
+			"origin": {
+				"x": 0,
+				"y": 390
+			},
+			"size": {
+				"width": 960.0
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Omslagpunt (AT):",
+				"text-anchor": "middle",
+				"maxLineSize": 70,
+				"style": "font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 180,
+				"y": 320
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "#DROOLS%MaximumVO2%HeartAtP#",
+				"text-anchor": "middle",
+				"maxLineSize": 70,
+				"style": "font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 266,
+				"y": 320
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Omslagpunt (RCP):",
+				"text-anchor": "middle",
+				"maxLineSize": 70,
+				"style": "font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 175,
+				"y": 340
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "#DROOLS%MaximumVO2%HeartRcp#",
+				"text-anchor": "middle",
+				"maxLineSize": 70,
+				"style": "font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 266,
+				"y": 340
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "Maximaal:",
+				"text-anchor": "middle",
+				"maxLineSize": 70,
+				"style": "font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 208,
+				"y": 360
+			}
+		},
+		{
+			"content": {
+				"type": "text",
+				"contentText": "#DROOLS%MaximumVO2%HeartRcpHeartMax#",
+				"text-anchor": "middle",
+				"maxLineSize": 70,
+				"style": "font-family:Helvetica;font-size:18px;font-style:normal;font-variant:normal;font-stretch:normal;letter-spacing:0px;word-spacing:0px;line-height:125%;writing-mode:lr-tb;fill:#000000;fill-opacity:1.0;stroke:none"
+			},
+			"origin": {
+				"x": 266,
+				"y": 360
+			}
+		}
+	]
+}
