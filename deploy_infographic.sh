@@ -14,7 +14,7 @@ mvn clean install
 set -- target/${targetName}-*
 engineName=$(basename `echo "$1"`)
 echo "found ${engineName}"
-
+engineName=m3sport-patient-infographic-engine.jar
 echo "Delete any previous copy in $serverDomain:/tmp"
 ssh $serverDomain rm -rf /tmp/${targetName}*
 echo "Copy $engineName to $serverDomain:/tmp"
