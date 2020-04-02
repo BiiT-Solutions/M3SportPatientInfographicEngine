@@ -40,7 +40,7 @@
 		<maven-scm-provider-gitexe.version>1.9.2</maven-scm-provider-gitexe.version>
 		<!-- BiiT Dependencies -->
 		<infographic-engine.version>[0.0,0.1)</infographic-engine.version>
-		<usmo.version>[2.4, 2.5)</usmo.version>
+		<usmo.version>[2, 3)</usmo.version>
 		<bean-hot-deployer-annotations.version>[1.0,1.1)</bean-hot-deployer-annotations.version>
 	</properties>
 

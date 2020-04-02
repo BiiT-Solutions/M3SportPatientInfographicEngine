@@ -22,4 +22,10 @@ public class DroolsReader implements com.biit.usmo.core.drools.IDroolsReader {
 		return null;
 	}
 
+	@Override
+	public void evictAllCache() {
+		// TODO Auto-generated method stub
+
+	}
+
 }
