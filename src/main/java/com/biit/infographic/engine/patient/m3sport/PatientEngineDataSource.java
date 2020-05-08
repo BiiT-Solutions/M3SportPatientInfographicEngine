@@ -411,8 +411,8 @@ public class PatientEngineDataSource implements IEngineDataSource {
 		InfographicEngineLogger.debug(getClass().getName(), "Setting drools variables for examination '"
 				+ examinationResult.getFormResult().getLabel() + "'. Response from drools:\n " + droolsAnswer);
 		if (droolsAnswer == null || droolsAnswer.length() == 0) {
-			InfographicEngineLogger.warning(getClass().getName(),
-					"No response for: " + examinationResult.getFormResult().toJson());
+			InfographicEngineLogger.errorMessage(getClass().getName(),
+					"No response for:\n" + examinationResult.getFormResult().toJson());
 		} else {
 			try {
 				DocumentBuilderFactory domFactory = DocumentBuilderFactory.newInstance();
