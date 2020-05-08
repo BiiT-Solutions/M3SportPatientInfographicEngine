@@ -11,7 +11,8 @@ echo ""
 echo "########--M3SportPatientInfographicEngine--########"
 mvn clean install
 
-set -- target/${targetName}-*
+#It had a '-' in the end (target/${targetName}-*) but removed since the version is not added when the jar is created
+set -- target/${targetName}*
 engineName=$(basename `echo "$1"`)
 echo "found ${engineName}"
 

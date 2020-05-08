@@ -317,17 +317,19 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					}
 				} else if (attribute.equalsIgnoreCase(AttributeType.APPOINTMENT_CONCLUSION.name())) {
 					attributeValue = appointment.getConclusion();
-					InfographicEngineLogger.debug(getClass().toString(),
-							String.format("Conclusion for appointment found for '" + parameter.getName() + "' is '"
-									+ appointment.getConclusion() + "'."));
+					// InfographicEngineLogger.debug(getClass().toString(),
+						//	String.format("Conclusion for appointment found for '" + parameter.getName() + "' is '"
+							//		+ appointment.getConclusion() + "'."));
 				} else {
 					InfographicEngineLogger.warning(getClass().getName(),
 							"Attribute '" + attribute + "' doesn't match any of the defined attributes.");
 					return;
 				}
 				// Json values with spaces must be between colons.
-				if (attributeValue.contains(" ")) {
+				if (attributeValue != null && attributeValue.contains(" ")) {
 					attributeValue = "\"" + attributeValue + "\"";
+				} else if (attributeValue == null) {
+					attributeValue = "\"" + "" + "\"";
 				}
 				parameter.getAttributes().put(attribute, attributeValue);
 			}
