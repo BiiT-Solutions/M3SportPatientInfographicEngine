@@ -29,9 +29,14 @@ public class ExaminationResultToInfographicsQuestionnaire {
 		JsonArray jsonArray = new JsonArray();
 		Form formWithQuestionLabels = loadForm(examinationResult.getExaminationForm(), organization);
 		if (formWithQuestionLabels != null) {
+			InfographicEngineLogger.debug(ExaminationResultToInfographicsQuestionnaire.class.getName(), "FormResult '"
+					+ examinationResult.getExaminationForm() + "' from organization '" + organization + "' found!.");
 			for (IQuestionWithAnswers question : questionsAnswers) {
 				JsonObject json = new JsonObject();
 				if (formWithQuestionLabels.getChild(question.getPathName()) != null) {
+					InfographicEngineLogger.severe(ExaminationResultToInfographicsQuestionnaire.class.getName(),
+							"Adding question '" + formWithQuestionLabels.getChild(question.getPathName()).getLabel()
+									+ "' with answer '" + question.getAnswers() + "'");
 					json.addProperty("question", formWithQuestionLabels.getChild(question.getPathName()).getLabel());
 					examinationResult.getFormResult().getChild(question.getPathName()).getLabel();
 					Set<String> translatedAnswers = getAnswersTranslations(question.getAnswers(), question.getPath(),
@@ -43,6 +48,10 @@ public class ExaminationResultToInfographicsQuestionnaire {
 							"Question '" + question.getPathName() + "' not found in '" + formWithQuestionLabels + "'.");
 				}
 			}
+		} else {
+			InfographicEngineLogger.severe(ExaminationResultToInfographicsQuestionnaire.class.getName(),
+					"FormResult '" + examinationResult.getExaminationForm() + "' from organization '" + organization
+							+ "' not found!.");
 		}
 		return gson.toJson(jsonArray);
 	}
@@ -62,8 +71,8 @@ public class ExaminationResultToInfographicsQuestionnaire {
 			} else {
 				convertedAnswers.add(answer);
 				InfographicEngineLogger.warning(ExaminationResultToInfographicsQuestionnaire.class.getName(),
-						"Answer '" + answer + "' from Question '" + questionDestinationPath
-								+ "' label not found in '" + destinationForm + "'.");
+						"Answer '" + answer + "' from Question '" + questionDestinationPath + "' label not found in '"
+								+ destinationForm + "'.");
 			}
 		}
 		return convertedAnswers;
