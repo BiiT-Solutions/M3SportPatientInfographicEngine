@@ -68,10 +68,8 @@ import com.google.gson.GsonBuilder;
 @Qualifier("m3sport")
 public class PatientEngineDataSource implements IEngineDataSource {
 	private static final String DATE_FORMAT = "dd-MM-yyyy";
-	private static final DecimalFormat DECIMAL_FORMAT_VALUES = new DecimalFormat("#.##",
-			new DecimalFormatSymbols(Locale.ENGLISH));
-	private static final DecimalFormat DECIMAL_FORMAT_GOALS = new DecimalFormat("#.#",
-			new DecimalFormatSymbols(Locale.ENGLISH));
+	private static final DecimalFormat DECIMAL_FORMAT_VALUES = new DecimalFormat("#.##", new DecimalFormatSymbols(Locale.ENGLISH));
+	private static final DecimalFormat DECIMAL_FORMAT_GOALS = new DecimalFormat("#.#", new DecimalFormatSymbols(Locale.ENGLISH));
 
 	@Inject
 	private IDroolsReader droolsReader;
@@ -102,74 +100,62 @@ public class PatientEngineDataSource implements IEngineDataSource {
 	}
 
 	@Override
-	public Map<InfographicDefinition, Set<IParameter>> getValues(Map<InfographicDefinition, Set<IParameter>> parameters,
-			IInfographicEngineContext context) throws InvalidParameterException, ElementDoesNotExistsException {
+	public Map<InfographicDefinition, Set<IParameter>> getValues(Map<InfographicDefinition, Set<IParameter>> parameters, IInfographicEngineContext context)
+			throws InvalidParameterException, ElementDoesNotExistsException {
 		if (!(context instanceof Appointment) || context == null) {
 			throw new InvalidParameterException("Parameter '" + context + "' must be an USMO appointment.");
 		}
 
 		Appointment appointment = (Appointment) context;
 		if (!appointment.getStatus().isStatusPassed(AppointmentStatus.STARTED)) {
-			throw new InvalidAppointmentException(
-					"Appointment '" + appointment + "' has not started or it is cancelled.");
+			throw new InvalidAppointmentException("Appointment '" + appointment + "' has not started or it is cancelled.");
 		}
 
 		Map<InfographicDefinition, Set<IParameter>> filledParams = new HashMap<InfographicDefinition, Set<IParameter>>();
 		for (InfographicDefinition infographicDefinition : parameters.keySet()) {
 			if (infographicDefinition.getExaminationFormName() != null) {
-				ExaminationForm examinationForm = examinationFormDao.get(appointment.getOrganizationId(),
-						infographicDefinition.getExaminationFormName(),
+				ExaminationForm examinationForm = examinationFormDao.get(appointment.getOrganizationId(), infographicDefinition.getExaminationFormName(),
 						infographicDefinition.getExaminationFormVersion());
 				if (examinationForm != null) {
-					ExaminationResult examinationResult = examinationResultDao.getExaminationResult(appointment,
-							examinationForm);
+					ExaminationResult examinationResult = examinationResultDao.getExaminationResult(appointment, examinationForm);
 					if (examinationResult == null) {
 						// Anamnese report?
 						examinationResult = anamneseReport.getAnamneseAsExaminationResult(appointment);
 						if (examinationResult != null) {
-							InfographicEngineLogger.info(getClass().toString(),
-									String.format("Anamnese result '%s' found for '%s' ",
-											examinationForm.getDisplayName(), infographicDefinition.getJsonFile()));
+							InfographicEngineLogger.info(getClass().toString(), String.format("Anamnese result '%s' found for '%s' ",
+									examinationForm.getDisplayName(), infographicDefinition.getJsonFile()));
 						}
 					}
 					if (examinationResult != null) {
 						filledParams.put(infographicDefinition, parameters.get(infographicDefinition));
 
 						// Group parameters by type.
-						Map<ParameterType, Set<IParameter>> parametersByType = groupParametersByType(
-								filledParams.get(infographicDefinition));
+						Map<ParameterType, Set<IParameter>> parametersByType = groupParametersByType(filledParams.get(infographicDefinition));
 
 						// Obtain parameters values.
-						setDroolsVariablesValues(examinationResult, appointment,
-								parametersByType.get(ParameterType.DROOLS));
+						setDroolsVariablesValues(examinationResult, appointment, parametersByType.get(ParameterType.DROOLS));
 
 						// Obtain goals.
-						setGoalsVariablesValues(examinationResult, appointment, infographicDefinition,
-								parametersByType.get(ParameterType.GOAL));
+						setGoalsVariablesValues(examinationResult, appointment, infographicDefinition, parametersByType.get(ParameterType.GOAL));
 
 						// Obtain defined variables.
-						setUsmoTextsVariablesValues(examinationResult, appointment,
-								parametersByType.get(ParameterType.TEXT));
+						setUsmoTextsVariablesValues(examinationResult, appointment, parametersByType.get(ParameterType.TEXT));
 
 						// Obtain custom defined variables.
-						setUsmoCustomTextsVariablesValues(examinationResult, appointment,
-								parametersByType.get(ParameterType.CUSTOM_TEXT),
+						setUsmoCustomTextsVariablesValues(examinationResult, appointment, parametersByType.get(ParameterType.CUSTOM_TEXT),
 								infographicDefinition.getExaminationFormName());
 					} else {
-						InfographicEngineLogger.warning(getClass().toString(),
-								String.format("Examination result '%s' not found for '%s' ",
-										examinationForm.getDisplayName(), infographicDefinition.getJsonFile()));
+						InfographicEngineLogger.warning(getClass().toString(), String.format("Examination result '%s' not found for '%s' ",
+								examinationForm.getDisplayName(), infographicDefinition.getJsonFile()));
 
 					}
 				} else {
-					InfographicEngineLogger.warning(getClass().toString(),
-							"ExaminationForm '" + infographicDefinition.getExaminationFormName() + "' with version '"
-									+ infographicDefinition.getExaminationFormVersion() + "' does not exists.");
+					InfographicEngineLogger.warning(getClass().toString(), "ExaminationForm '" + infographicDefinition.getExaminationFormName()
+							+ "' with version '" + infographicDefinition.getExaminationFormVersion() + "' does not exists.");
 				}
 			} else {
 				filledParams.put(infographicDefinition, parameters.get(infographicDefinition));
-				Map<ParameterType, Set<IParameter>> parametersByType = groupParametersByType(
-						filledParams.get(infographicDefinition));
+				Map<ParameterType, Set<IParameter>> parametersByType = groupParametersByType(filledParams.get(infographicDefinition));
 				setUsmoGeneralInfoTextsVariablesValues(appointment, parametersByType.get(ParameterType.TEXT));
 			}
 
@@ -178,8 +164,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 		return filledParams;
 	}
 
-	private void setUsmoTextsVariablesValues(ExaminationResult examinationResult, Appointment appointment,
-			Set<IParameter> parameters) {
+	private void setUsmoTextsVariablesValues(ExaminationResult examinationResult, Appointment appointment, Set<IParameter> parameters) {
 		if (parameters == null || parameters.isEmpty()) {
 			return;
 		}
@@ -188,31 +173,25 @@ public class PatientEngineDataSource implements IEngineDataSource {
 				for (String attribute : parameter.getAttributes().keySet()) {
 					String attributeValue = "";
 					if (attribute.equalsIgnoreCase(AttributeType.CONCLUSION.name())) {
-						attributeValue = new GsonBuilder().create()
-								.toJson(examinationResult.getReportContent().getConclusion());
-						InfographicEngineLogger.debug(getClass().toString(),
-								String.format("Conclusion found for '" + parameter.getName() + "' is '"
-										+ examinationResult.getReportContent().getConclusion() + "'."));
+						attributeValue = new GsonBuilder().create().toJson(examinationResult.getReportContent().getConclusion());
+						InfographicEngineLogger.debug(getClass().toString(), String.format(
+								"Conclusion found for '" + parameter.getName() + "' is '" + examinationResult.getReportContent().getConclusion() + "'."));
 					} else if (attribute.equalsIgnoreCase(AttributeType.APPOINTMENT_CONCLUSION.name())) {
 						attributeValue = appointment.getConclusion();
 						InfographicEngineLogger.debug(getClass().toString(),
-								String.format("Conclusion for appointment found for '" + parameter.getName() + "' is '"
-										+ appointment.getConclusion() + "'."));
+								String.format("Conclusion for appointment found for '" + parameter.getName() + "' is '" + appointment.getConclusion() + "'."));
 					} else if (attribute.equalsIgnoreCase(AttributeType.FORMRESULT.name())) {
 						try {
-							attributeValue = ExaminationResultToInfographicsQuestionnaire.getQuestionsAnswers(
-									examinationResult,
+							attributeValue = ExaminationResultToInfographicsQuestionnaire.getQuestionsAnswers(examinationResult,
 									securityService.getOrganization(appointment.getOrganizationId()));
-							InfographicEngineLogger.debug(getClass().toString(),
-									String.format("Question answers found for '" + parameter.getName() + "'."));
+							InfographicEngineLogger.debug(getClass().toString(), String.format("Question answers found for '" + parameter.getName() + "'."));
 						} catch (UserManagementException e) {
 							InfographicEngineLogger.errorMessage(this.getClass().getName(), e);
 						}
 					} else if (attribute.equalsIgnoreCase(AttributeType.APPOINTMENT_START.name())) {
 						SimpleDateFormat format = new SimpleDateFormat(DATE_FORMAT);
 						attributeValue = format.format(new Date(appointment.getStartTime().getTime()));
-						InfographicEngineLogger.debug(getClass().toString(),
-								String.format("Appointment date found for ' %s '.", parameter.getName()));
+						InfographicEngineLogger.debug(getClass().toString(), String.format("Appointment date found for ' %s '.", parameter.getName()));
 					} else if (attribute.equalsIgnoreCase(AttributeType.DOCTOR_FIRST_NAME.name())) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getFirstName();
 					} else if (attribute.equalsIgnoreCase(AttributeType.DOCTOR_LAST_NAME.name())) {
@@ -222,8 +201,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					} else if (attribute.equalsIgnoreCase(AttributeType.PATIENT_LAST_NAME.name())) {
 						attributeValue = appointment.getPatient().getLastname();
 					} else {
-						InfographicEngineLogger.warning(getClass().getName(),
-								"Attribute '" + attribute + "' doesn't match any of the defined attributes.");
+						InfographicEngineLogger.warning(getClass().getName(), "Attribute '" + attribute + "' doesn't match any of the defined attributes.");
 						return;
 					}
 					parameter.getAttributes().put(attribute, attributeValue);
@@ -239,34 +217,33 @@ public class PatientEngineDataSource implements IEngineDataSource {
 	 * @param appointment       appointment to get values from.
 	 * @param parameters        requested parameters
 	 */
-	private void setUsmoCustomTextsVariablesValues(ExaminationResult examinationResult, Appointment appointment,
-			Set<IParameter> parameters, String infographicName) {
+	private void setUsmoCustomTextsVariablesValues(ExaminationResult examinationResult, Appointment appointment, Set<IParameter> parameters,
+			String infographicName) {
 		if (parameters == null || parameters.isEmpty()) {
 			return;
 		}
 		for (IParameter parameter : parameters) {
 			for (String attribute : parameter.getAttributes().keySet()) {
-				LiferayMessage liferayMessage = liferayMessageDao.getLiferayMessage(appointment.getOrganizationId(),
-						appointment.getExaminationType(), infographicName, parameter.getName(), attribute);
+				LiferayMessage liferayMessage = liferayMessageDao.getLiferayMessage(appointment.getOrganizationId(), appointment.getExaminationType(),
+						infographicName, parameter.getName(), attribute);
 				if (liferayMessage != null) {
 					try {
-						IArticle<Long> article = getKnoledgeBaseService()
-								.getLatestArticle((long) liferayMessage.getLiferayArticleId());
+						IArticle<Long> article = getKnoledgeBaseService().getLatestArticle((long) liferayMessage.getLiferayArticleId());
 						String attributeValue = new GsonBuilder().create().toJson(article.getContent());
 						if (attributeValue == null || attributeValue.equalsIgnoreCase("null")) {
 							parameter.getAttributes().put(attribute, "");
 						} else {
 							parameter.getAttributes().put(attribute, replaceInvalidChars(attributeValue));
 						}
-						InfographicEngineLogger.debug(getClass().toString(), "Custom text found for '"
-								+ parameter.getName() + "' is '" + parameter.getAttributes().get(attribute) + "'.");
-					} catch (NotConnectedToWebServiceException | IOException | AuthenticationRequired
-							| WebServiceAccessError | ArticleNotFoundException e) {
+						InfographicEngineLogger.debug(getClass().toString(),
+								"Custom text found for '" + parameter.getName() + "' is '" + parameter.getAttributes().get(attribute) + "'.");
+					} catch (NotConnectedToWebServiceException | IOException | AuthenticationRequired | WebServiceAccessError | ArticleNotFoundException e) {
+						UsmoLogger.severe(this.getClass().getName(), "No Liferay article found for Liferay Message '" + liferayMessage + "'.");
 						UsmoLogger.errorMessage(this.getClass().getName(), e);
 					}
 				} else {
-					InfographicEngineLogger.warning(getClass().toString(), String
-							.format("No message found for '" + infographicName + "' attribute '" + attribute + "'."));
+					InfographicEngineLogger.warning(getClass().toString(),
+							String.format("No message found for '" + infographicName + "' attribute '" + attribute + "'."));
 				}
 			}
 		}
@@ -289,8 +266,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 				if (attribute.equalsIgnoreCase(AttributeType.APPOINTMENT_START.name())) {
 					SimpleDateFormat format = new SimpleDateFormat(DATE_FORMAT);
 					attributeValue = format.format(new Date(appointment.getStartTime().getTime()));
-					InfographicEngineLogger.debug(getClass().toString(),
-							String.format("Appointment date found for ' %s '.", parameter.getName()));
+					InfographicEngineLogger.debug(getClass().toString(), String.format("Appointment date found for ' %s '.", parameter.getName()));
 				} else if (attribute.equalsIgnoreCase(AttributeType.DOCTOR_FIRST_NAME.name())) {
 					if (appointment.getPhysiotherapistId() != null) {
 						attributeValue = securityService.getUserById(appointment.getPhysiotherapistId()).getFirstName();
@@ -309,8 +285,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					attributeValue = appointment.getPatient().getLastname();
 				} else if (attribute.equalsIgnoreCase(AttributeType.ORGANIZATION_NAME.name())) {
 					try {
-						attributeValue = securityService.getOrganization(appointment.getOrganizationId())
-								.getUniqueName().trim();
+						attributeValue = securityService.getOrganization(appointment.getOrganizationId()).getUniqueName().trim();
 					} catch (UserManagementException e) {
 						attributeValue = "M3Sport";
 						InfographicEngineLogger.severe(getClass().toString(), "Error connecting to liferay");
@@ -318,11 +293,11 @@ public class PatientEngineDataSource implements IEngineDataSource {
 				} else if (attribute.equalsIgnoreCase(AttributeType.APPOINTMENT_CONCLUSION.name())) {
 					attributeValue = appointment.getConclusion();
 					// InfographicEngineLogger.debug(getClass().toString(),
-						//	String.format("Conclusion for appointment found for '" + parameter.getName() + "' is '"
-							//		+ appointment.getConclusion() + "'."));
+					// String.format("Conclusion for appointment found for '" + parameter.getName()
+					// + "' is '"
+					// + appointment.getConclusion() + "'."));
 				} else {
-					InfographicEngineLogger.warning(getClass().getName(),
-							"Attribute '" + attribute + "' doesn't match any of the defined attributes.");
+					InfographicEngineLogger.warning(getClass().getName(), "Attribute '" + attribute + "' doesn't match any of the defined attributes.");
 					return;
 				}
 				// Json values with spaces must be between colons.
@@ -336,9 +311,8 @@ public class PatientEngineDataSource implements IEngineDataSource {
 		}
 	}
 
-	private void setGoalsVariablesValues(ExaminationResult examinationResult, Appointment appointment,
-			InfographicDefinition infographicDefinition, Set<IParameter> parameters)
-			throws ElementDoesNotExistsException {
+	private void setGoalsVariablesValues(ExaminationResult examinationResult, Appointment appointment, InfographicDefinition infographicDefinition,
+			Set<IParameter> parameters) throws ElementDoesNotExistsException {
 		if (parameters == null || parameters.isEmpty()) {
 			return;
 		}
@@ -357,26 +331,22 @@ public class PatientEngineDataSource implements IEngineDataSource {
 	 * @param infographicDefinition infographic definition to search.
 	 * @param parameters            requested parameters
 	 */
-	private void setGoalsDesiredValue(ExaminationResult examinationResult, InfographicDefinition infographicDefinition,
-			Set<IParameter> parameters) {
+	private void setGoalsDesiredValue(ExaminationResult examinationResult, InfographicDefinition infographicDefinition, Set<IParameter> parameters) {
 		if (examinationResult.getReportContent() != null) {
 			for (IParameter parameter : parameters) {
 				for (String attribute : parameter.getAttributes().keySet()) {
 					for (ReportGoal examinationGoal : examinationResult.getReportContent().getGoals()) {
-						if (parameter.getName().equalsIgnoreCase(examinationGoal.getName()) && examinationResult
-								.getExaminationForm().getFileName().equalsIgnoreCase(examinationGoal.getFormName())) {
+						if (parameter.getName().equalsIgnoreCase(examinationGoal.getName())
+								&& examinationResult.getExaminationForm().getFileName().equalsIgnoreCase(examinationGoal.getFormName())) {
 							try {
 								DECIMAL_FORMAT_GOALS.setRoundingMode(RoundingMode.DOWN);
-								String value = DECIMAL_FORMAT_GOALS
-										.format(Double.parseDouble(examinationGoal.getDesiredValue()));
+								String value = DECIMAL_FORMAT_GOALS.format(Double.parseDouble(examinationGoal.getDesiredValue()));
 								String attributeValue = new GsonBuilder().create().toJson(value);
 								parameter.getAttributes().put(attribute, attributeValue);
 								InfographicEngineLogger.debug(getClass().toString(),
-										String.format("Desired value of goal '" + parameter.getName() + "' is '"
-												+ examinationGoal.getDesiredValue() + "'."));
+										String.format("Desired value of goal '" + parameter.getName() + "' is '" + examinationGoal.getDesiredValue() + "'."));
 							} catch (IllegalArgumentException e) {
-								InfographicEngineLogger.debug(getClass().getName(),
-										"Goal value '" + examinationGoal.getDesiredValue() + "' is not a number.");
+								InfographicEngineLogger.debug(getClass().getName(), "Goal value '" + examinationGoal.getDesiredValue() + "' is not a number.");
 								break;
 							}
 						}
@@ -396,10 +366,9 @@ public class PatientEngineDataSource implements IEngineDataSource {
 	 * @return
 	 * @throws ElementDoesNotExistsException
 	 */
-	private void setDroolsVariablesValues(ExaminationResult examinationResult, Appointment appointment,
-			Set<IParameter> parameters) throws ElementDoesNotExistsException {
-		if (examinationResult == null || examinationResult.getFormResult() == null || parameters == null
-				|| parameters.isEmpty()) {
+	private void setDroolsVariablesValues(ExaminationResult examinationResult, Appointment appointment, Set<IParameter> parameters)
+			throws ElementDoesNotExistsException {
+		if (examinationResult == null || examinationResult.getFormResult() == null || parameters == null || parameters.isEmpty()) {
 			return;
 		}
 		// Get the XML from drools
@@ -408,13 +377,11 @@ public class PatientEngineDataSource implements IEngineDataSource {
 		}
 
 		examinationResult.getFormResult();
-		String droolsAnswer = droolsReader.getResultsFromDrools(examinationResult.getFormResult(),
-				appointment.getPatient().getComparationId());
-		InfographicEngineLogger.debug(getClass().getName(), "Setting drools variables for examination '"
-				+ examinationResult.getFormResult().getLabel() + "'. Response from drools:\n " + droolsAnswer);
+		String droolsAnswer = droolsReader.getResultsFromDrools(examinationResult.getFormResult(), appointment.getPatient().getComparationId());
+		InfographicEngineLogger.debug(getClass().getName(),
+				"Setting drools variables for examination '" + examinationResult.getFormResult().getLabel() + "'. Response from drools:\n " + droolsAnswer);
 		if (droolsAnswer == null || droolsAnswer.length() == 0) {
-			InfographicEngineLogger.errorMessage(getClass().getName(),
-					"No response for:\n" + examinationResult.getFormResult().toJson());
+			InfographicEngineLogger.errorMessage(getClass().getName(), "No response for:\n" + examinationResult.getFormResult().toJson());
 		} else {
 			try {
 				DocumentBuilderFactory domFactory = DocumentBuilderFactory.newInstance();
@@ -431,8 +398,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 						// Search for any variable defined in the parameters
 						for (String attribute : parameter.getAttributes().keySet()) {
 							if (parameter.getName() != null
-									&& (parameter.getName().equalsIgnoreCase(formElement.getName())
-											|| parameter.getName().equals(formElement.getPathName()))) {
+									&& (parameter.getName().equalsIgnoreCase(formElement.getName()) || parameter.getName().equals(formElement.getPathName()))) {
 								String path = formElement.getXPath() + "/variables/" + attribute + "/text()";
 								// Search as a variable.
 								String value = getValue(path, document, xpathCompiler);
@@ -443,13 +409,11 @@ public class PatientEngineDataSource implements IEngineDataSource {
 								}
 								if (value != null && value.length() > 0) {
 									String attributeValue = new GsonBuilder().create().toJson(value.trim());
-									InfographicEngineLogger.info(getClass().getName(),
-											attribute.toString() + " " + attributeValue);
+									InfographicEngineLogger.info(getClass().getName(), attribute.toString() + " " + attributeValue);
 									parameter.getAttributes().put(attribute, attributeValue);
 								} else {
 									String attributeValue = "";
-									InfographicEngineLogger.warning(getClass().getName(),
-											attribute.toString() + " has empty value.");
+									InfographicEngineLogger.warning(getClass().getName(), attribute.toString() + " has empty value.");
 									parameter.getAttributes().put(attribute, attributeValue);
 								}
 							}
@@ -468,8 +432,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 		String value = (String) formulaExpression.evaluate(document, XPathConstants.STRING);
 
 		if (value != null && value.length() > 0) {
-			InfographicEngineLogger.debug(getClass().toString(),
-					"Expression '" + path + "' has a value of '" + value.trim() + "'.");
+			InfographicEngineLogger.debug(getClass().toString(), "Expression '" + path + "' has a value of '" + value.trim() + "'.");
 			// If the value is a number, format it to X decimal position
 			try {
 				DECIMAL_FORMAT_VALUES.setRoundingMode(RoundingMode.DOWN);
@@ -482,8 +445,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 		return null;
 	}
 
-	private Map<ParameterType, Set<IParameter>> groupParametersByType(Set<IParameter> parameters)
-			throws InvalidParameterException {
+	private Map<ParameterType, Set<IParameter>> groupParametersByType(Set<IParameter> parameters) throws InvalidParameterException {
 		Map<ParameterType, Set<IParameter>> parametersByType = new HashMap<>();
 		for (IParameter parameter : parameters) {
 			if (parameter.getType().equalsIgnoreCase(ParameterType.DROOLS.name())) {
@@ -507,8 +469,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 				}
 				parametersByType.get(ParameterType.CUSTOM_TEXT).add(parameter);
 			} else {
-				throw new InvalidParameterException("Parameter '" + parameter + "' has type '" + parameter.getType()
-						+ "' and it is not implemented!");
+				throw new InvalidParameterException("Parameter '" + parameter + "' has type '" + parameter.getType() + "' and it is not implemented!");
 			}
 		}
 		return parametersByType;
