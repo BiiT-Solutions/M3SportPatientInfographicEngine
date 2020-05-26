@@ -34,11 +34,10 @@ public class ExaminationResultToInfographicsQuestionnaire {
 			for (IQuestionWithAnswers question : questionsAnswers) {
 				JsonObject json = new JsonObject();
 				if (formWithQuestionLabels.getChild(question.getPathName()) != null) {
-					InfographicEngineLogger.severe(ExaminationResultToInfographicsQuestionnaire.class.getName(),
+					InfographicEngineLogger.debug(ExaminationResultToInfographicsQuestionnaire.class.getName(),
 							"Adding question '" + formWithQuestionLabels.getChild(question.getPathName()).getLabel()
 									+ "' with answer '" + question.getAnswers() + "'");
 					json.addProperty("question", formWithQuestionLabels.getChild(question.getPathName()).getLabel());
-					examinationResult.getFormResult().getChild(question.getPathName()).getLabel();
 					Set<String> translatedAnswers = getAnswersTranslations(question.getAnswers(), question.getPath(),
 							formWithQuestionLabels);
 					json.addProperty("answer", translatedAnswers.stream().collect(Collectors.joining(" | ")));
@@ -66,11 +65,11 @@ public class ExaminationResultToInfographicsQuestionnaire {
 			TreeObject realAnswer = destinationForm.getChild(answerPath, true);
 			if (realAnswer != null) {
 				convertedAnswers.add(realAnswer.getLabel());
-				InfographicEngineLogger.warning(ExaminationResultToInfographicsQuestionnaire.class.getName(),
+				InfographicEngineLogger.debug(ExaminationResultToInfographicsQuestionnaire.class.getName(),
 						"Answer '" + answer + "' converted to '" + realAnswer.getName() + "'.");
 			} else {
 				convertedAnswers.add(answer);
-				InfographicEngineLogger.warning(ExaminationResultToInfographicsQuestionnaire.class.getName(),
+				InfographicEngineLogger.debug(ExaminationResultToInfographicsQuestionnaire.class.getName(),
 						"Answer '" + answer + "' from Question '" + questionDestinationPath + "' label not found in '"
 								+ destinationForm + "'.");
 			}
