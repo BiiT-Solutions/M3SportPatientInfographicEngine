@@ -175,16 +175,17 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					if (attribute.equalsIgnoreCase(AttributeType.CONCLUSION.name())) {
 						attributeValue = new GsonBuilder().create().toJson(examinationResult.getReportContent().getConclusion());
 						InfographicEngineLogger.debug(getClass().toString(), String.format(
-								"Conclusion found for '" + parameter.getName() + "' is '" + examinationResult.getReportContent().getConclusion() + "'."));
+								"Conclusion for report found for '" + attribute + "' is '" + examinationResult.getReportContent().getConclusion() + "'."));
 					} else if (attribute.equalsIgnoreCase(AttributeType.APPOINTMENT_CONCLUSION.name())) {
 						attributeValue = new GsonBuilder().create().toJson(appointment.getConclusion());
 						InfographicEngineLogger.debug(getClass().toString(),
-								String.format("Conclusion for appointment found for '" + parameter.getName() + "' is '" + appointment.getConclusion() + "'."));
+								String.format("Conclusion for appointment found for '" + attribute + "' is '" + appointment.getConclusion() + "'."));
 					} else if (attribute.equalsIgnoreCase(AttributeType.FORMRESULT.name())) {
 						try {
 							attributeValue = ExaminationResultToInfographicsQuestionnaire.getQuestionsAnswers(examinationResult,
 									securityService.getOrganization(appointment.getOrganizationId()));
-							InfographicEngineLogger.debug(getClass().toString(), String.format("Question answers found for '" + parameter.getName() + "'."));
+							InfographicEngineLogger.debug(getClass().toString(),
+									String.format("Question answers found for '" + attribute + "' are '" + attributeValue + "'."));
 						} catch (UserManagementException e) {
 							InfographicEngineLogger.errorMessage(this.getClass().getName(), e);
 						}
@@ -206,6 +207,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 					}
 					parameter.getAttributes().put(attribute, attributeValue);
 				}
+				InfographicEngineLogger.debug(getClass().toString(), "Total attributes are '" + parameter.getAttributes() + "'.");
 			}
 		}
 	}
