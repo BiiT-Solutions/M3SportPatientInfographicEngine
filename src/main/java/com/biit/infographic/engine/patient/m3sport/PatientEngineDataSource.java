@@ -177,7 +177,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 						InfographicEngineLogger.debug(getClass().toString(), String.format(
 								"Conclusion found for '" + parameter.getName() + "' is '" + examinationResult.getReportContent().getConclusion() + "'."));
 					} else if (attribute.equalsIgnoreCase(AttributeType.APPOINTMENT_CONCLUSION.name())) {
-						attributeValue = appointment.getConclusion();
+						attributeValue = new GsonBuilder().create().toJson(appointment.getConclusion());
 						InfographicEngineLogger.debug(getClass().toString(),
 								String.format("Conclusion for appointment found for '" + parameter.getName() + "' is '" + appointment.getConclusion() + "'."));
 					} else if (attribute.equalsIgnoreCase(AttributeType.FORMRESULT.name())) {
