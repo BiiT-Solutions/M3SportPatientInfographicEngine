@@ -24,7 +24,7 @@ import com.biit.infographic.engine.types.InfographicDefinition;
 @Component
 public class M3SportPatientInfographicEngine extends InfographicEngine implements IPatientInfographicEngine {
 
-	public static final String COMPANY_FOLDER_PATH = "M3SportPatient" + File.separator;
+	public static final String COMPANY_FOLDER_PATH = "M3SportPatient/";
 	public static final String DISPLAY_NAME = "M3Sport Patient Infographic";
 
 	@Autowired
