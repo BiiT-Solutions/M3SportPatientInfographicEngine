@@ -379,7 +379,6 @@ public class PatientEngineDataSource implements IEngineDataSource {
 			throw new ElementDoesNotExistsException("Appointment without patient found");
 		}
 
-		examinationResult.getFormResult();
 		String droolsAnswer = droolsReader.getResultsFromDrools(examinationResult.getFormResult(), appointment.getPatient().getComparationId());
 		InfographicEngineLogger.debug(getClass().getName(),
 				"Setting drools variables for examination '" + examinationResult.getFormResult().getLabel() + "'. Response from drools:\n " + droolsAnswer);
