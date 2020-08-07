@@ -70,7 +70,6 @@ public class PatientEngineDataSource implements IEngineDataSource {
 	private static final String DATE_FORMAT = "dd-MM-yyyy";
 	private static final DecimalFormat DECIMAL_FORMAT_VALUES = new DecimalFormat("#.##", new DecimalFormatSymbols(Locale.ENGLISH));
 	private static final DecimalFormat DECIMAL_FORMAT_GOALS = new DecimalFormat("#.#", new DecimalFormatSymbols(Locale.ENGLISH));
-	private static final String FORM = "form";
 
 	@Inject
 	private IDroolsReader droolsReader;
@@ -402,8 +401,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 						// Search for any variable defined in the parameters
 						for (String attribute : parameter.getAttributes().keySet()) {
 							if (parameter.getName() != null
-									&& (parameter.getName().equalsIgnoreCase(formElement.getName()) || parameter.getName().equals(formElement.getPathName())
-									|| parameter.getName().equalsIgnoreCase(FORM))) {
+									&& (parameter.getName().equalsIgnoreCase(formElement.getName()) || parameter.getName().equals(formElement.getPathName()))) {
 								String path = formElement.getXPath() + "/variables/" + attribute + "/text()";
 
 								// Search as a variable.
