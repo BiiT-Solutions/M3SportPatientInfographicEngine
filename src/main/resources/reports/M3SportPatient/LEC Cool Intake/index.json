@@ -1,0 +1,148 @@
+
+[
+	{
+		"jsonFile": "Title",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScoreDailyActivitiesAvarage",
+		"jsonVersion": 1,
+		"examinationFormName":"LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScoreFearSumbernessAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScoreFeelingsAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScoreFitnessAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScoreGoalAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScoreLifeStyleSmokingAlcoholAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScoreMentalHealthAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	}
+	,
+	{
+		"jsonFile": "ScoreMotivationAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScoreMovementAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScoreNutritionAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScorePainAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScorePersonalCareAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScoreSelfcareAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScoreSleepQualityAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "ScoreStressAvarage",
+		"jsonVersion": 1,
+		"examinationFormName": "LEC Cool Intake",
+		"examinationFormVersion": 2,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	}
+]

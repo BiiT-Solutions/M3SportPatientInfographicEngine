@@ -213,5 +213,11 @@
 		"selectable": false,
 		"selected": true,
 		"isGroup": false
+	},
+	{
+		"jsonFile": "LEC Cool Intake",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
 	}
 ]
