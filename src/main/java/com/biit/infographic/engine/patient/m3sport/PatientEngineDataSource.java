@@ -70,6 +70,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 	private static final String DATE_FORMAT = "dd-MM-yyyy";
 	private static final DecimalFormat DECIMAL_FORMAT_VALUES = new DecimalFormat("#.##", new DecimalFormatSymbols(Locale.ENGLISH));
 	private static final DecimalFormat DECIMAL_FORMAT_GOALS = new DecimalFormat("#.#", new DecimalFormatSymbols(Locale.ENGLISH));
+	private static final String FORM = "form";
 
 	@Inject
 	private IDroolsReader droolsReader;
@@ -392,16 +393,20 @@ public class PatientEngineDataSource implements IEngineDataSource {
 				Document document = builder.parse(new StringStreamSource(droolsAnswer).getInputStream());
 				XPath xpathCompiler = XPathFactory.newInstance().newXPath();
 
-				LinkedHashSet<TreeObject> formElements = examinationResult.getFormResult().getAllChildrenInHierarchy();
+				LinkedHashSet<TreeObject> formElements = new LinkedHashSet();
 				// Allow to search on the form root too
 				formElements.add(examinationResult.getFormResult());
+				formElements.addAll(examinationResult.getFormResult().getAllChildrenInHierarchy());
+
 				for (TreeObject formElement : formElements) {
 					for (IParameter parameter : parameters) {
 						// Search for any variable defined in the parameters
 						for (String attribute : parameter.getAttributes().keySet()) {
 							if (parameter.getName() != null
-									&& (parameter.getName().equalsIgnoreCase(formElement.getName()) || parameter.getName().equals(formElement.getPathName()))) {
+									&& (parameter.getName().equalsIgnoreCase(formElement.getName()) || parameter.getName().equals(formElement.getPathName())
+									|| parameter.getName().equalsIgnoreCase(FORM))) {
 								String path = formElement.getXPath() + "/variables/" + attribute + "/text()";
+
 								// Search as a variable.
 								String value = getValue(path, document, xpathCompiler);
 								// Not a variable, maybe a question value.
