@@ -1,0 +1,28 @@
+{
+	"type": "freeLayout",
+	"width": 960,
+	"background": {
+		
+	},
+	"elements": [
+		{
+			"content": {
+				"type": "text-field-w-title",
+				"id": "rect",
+				"ry": 18.0,
+				"text": "#CUSTOM_TEXT%LichamelijkeActiviteit%GeneralText#",
+				"title": "Par-q",
+				"maxLineSize": 57,
+				"backgroundColor": "#008080",
+				"textColor": "#ffffff"
+			},
+			"origin": {
+				"x": 210,
+				"y": 40
+			},
+			"size": {
+				"width": 750.0
+			}
+		}
+	]
+}
