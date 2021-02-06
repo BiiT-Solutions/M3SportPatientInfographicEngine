@@ -219,5 +219,17 @@
 		"selectable": true,
 		"selected": false,
 		"isGroup": true
+	},
+	{
+		"jsonFile": "CoolIntake",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "Algemeen",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
 	}
 ]
