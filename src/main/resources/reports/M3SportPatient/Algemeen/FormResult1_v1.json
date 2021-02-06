@@ -1,0 +1,30 @@
+{
+    "width":"960",
+    "type": "freeLayout",
+    "background": {
+      
+      },
+    "elements": [
+      {
+        "content": {
+          "type": "questionnaire",
+          "id": "questions",
+          "questionsAnswers": "#TEXT%Text%FormResult#",
+          "maxLineSize": 90,
+          "questionFontSize":20,
+          "answerFontSize":22,
+          "padding":20,
+          "questionColor":"#93173c",
+          "answerColor":"#006d52",
+          "startingRow": 0
+        },
+        "origin": {
+          "x": 20,
+          "y": 70
+        },
+        "size": {
+          "width": 960.0
+        }
+      }
+    ]
+  }
