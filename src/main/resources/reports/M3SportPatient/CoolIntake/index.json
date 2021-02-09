@@ -10,15 +10,6 @@
 		"isGroup": false
 	},
 	{
-		"jsonFile": "GeneralText",
-		"jsonVersion": 1,
-		"examinationFormName": "CoolIntake",
-		"examinationFormVersion": 1,
-		"selectable": true,
-		"selected": false,
-		"isGroup": false
-	},
-	{
 		"jsonFile": "FormResult1",
 		"jsonVersion": 1,
 		"examinationFormName": "CoolIntake",
