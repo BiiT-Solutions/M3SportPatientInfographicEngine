@@ -1,0 +1,28 @@
+{
+  "type": "freeLayout",
+  "width": 700,
+  "height": 760,
+  "background": {
+    "backgroundColor": "#ffffff"
+  },
+    "elements": [
+      {
+        "content": {
+          "type": "ikigai",
+          "id": "ikigai",
+          "love": "Voluntering, Writing, Gaming, Teaching, Photography, Comunity Work",
+          "good": "Painting, Writing, Photography, Listening, Teaching",
+          "needs": "Voluntering, Gaming, Teaching, Comunity Work",
+          "paid": "Photography, Writing, Teaching"
+        },
+        "origin": {
+          "x": 15,
+          "y": 15
+        },
+        "size": {
+          "width": 40.0,
+          "height": 30
+        }
+      }
+    ]
+  }
