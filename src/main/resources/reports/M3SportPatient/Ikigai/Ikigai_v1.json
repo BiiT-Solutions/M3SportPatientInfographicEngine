@@ -10,10 +10,10 @@
         "content": {
           "type": "ikigai",
           "id": "ikigai",
-          "love": "Voluntering, Writing, Gaming, Teaching, Photography, Comunity Work",
-          "good": "Painting, Writing, Photography, Listening, Teaching",
-          "needs": "Voluntering, Gaming, Teaching, Comunity Work",
-          "paid": "Photography, Writing, Teaching"
+          "love": "#DROOLS%love/love%value#",
+          "good": "#DROOLS%good_at/good_at%value#",
+          "needs": "#DROOLS%world_needs/needs%value#",
+          "paid": "#DROOLS%paid/paid%value#"
         },
         "origin": {
           "x": 15,
