@@ -208,6 +208,12 @@
 		"isGroup": true
 	},
 	{
+		"jsonFile": "Ikigai",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
 		"jsonFile": "LEC Cool Intake",
 		"selectable": true,
 		"selected": false,
