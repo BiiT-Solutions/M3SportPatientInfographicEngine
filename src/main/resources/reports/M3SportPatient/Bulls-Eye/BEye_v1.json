@@ -1,0 +1,28 @@
+{
+  "type": "freeLayout",
+  "width": 700,
+  "height": 760,
+  "background": {
+    "backgroundColor": "#ffffff"
+  },
+    "elements": [
+      {
+        "content": {
+          "type": "b-eye",
+          "id": "b-eye",
+          "work_education": "#DROOLS%obstacles_identificaton/obstacle_stimation1%value#",
+          "leisure": "#DROOLS%obstacles_identificaton/obstacle_stimation2%value#",
+          "grow_health": "#DROOLS%obstacles_identificaton/obstacle_stimation3%value#",
+          "relationships": "#DROOLS%obstacles_identificaton/obstacle_stimation4%value#"
+        },
+        "origin": {
+          "x": 15,
+          "y": 15
+        },
+        "size": {
+          "width": 760,
+          "height": 760
+        }
+      }
+    ]
+  }

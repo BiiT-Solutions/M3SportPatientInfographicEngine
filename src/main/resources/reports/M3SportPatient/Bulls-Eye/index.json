@@ -19,6 +19,15 @@
 		"isGroup": false
 	},
 	{
+		"jsonFile": "BEye",
+		"jsonVersion": 1,
+		"examinationFormName": "Bull's-Eye",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
 		"jsonFile": "Conclusion",
 		"jsonVersion": 1,
 		"examinationFormName": "Bull's-Eye",
