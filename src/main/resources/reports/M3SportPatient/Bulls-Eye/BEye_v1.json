@@ -10,10 +10,30 @@
         "content": {
           "type": "b-eye",
           "id": "b-eye",
-          "work_education": "#DROOLS%obstacles_identificaton/obstacle_stimation1%value#",
-          "leisure": "#DROOLS%obstacles_identificaton/obstacle_stimation2%value#",
-          "grow_health": "#DROOLS%obstacles_identificaton/obstacle_stimation3%value#",
-          "relationships": "#DROOLS%obstacles_identificaton/obstacle_stimation4%value#"
+          "work_education": [
+            {"value": "#DROOLS%identify/work_education1_stimation%value#", "text":  "#DROOLS%identify/work_education1%value#"},
+            {"value": "#DROOLS%identify/work_education2_stimation%value#", "text":  "#DROOLS%identify/work_education2%value#"},
+            {"value": "#DROOLS%identify/work_education3_stimation%value#", "text":  "#DROOLS%identify/work_education3%value#"},
+            {"value": "#DROOLS%identify/work_education4_stimation%value#", "text":  "#DROOLS%identify/work_education4%value#"}
+          ],
+          "leisure": [
+            {"value": "#DROOLS%identify/leisure1_stimation%value#", "text":  "#DROOLS%identify/leisure1%value#"},
+            {"value": "#DROOLS%identify/leisure2_stimation%value#", "text":  "#DROOLS%identify/leisure2%value#"},
+            {"value": "#DROOLS%identify/leisure3_stimation%value#", "text":  "#DROOLS%identify/leisure3%value#"},
+            {"value": "#DROOLS%identify/leisure4_stimation%value#", "text":  "#DROOLS%identify/leisure4%value#"}
+          ],
+          "grow_health": [
+            {"value": "#DROOLS%identify/growth_health1_stimation%value#", "text":  "#DROOLS%identify/growth_health1%value#"},
+            {"value": "#DROOLS%identify/growth_health2_stimation%value#", "text":  "#DROOLS%identify/growth_health2%value#"},
+            {"value": "#DROOLS%identify/growth_health3_stimation%value#", "text":  "#DROOLS%identify/growth_health3%value#"},
+            {"value": "#DROOLS%identify/growth_health4_stimation%value#", "text":  "#DROOLS%identify/growth_health4%value#"}
+          ],
+          "relationships": [
+            {"value": "#DROOLS%identify/relationships1_stimation%value#", "text":  "#DROOLS%identify/relationships1%value#"},
+            {"value": "#DROOLS%identify/relationships2_stimation%value#", "text":  "#DROOLS%identify/relationships2%value#"},
+            {"value": "#DROOLS%identify/relationships3_stimation%value#", "text":  "#DROOLS%identify/relationships3%value#"},
+            {"value": "#DROOLS%identify/relationships4_stimation%value#", "text":  "#DROOLS%identify/relationships4%value#"}
+          ]
         },
         "origin": {
           "x": 15,
