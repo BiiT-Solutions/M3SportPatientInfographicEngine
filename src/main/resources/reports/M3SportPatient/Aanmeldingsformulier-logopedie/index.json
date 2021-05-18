@@ -1,0 +1,30 @@
+
+[
+	{
+		"jsonFile": "Title",
+		"jsonVersion": 1,
+		"examinationFormName": "Aanmeldingsformulier-logopedie",
+		"examinationFormVersion": 1,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "FormResult1",
+		"jsonVersion": 1,
+		"examinationFormName": "Aanmeldingsformulier-logopedie",
+		"examinationFormVersion": 1,
+		"selectable": true,
+		"selected": true,
+		"isGroup": false
+	},
+	{
+		"jsonFile": "Conclusion",
+		"jsonVersion": 1,
+		"examinationFormName": "Aanmeldingsformulier-logopedie",
+		"examinationFormVersion": 1,
+		"selectable": false,
+		"selected": true,
+		"isGroup": false
+	}
+]
