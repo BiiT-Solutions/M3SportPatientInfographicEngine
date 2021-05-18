@@ -1,7 +1,7 @@
 {
   "type": "freeLayout",
-  "width": 700,
-  "height": 760,
+  "width": 715,
+  "height": 715,
   "background": {
     "backgroundColor": "#ffffff"
   },
@@ -40,8 +40,8 @@
           "y": 15
         },
         "size": {
-          "width": 760,
-          "height": 760
+          "width": 715,
+          "height": 715
         }
       }
     ]

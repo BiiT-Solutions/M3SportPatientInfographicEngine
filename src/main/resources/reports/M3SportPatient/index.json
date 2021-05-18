@@ -238,6 +238,18 @@
 		"isGroup": true
 	},
 	{
+		"jsonFile": "Aanmeldingsformulier-logopedie",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
+		"jsonFile": "Bulls-Eye",
+		"selectable": true,
+		"selected": false,
+		"isGroup": true
+	},
+	{
 		"jsonFile": "AppointmentConclusion",
 		"jsonVersion": 1,
 		"selectable": false,
