@@ -22,7 +22,7 @@
 
 	<scm>
 		<connection>scm:git:git.biit-solutions.M3SportPatientInfographicEngine.git</connection>
-		<connection>scm:git:git.biit-solutions.com:BiiT/M3SportPatientInfographicEngine.git</developerConnection>
+		<developerConnection>scm:git:git.biit-solutions.com:BiiT/M3SportPatientInfographicEngine.git</developerConnection>
 		<tag>form-structure</tag>
 	</scm>
 
