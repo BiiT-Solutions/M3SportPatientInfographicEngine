@@ -14,8 +14,8 @@
           "questionFontSize":20,
           "answerFontSize":22,
           "padding":20,
-          "questionColor":"#93173c",
-          "answerColor":"#006d52",
+          "questionColor":"#353535",
+          "answerColor":"#525252",
           "startingRow": 0
         },
         "origin": {

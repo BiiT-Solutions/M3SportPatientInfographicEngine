@@ -3,16 +3,16 @@
 	{
 		"jsonFile": "Title",
 		"jsonVersion": 1,
-		"examinationFormName": "Algemeen",
+		"examinationFormName": "SpeechTherapy",
 		"examinationFormVersion": 1,
 		"selectable": false,
 		"selected": true,
 		"isGroup": false
 	},
 	{
-		"jsonFile": "FormResult1",
+		"jsonFile": "ChartImage",
 		"jsonVersion": 1,
-		"examinationFormName": "Algemeen",
+		"examinationFormName": "SpeechTherapy",
 		"examinationFormVersion": 1,
 		"selectable": true,
 		"selected": true,
@@ -21,7 +21,7 @@
 	{
 		"jsonFile": "Conclusion",
 		"jsonVersion": 1,
-		"examinationFormName": "Algemeen",
+		"examinationFormName": "SpeechTherapy",
 		"examinationFormVersion": 1,
 		"selectable": false,
 		"selected": true,
