@@ -23,6 +23,9 @@ import javax.xml.xpath.XPathExpression;
 import javax.xml.xpath.XPathExpressionException;
 import javax.xml.xpath.XPathFactory;
 
+import com.biit.usmo.persistence.dao.ExaminationFormRepository;
+import com.biit.usmo.persistence.dao.ExaminationResultRepository;
+import com.biit.usmo.persistence.dao.LiferayMessageRepository;
 import org.activiti.engine.impl.util.io.StringStreamSource;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
@@ -52,9 +55,6 @@ import com.biit.usmo.core.drools.IDroolsReader;
 import com.biit.usmo.core.report.IAnamneseReport;
 import com.biit.usmo.core.security.ISecurityService;
 import com.biit.usmo.logger.UsmoLogger;
-import com.biit.usmo.persistence.dao.IExaminationFormDao;
-import com.biit.usmo.persistence.dao.IExaminationResultDao;
-import com.biit.usmo.persistence.dao.ILiferayMessageDao;
 import com.biit.usmo.persistence.entity.Appointment;
 import com.biit.usmo.persistence.entity.AppointmentStatus;
 import com.biit.usmo.persistence.entity.ExaminationForm;
@@ -78,13 +78,13 @@ public class PatientEngineDataSource implements IEngineDataSource {
 	private ISecurityService securityService;
 
 	@Inject
-	private IExaminationResultDao examinationResultDao;
+	private ExaminationResultRepository examinationResultDao;
 
 	@Inject
-	private IExaminationFormDao examinationFormDao;
+	private ExaminationFormRepository examinationFormDao;
 
 	@Inject
-	private ILiferayMessageDao liferayMessageDao;
+	private LiferayMessageRepository liferayMessageDao;
 
 	@Inject
 	private IAnamneseReport anamneseReport;
@@ -114,10 +114,10 @@ public class PatientEngineDataSource implements IEngineDataSource {
 		Map<InfographicDefinition, Set<IParameter>> filledParams = new HashMap<InfographicDefinition, Set<IParameter>>();
 		for (InfographicDefinition infographicDefinition : parameters.keySet()) {
 			if (infographicDefinition.getExaminationFormName() != null) {
-				ExaminationForm examinationForm = examinationFormDao.get(appointment.getOrganizationId(), infographicDefinition.getExaminationFormName(),
+				ExaminationForm examinationForm = examinationFormDao.findByOrganizationIdAndFileNameAndVersion(appointment.getOrganizationId(), infographicDefinition.getExaminationFormName(),
 						infographicDefinition.getExaminationFormVersion());
 				if (examinationForm != null) {
-					ExaminationResult examinationResult = examinationResultDao.getExaminationResult(appointment, examinationForm);
+					ExaminationResult examinationResult = examinationResultDao.findByAppointmentAndExaminationForm(appointment, examinationForm);
 					if (examinationResult == null) {
 						// Anamnese report?
 						examinationResult = anamneseReport.getAnamneseAsExaminationResult(appointment);
@@ -226,7 +226,7 @@ public class PatientEngineDataSource implements IEngineDataSource {
 		}
 		for (IParameter parameter : parameters) {
 			for (String attribute : parameter.getAttributes().keySet()) {
-				LiferayMessage liferayMessage = liferayMessageDao.getLiferayMessage(appointment.getOrganizationId(), appointment.getExaminationType(),
+				LiferayMessage liferayMessage = liferayMessageDao.findByOrganizationIdAndExaminationTypeAndInfographicNameAndInfographicCategoryAndInfographicCategoryVariable(appointment.getOrganizationId(), appointment.getExaminationType(),
 						infographicName, parameter.getName(), attribute);
 				if (liferayMessage != null) {
 					try {
