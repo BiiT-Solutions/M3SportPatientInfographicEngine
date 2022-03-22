@@ -1,6 +1,5 @@
 package com.biit.infographic.engine.patient.m3sport.mock;
 
-import java.util.Collection;
 import java.util.List;
 import java.util.Objects;
 
@@ -9,18 +8,60 @@ import javax.persistence.EntityManager;
 import com.biit.persistence.entity.exceptions.ElementCannotBeRemovedException;
 import com.biit.usmo.persistence.entity.ExaminationForm;
 
-public class ExaminationFormDao implements com.biit.usmo.persistence.dao.ExaminationFormRepository {
+public class ExaminationFormDao implements com.biit.usmo.persistence.dao.IExaminationFormDao {
 	public final static String EXAMINATIONFORM_NAME = "100 FMS Scoring Form";
 	public final static Long EXAMINATIONFORM_VERSION = 1l;
 
+	@Override
+	public void makeTransient(ExaminationForm entity) throws ElementCannotBeRemovedException {
+
+	}
 
 	@Override
-	public Collection<ExaminationForm> findAllByOrganizationId(Long aLong) {
+	public ExaminationForm makePersistent(ExaminationForm entity) {
 		return null;
 	}
 
 	@Override
-	public ExaminationForm findByOrganizationIdAndFileNameAndVersion(Long organizationId, String fileName, Long version) {
+	public ExaminationForm merge(ExaminationForm entity) {
+		return null;
+	}
+
+	@Override
+	public ExaminationForm get(Long id) {
+		return null;
+	}
+
+	@Override
+	public int getRowCount() {
+		return 0;
+	}
+
+	@Override
+	public List<ExaminationForm> getAll() {
+		return null;
+	}
+
+	@Override
+	public void evictAllCache() {
+	}
+
+	@Override
+	public EntityManager getEntityManager() {
+		return null;
+	}
+
+	@Override
+	public void evictCache() {
+	}
+
+	@Override
+	public List<ExaminationForm> getAll(Long organization) {
+		return null;
+	}
+
+	@Override
+	public ExaminationForm get(Long organizationId, String fileName, Long version) {
 		if (!Objects.equals(fileName, EXAMINATIONFORM_NAME) || !Objects.equals(version, EXAMINATIONFORM_VERSION)) {
 			return null;
 		}
@@ -31,62 +72,7 @@ public class ExaminationFormDao implements com.biit.usmo.persistence.dao.Examina
 	}
 
 	@Override
-	public ExaminationForm findByComparationId(String s) {
+	public ExaminationForm getByComparatorId(String arg0) {
 		return null;
-	}
-
-	@Override
-	public <S extends ExaminationForm> S save(S s) {
-		return null;
-	}
-
-	@Override
-	public <S extends ExaminationForm> Iterable<S> save(Iterable<S> iterable) {
-		return null;
-	}
-
-	@Override
-	public ExaminationForm findOne(Long aLong) {
-		return null;
-	}
-
-	@Override
-	public boolean exists(Long aLong) {
-		return false;
-	}
-
-	@Override
-	public Iterable<ExaminationForm> findAll() {
-		return null;
-	}
-
-	@Override
-	public Iterable<ExaminationForm> findAll(Iterable<Long> iterable) {
-		return null;
-	}
-
-	@Override
-	public long count() {
-		return 0;
-	}
-
-	@Override
-	public void delete(Long aLong) {
-
-	}
-
-	@Override
-	public void delete(ExaminationForm examinationForm) {
-
-	}
-
-	@Override
-	public void delete(Iterable<? extends ExaminationForm> iterable) {
-
-	}
-
-	@Override
-	public void deleteAll() {
-
 	}
 }

@@ -1,13 +1,5 @@
 package com.biit.infographic.engine.patient.m3sport;
 
-import java.io.File;
-import java.util.Map;
-import java.util.Set;
-
-import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.beans.factory.annotation.Qualifier;
-import org.springframework.stereotype.Component;
-
 import com.biit.bean.loader.HotBean;
 import com.biit.infographic.engine.IInfographicEngine;
 import com.biit.infographic.engine.InfographicEngine;
@@ -19,6 +11,12 @@ import com.biit.infographic.engine.types.IInfographicEngineContext;
 import com.biit.infographic.engine.types.IParameter;
 import com.biit.infographic.engine.types.IPatientInfographicEngine;
 import com.biit.infographic.engine.types.InfographicDefinition;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Component;
+
+import java.util.Map;
+import java.util.Set;
 
 @HotBean(priority=1)
 @Component

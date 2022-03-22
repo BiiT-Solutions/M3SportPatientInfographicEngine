@@ -1,12 +1,5 @@
 package com.biit.infographic.engine.patient.m3sport;
 
-import java.io.FileNotFoundException;
-import java.util.ArrayList;
-import java.util.HashSet;
-import java.util.List;
-import java.util.Set;
-import java.util.stream.Collectors;
-
 import com.biit.form.entity.IQuestionWithAnswers;
 import com.biit.form.entity.TreeObject;
 import com.biit.infographic.engine.logger.InfographicEngineLogger;
@@ -19,6 +12,12 @@ import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
+
+import java.io.FileNotFoundException;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
 
 public class ExaminationResultToInfographicsQuestionnaire {
 
@@ -40,7 +39,7 @@ public class ExaminationResultToInfographicsQuestionnaire {
 					json.addProperty("question", formWithQuestionLabels.getChild(question.getPathName()).getLabel());
 					Set<String> translatedAnswers = getAnswersTranslations(question.getAnswers(), question.getPath(),
 							formWithQuestionLabels);
-					json.addProperty("answer", translatedAnswers.stream().collect(Collectors.joining(" | ")));
+					json.addProperty("answer", String.join(" | ", translatedAnswers));
 					jsonArray.add(json);
 				} else {
 					InfographicEngineLogger.warning(ExaminationResultToInfographicsQuestionnaire.class.getName(),

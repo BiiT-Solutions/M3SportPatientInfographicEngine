@@ -2,7 +2,6 @@ package com.biit.infographic.engine.patient.m3sport.mock;
 
 import java.io.FileNotFoundException;
 import java.nio.charset.Charset;
-import java.util.Collection;
 import java.util.List;
 
 import javax.persistence.EntityManager;
@@ -21,25 +20,61 @@ import com.biit.usmo.persistence.entity.ReportGoal;
 import com.biit.usmo.persistence.entity.exceptions.TruncatedConclusion;
 import com.biit.utils.file.FileReader;
 
-public class ExaminationResultDao implements com.biit.usmo.persistence.dao.ExaminationResultRepository {
+public class ExaminationResultDao implements com.biit.usmo.persistence.dao.IExaminationResultDao {
 	public static final String FORMRESULT_RESOURCE = "FMS_FormResult.json";
 	public static final String REPORT_CONCLUSION = "This is a conclusion";
 	public static final String GOAL_NAME = ParameterName.FMS_GOAL.name();
 	public static final String GOAL_DESIRED_VALUE = "5";
 
+	@Override
+	public void makeTransient(ExaminationResult entity) throws ElementCannotBeRemovedException {
+	}
 
 	@Override
-	public ExaminationResult findById(Long aLong) {
+	public ExaminationResult makePersistent(ExaminationResult entity) {
 		return null;
 	}
 
 	@Override
-	public Collection<ExaminationResult> findAllByAppointment(Appointment appointment) {
+	public ExaminationResult merge(ExaminationResult entity) {
 		return null;
 	}
 
 	@Override
-	public ExaminationResult findByAppointmentAndExaminationForm(Appointment appointment, ExaminationForm examinationForm) {
+	public ExaminationResult get(Long id) {
+		return null;
+	}
+
+	@Override
+	public int getRowCount() {
+		return 1;
+	}
+
+	@Override
+	public List<ExaminationResult> getAll() {
+		return null;
+	}
+
+	@Override
+	public void evictAllCache() {
+	}
+
+	@Override
+	public EntityManager getEntityManager() {
+		return null;
+	}
+
+	@Override
+	public void evictCache() {
+	}
+
+	@Override
+	public List<ExaminationResult> getAll(Appointment appointment) {
+		return null;
+	}
+
+	@Override
+	public ExaminationResult getExaminationResult(Appointment appointment, ExaminationForm examinationForm) {
 		ExaminationResult examinationResult = new ExaminationResult();
 		FormResult formResult;
 		try {
@@ -65,72 +100,23 @@ public class ExaminationResultDao implements com.biit.usmo.persistence.dao.Exami
 	}
 
 	@Override
-	public Collection<ExaminationResult> findAllByPatient(Patient patient) {
+	public ExaminationResult getByComparatorId(String arg0) {
 		return null;
 	}
 
 	@Override
-	public int deleteByAppointment(Appointment appointment) {
+	public List<ExaminationResult> getAll(Patient patient) {
+		return null;
+	}
+
+	@Override
+	public int makeTransientBy(Appointment appointment) {
 		return 0;
 	}
 
 	@Override
-	public int countByExaminationForm(ExaminationForm examinationForm) {
+	public int getRowCount(ExaminationForm arg0) {
+
 		return 0;
-	}
-
-	@Override
-	public <S extends ExaminationResult> S save(S s) {
-		return null;
-	}
-
-	@Override
-	public <S extends ExaminationResult> Iterable<S> save(Iterable<S> iterable) {
-		return null;
-	}
-
-	@Override
-	public ExaminationResult findOne(Long aLong) {
-		return null;
-	}
-
-	@Override
-	public boolean exists(Long aLong) {
-		return false;
-	}
-
-	@Override
-	public Iterable<ExaminationResult> findAll() {
-		return null;
-	}
-
-	@Override
-	public Iterable<ExaminationResult> findAll(Iterable<Long> iterable) {
-		return null;
-	}
-
-	@Override
-	public long count() {
-		return 0;
-	}
-
-	@Override
-	public void delete(Long aLong) {
-
-	}
-
-	@Override
-	public void delete(ExaminationResult examinationResult) {
-
-	}
-
-	@Override
-	public void delete(Iterable<? extends ExaminationResult> iterable) {
-
-	}
-
-	@Override
-	public void deleteAll() {
-
 	}
 }
