@@ -4,7 +4,7 @@
 	<groupId>com.biit</groupId>
 	<artifactId>m3sport-patient-infographic-engine</artifactId>
 	<packaging>jar</packaging>
-	<version>1.0.7</version>
+	<version>1.0.8-SNAPSHOT</version>
 	<name>M3Sport implementation for the Report Generator</name>
 
 	<parent>
@@ -30,7 +30,7 @@
 	<scm>
 		<connection>scm:git:git.biit-solutions.M3SportPatientInfographicEngine.git</connection>
 		<developerConnection>scm:git:git.biit-solutions.com:BiiT/M3SportPatientInfographicEngine.git</developerConnection>
-		<tag>m3sport-patient-infographic-engine-1.0.7</tag>
+		<tag>form-structure</tag>
 	</scm>
 
 	<dependencies>
