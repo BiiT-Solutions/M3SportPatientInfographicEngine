@@ -8,8 +8,8 @@
     "elements": [
       {
         "content": {
-          "type": "b-eye",
-          "id": "b-eye",
+          "type": "bulls-eye",
+          "id": "bulls-eye",
           "work_education": [
             {"value": "#DROOLS%identify/work_education1_stimation%value#", "text":  "#DROOLS%identify/work_education1%value#"},
             {"value": "#DROOLS%identify/work_education2_stimation%value#", "text":  "#DROOLS%identify/work_education2%value#"},
