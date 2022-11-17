@@ -10,6 +10,12 @@
         "content": {
           "type": "ikigai",
           "id": "ikigai",
+          "backgroundColor": "#d8d8dd",
+          "titleSize": 11,
+          "titleColor": "#000000",
+          "textSize": 9,
+          "textColor": "#000000",
+          "fontFamily": "Helvetica",
           "love": "#DROOLS%love/love%value#",
           "good": "#DROOLS%good_at/good_at%value#",
           "needs": "#DROOLS%world_needs/needs%value#",
