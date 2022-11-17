@@ -3,13 +3,18 @@
   "width": 715,
   "height": 715,
   "background": {
-    "backgroundColor": "#ffffff"
+    "backgroundColor": "#ffffffff"
   },
     "elements": [
       {
         "content": {
           "type": "bulls-eye",
           "id": "bulls-eye",
+          "titleSize": 15,
+          "titleColor": "#000000",
+          "textSize": 10,
+          "textColor": "#000000",
+          "fontFamily": "Helvetica",
           "work_education": [
             {"value": "#DROOLS%identify/work_education1_stimation%value#", "text":  "#DROOLS%identify/work_education1%value#"},
             {"value": "#DROOLS%identify/work_education2_stimation%value#", "text":  "#DROOLS%identify/work_education2%value#"},
