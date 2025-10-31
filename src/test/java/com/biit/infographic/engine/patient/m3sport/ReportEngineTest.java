@@ -1,22 +1,8 @@
 package com.biit.infographic.engine.patient.m3sport;
 
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.Map;
-import java.util.Set;
-
-import org.mockito.InjectMocks;
-import org.mockito.MockitoAnnotations;
-import org.mockito.Spy;
-import org.testng.Assert;
-import org.testng.annotations.BeforeMethod;
-import org.testng.annotations.Test;
-
 import com.biit.infographic.engine.exceptions.ElementDoesNotExistsException;
 import com.biit.infographic.engine.exceptions.InvalidParameterException;
 import com.biit.infographic.engine.exceptions.ReportNotReady;
-import com.biit.infographic.engine.patient.m3sport.M3SportPatientInfographicEngine;
-import com.biit.infographic.engine.patient.m3sport.PatientEngineDataSource;
 import com.biit.infographic.engine.patient.m3sport.definitions.AttributeType;
 import com.biit.infographic.engine.patient.m3sport.definitions.ParameterName;
 import com.biit.infographic.engine.patient.m3sport.exceptions.InvalidAppointmentException;
@@ -31,6 +17,17 @@ import com.biit.usmo.persistence.entity.Appointment;
 import com.biit.usmo.persistence.entity.AppointmentStatus;
 import com.biit.usmo.persistence.entity.Patient;
 import com.google.gson.GsonBuilder;
+import org.mockito.InjectMocks;
+import org.mockito.MockitoAnnotations;
+import org.mockito.Spy;
+import org.testng.Assert;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.Test;
+
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
 
 @Test(groups = "reportEngine")
 public class ReportEngineTest {
